@@ -411,6 +411,9 @@ export const PackEditor = ({ id }: { id: string }) => {
             </a>
           </p>
         )}
+        {/* Its class lists come from the SRDs, so it credits both, as every Character Maker page does */}
+        <p className="credit">{COPY[language].credit}</p>
+        <p className="credit">{COPY[language].credit5_1}</p>
       </main>
       <Footer />
     </div>

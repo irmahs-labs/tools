@@ -313,7 +313,7 @@ test("each font in the menu is written in its own font", async ({ page }) => {
 // the account pill: the one request that may leave the site
 const SESSION_CHECK = "https://auth.irmahs.dev/api/auth/get-session";
 
-test("contacts no other site but the account service, photo and fonts included", async ({
+test("contacts no other site but the account service, on every tool, photo and fonts included", async ({
   page,
 }) => {
   const elsewhere = new Set<string>();
@@ -347,7 +347,39 @@ test("contacts no other site but the account service, photo and fonts included",
   }
 
   await exportFile(page, "Cover");
+
+  // Every font in the picker, each drawn in its own face
+  await page.getByRole("button", { exact: true, name: "Title font" }).click();
+  await expect(
+    page.getByRole("listbox", { exact: true, name: "Title font" })
+  ).toBeVisible();
+  await page.evaluate(() => document.fonts.ready);
+
+  // The other tools: the hub, a character and its sheet, a dish
+  await page.goto("/");
+  await page.goto("/character-maker");
+  await page.getByRole("button", { name: "make a character" }).click();
+  await page.getByRole("button", { name: /^Wizard/u }).click();
+  await page.locator(".tool-tab", { hasText: "Sheet" }).click();
+  await page.goto("/anime-game-food");
+  await page.getByRole("button", { name: "give me a dish" }).click();
+  await expect(page.getByRole("article")).toBeVisible();
+
   expect([...elsewhere]).toEqual([]);
+});
+
+test("the pack editor credits both SRDs, as every Character Maker page does", async ({
+  page,
+}) => {
+  await page.goto("/character-maker");
+  await page.getByRole("button", { name: /new pack/iu }).click();
+  await expect(page).toHaveURL(/\/character-maker\/packs\/own-/u);
+  await expect(
+    page.getByText("System Reference Document 5.2.1").first()
+  ).toBeVisible();
+  await expect(
+    page.getByText("System Reference Document 5.1").first()
+  ).toBeVisible();
 });
 
 for (const path of [
