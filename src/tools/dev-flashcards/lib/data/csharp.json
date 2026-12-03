@@ -1,0 +1,454 @@
+{
+  "id": "csharp",
+  "name": "C#",
+  "group": "csharp",
+  "cards": [
+    {
+      "id": "cs-string-equals",
+      "topic": "Strings",
+      "question": "In C#, what does `==` do on two strings?",
+      "answer": "Compares the text, because `string` overloads `==`",
+      "wrong": [
+        "Checks if both are the same object, like Java",
+        "Throws an error unless you use `.Equals()`",
+        "Compares their lengths"
+      ],
+      "why": "Unlike Java, C# overloads `==` for `string`, so it compares the characters.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/operators/equality-operators#string-equality",
+      "twin": "java-string-equals"
+    },
+    {
+      "id": "cs-field-keyword",
+      "topic": "Properties",
+      "question": "In C# 14, what does the `field` keyword do inside a property's `get` or `set`?",
+      "answer": "Refers to the backing field the compiler creates, so you don't declare one",
+      "wrong": [
+        "Declares a new public field on the class",
+        "Makes the property read-only",
+        "Marks the property for serialisation"
+      ],
+      "why": "With `field` you can add logic to one accessor, like trimming text in `set`, and still let the compiler create the backing field.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/field",
+      "since": 14
+    },
+    {
+      "id": "cs-struct-class",
+      "topic": "Types",
+      "question": "What's the main difference between a `struct` and a `class`?",
+      "answer": "A `struct` is a value type and is copied; a `class` is a reference type",
+      "wrong": [
+        "A `struct` can't have methods",
+        "A `class` is always faster than a `struct`",
+        "A `struct` can only hold numbers"
+      ],
+      "why": "Assigning a struct copies its values. Assigning a class instance copies a reference, so both variables point to the same object.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/struct"
+    },
+    {
+      "id": "cs-readonly-const",
+      "topic": "Keywords",
+      "question": "What's the difference between `const` and `readonly` on a field?",
+      "answer": "`const` is fixed when compiling; `readonly` can be set in the constructor",
+      "wrong": [
+        "They're the same",
+        "`readonly` is fixed when compiling; `const` can be set in the constructor",
+        "`const` works on any type; `readonly` only on numbers"
+      ],
+      "why": "A `const` must be a compile-time value, like a number or string. A `readonly` field can hold any value worked out at runtime, but only until the constructor ends.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/readonly",
+      "twin": "java-final-variable"
+    },
+    {
+      "id": "cs-ref-out",
+      "topic": "Methods",
+      "question": "What's the difference between `ref` and `out` parameters?",
+      "answer": "A `ref` argument must be set before the call; an `out` one must be set by the method",
+      "wrong": [
+        "`ref` is for objects; `out` is for numbers",
+        "`out` passes a copy; `ref` passes the original",
+        "There's none"
+      ],
+      "why": "Both pass the variable itself. `int.TryParse(text, out var n)` is the classic `out`.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/method-parameters"
+    },
+    {
+      "id": "cs-pass-by-value",
+      "topic": "Methods",
+      "question": "Without `ref`, `out` or `in`, how are arguments passed in C#?",
+      "answer": "By value: for a reference type, the value passed is the reference",
+      "wrong": [
+        "Value types by value, reference types by reference",
+        "Always by reference",
+        "By value, with objects deep-copied first"
+      ],
+      "why": "A method can change the object, but reassigning the parameter doesn't change the caller's variable. Add `ref` for that.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/method-parameters",
+      "twin": "java-pass-by-value"
+    },
+    {
+      "id": "cs-abstract-interface",
+      "topic": "OOP",
+      "question": "Which is true of interfaces but not of abstract classes in C#?",
+      "answer": "A class can implement several interfaces but inherit from only one class",
+      "wrong": [
+        "Interfaces can have constructors",
+        "Interfaces can hold instance fields",
+        "Only interfaces can have `abstract` members"
+      ],
+      "why": "Like Java, C# has single inheritance of classes. An abstract class can keep state; an interface is a contract.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/interface",
+      "twin": "java-abstract-interface"
+    },
+    {
+      "id": "cs-default-interface",
+      "topic": "OOP",
+      "question": "Can a C# interface member have a body?",
+      "answer": "Yes: default interface members, which implementing classes get unless they implement it",
+      "wrong": [
+        "No, never",
+        "Only `private` members",
+        "Only in `abstract` interfaces"
+      ],
+      "why": "Default members let you add a method to an interface without breaking every class that implements it.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/interface#default-interface-members",
+      "since": 8,
+      "twin": "java-default-methods"
+    },
+    {
+      "id": "cs-no-checked-exceptions",
+      "topic": "Exceptions",
+      "question": "Does C# have checked exceptions like Java?",
+      "answer": "No: methods don't declare what they throw, and nothing forces you to catch",
+      "wrong": [
+        "Yes, with the `throws` keyword",
+        "Yes, but only for `IOException`",
+        "Only in `async` methods"
+      ],
+      "why": "In C#, every exception is unchecked. Document what a method throws in its XML comments.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/fundamentals/exceptions/",
+      "twin": "java-checked-exceptions"
+    },
+    {
+      "id": "cs-using",
+      "topic": "Resources",
+      "question": "What does a `using` statement or declaration do?",
+      "answer": "Calls `Dispose()` on the object when the scope ends",
+      "wrong": [
+        "Imports a namespace for that block",
+        "Locks the object so other threads wait",
+        "Keeps the object in memory forever"
+      ],
+      "why": "`using var file = File.OpenRead(path);` disposes `file` at the end of the block, even if an exception is thrown.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/statements/using",
+      "twin": "java-try-with-resources"
+    },
+    {
+      "id": "cs-static",
+      "topic": "Keywords",
+      "question": "What is a `static class`?",
+      "answer": "A class that can't be instantiated and holds only static members",
+      "wrong": [
+        "A class whose fields can't change",
+        "A class that can't be inherited but can be instantiated",
+        "A class loaded only once per thread"
+      ],
+      "why": "`Math` and `Console` are static classes. Extension methods have to live in one.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members",
+      "twin": "java-static"
+    },
+    {
+      "id": "cs-default-access",
+      "topic": "Access",
+      "question": "In C#, what access does a class member with no modifier have?",
+      "answer": "`private`",
+      "wrong": ["`public`", "`internal`", "`protected`"],
+      "why": "Members default to `private`. A top-level class with no modifier is `internal`.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers",
+      "twin": "java-package-private"
+    },
+    {
+      "id": "cs-internal",
+      "topic": "Access",
+      "question": "What does `internal` mean?",
+      "answer": "Visible anywhere in the same assembly, but not outside it",
+      "wrong": [
+        "Visible only inside the class",
+        "Visible only to subclasses",
+        "Visible only in the same namespace"
+      ],
+      "why": "An assembly is usually one project's DLL. `internal` hides helpers from code that references it.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/internal"
+    },
+    {
+      "id": "cs-generics-runtime",
+      "topic": "Generics",
+      "question": "How do C# generics differ from Java's at runtime?",
+      "answer": "The type arguments are kept, so `List<int>` and `List<string>` are different types",
+      "wrong": [
+        "They're erased at compile time, as in Java",
+        "C# generics can't hold value types",
+        "They're resolved by reflection on every call"
+      ],
+      "why": "Because they're kept, `List<int>` stores plain `int`s without boxing, and `typeof(T)` works.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/programming-guide/generics/generics-in-the-run-time",
+      "twin": "java-type-erasure"
+    },
+    {
+      "id": "cs-records",
+      "topic": "Types",
+      "question": "What does a `record` give you that a plain `class` doesn't?",
+      "answer": "Value equality, a readable `ToString()`, and copies with `with`",
+      "wrong": [
+        "Automatic saving to a database",
+        "Mutable fields with setters",
+        "Faster method calls"
+      ],
+      "why": "Two records with the same values are equal. `p with { X = 5 }` makes a copy with one value changed.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/record",
+      "since": 9,
+      "twin": "java-records"
+    },
+    {
+      "id": "cs-var",
+      "topic": "Types",
+      "question": "What does `var` do in `var list = new List<string>();`?",
+      "answer": "The compiler works out the type; the variable is still statically typed",
+      "wrong": [
+        "Makes `list` dynamic",
+        "Lets `list` hold any type later",
+        "Makes `list` a constant"
+      ],
+      "why": "`list` is a `List<string>`. For a type checked only at runtime, C# has `dynamic`, which is a different thing.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/statements/declarations#implicitly-typed-local-variables",
+      "twin": "java-var"
+    },
+    {
+      "id": "cs-nullable-value",
+      "topic": "Null",
+      "question": "What does `int?` mean?",
+      "answer": "An `int` that can also be `null`",
+      "wrong": [
+        "An `int` that might overflow",
+        "An optional method parameter",
+        "An `int` that's checked at runtime"
+      ],
+      "why": "`int?` is short for `Nullable<int>`. Check `HasValue`, or use `??` for a fallback.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/nullable-value-types"
+    },
+    {
+      "id": "cs-nullable-reference",
+      "topic": "Null",
+      "question": "With nullable reference types on, what does `string?` mean?",
+      "answer": "It may be `null`, and the compiler warns if you use it without checking",
+      "wrong": [
+        "It can never be `null`",
+        "It throws if you assign `null`",
+        "It's a different type from `string` at runtime"
+      ],
+      "why": "It's a compile-time check only: the warnings help you avoid `NullReferenceException`.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/nullable-references",
+      "since": 8
+    },
+    {
+      "id": "cs-null-coalescing",
+      "topic": "Null",
+      "question": "What does `a ?? b` give?",
+      "answer": "`a` if it isn't `null`, otherwise `b`",
+      "wrong": [
+        "`b` if it isn't `null`, otherwise `a`",
+        "`true` if both are `null`",
+        "`a` and `b` joined together"
+      ],
+      "why": "`??=` does the same for assignment: `name ??= \"guest\";` sets `name` only if it's `null`.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/operators/null-coalescing-operator"
+    },
+    {
+      "id": "cs-null-conditional-assignment",
+      "topic": "Null",
+      "question": "In C# 14, what does `customer?.Order = order;` do?",
+      "answer": "Assigns `Order` only if `customer` isn't `null`",
+      "wrong": [
+        "Throws if `customer` is `null`",
+        "Creates a new `customer` if it's `null`",
+        "It doesn't compile"
+      ],
+      "why": "Before C# 14, `?.` only worked for reading. Now it works on the left of `=` too, and the right side isn't evaluated when it's `null`.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-14#null-conditional-assignment",
+      "since": 14
+    },
+    {
+      "id": "cs-extension-members",
+      "topic": "Methods",
+      "question": "What do C# 14's `extension` blocks let you add to a type you don't own?",
+      "answer": "Extension properties and static members, not only methods",
+      "wrong": [
+        "Private fields",
+        "A new base class",
+        "Nothing new: they're another syntax for the same methods"
+      ],
+      "why": "Inside `extension(string s) { ... }` you can declare properties like `s.IsBlank` as well as methods.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/extension",
+      "since": 14
+    },
+    {
+      "id": "cs-primary-constructors",
+      "topic": "OOP",
+      "question": "What does `class Point(int x, int y)` declare?",
+      "answer": "A primary constructor whose parameters are in scope in the whole class",
+      "wrong": [
+        "A record with properties `x` and `y`",
+        "Two public fields called `x` and `y`",
+        "A struct, not a class"
+      ],
+      "why": "Unlike in a record, the parameters don't become public properties. Use them in fields, properties and methods.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/whats-new/tutorials/primary-constructors",
+      "since": 12
+    },
+    {
+      "id": "cs-collection-expressions",
+      "topic": "Collections",
+      "question": "What is `[1, 2, 3]` in `int[] a = [1, 2, 3];`?",
+      "answer": "A collection expression, which also works for lists and spans",
+      "wrong": [
+        "An array only, as before",
+        "A tuple of three values",
+        "An attribute"
+      ],
+      "why": "`List<int> l = [1, 2, 3];` works too, and `..` spreads another collection into one: `[..a, 4]`.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/operators/collection-expressions",
+      "since": 12
+    },
+    {
+      "id": "cs-virtual",
+      "topic": "OOP",
+      "question": "Can you override a C# method that isn't marked `virtual`?",
+      "answer": "No: methods aren't virtual unless you say so",
+      "wrong": [
+        "Yes, every method can be overridden",
+        "Yes, with the `new` keyword",
+        "Only in the same file"
+      ],
+      "why": "Unlike Java, C# needs `virtual` on the base method and `override` on the new one. `new` only hides it.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/virtual"
+    },
+    {
+      "id": "cs-sealed",
+      "topic": "OOP",
+      "question": "What does `sealed` on a class mean?",
+      "answer": "No other class can inherit from it",
+      "wrong": [
+        "Its fields can't change",
+        "It can't be instantiated",
+        "It's only visible in its assembly"
+      ],
+      "why": "`string` is sealed. `sealed override` on a method stops further overriding.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/sealed",
+      "twin": "java-final-class"
+    },
+    {
+      "id": "cs-linq-deferred",
+      "topic": "LINQ",
+      "question": "When does a LINQ query like `list.Where(x => x > 2)` run?",
+      "answer": "When you go through its results, like in `foreach` or `ToList()`",
+      "wrong": [
+        "As soon as `Where` is called",
+        "On a background thread, straight away",
+        "Each time `list` changes"
+      ],
+      "why": "This is deferred execution. Going through the query twice runs it twice, so call `ToList()` to keep the results.",
+      "source": "https://learn.microsoft.com/dotnet/standard/linq/deferred-execution-lazy-evaluation",
+      "twin": "java-streams-lazy"
+    },
+    {
+      "id": "cs-await",
+      "topic": "Async",
+      "question": "What does `await` do?",
+      "answer": "Pauses the method until the task finishes, without blocking the thread",
+      "wrong": [
+        "Blocks the thread until the task finishes",
+        "Starts the task on a new thread",
+        "Cancels the task if it takes too long"
+      ],
+      "why": "While it waits, the thread can do other work, like keeping a UI responsive or serving other requests.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/asynchronous-programming/"
+    },
+    {
+      "id": "cs-async-void",
+      "topic": "Async",
+      "question": "Why should you avoid `async void` methods?",
+      "answer": "Callers can't await them or catch their exceptions",
+      "wrong": [
+        "They run synchronously",
+        "They can't use `await` inside",
+        "They're slower than `async Task`"
+      ],
+      "why": "Return `Task` instead. `async void` is only for event handlers.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/asynchronous-programming/async-return-types#void-return-type"
+    },
+    {
+      "id": "cs-boxing",
+      "topic": "Types",
+      "question": "What is boxing?",
+      "answer": "Wrapping a value type in an object on the heap",
+      "wrong": [
+        "Converting a `double` to an `int`",
+        "Putting objects in an array",
+        "Encrypting a value"
+      ],
+      "why": "`object o = 42;` boxes the `int`. It costs an allocation, which is why generic collections avoid it.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/programming-guide/types/boxing-and-unboxing",
+      "twin": "java-primitives-wrappers"
+    },
+    {
+      "id": "cs-properties",
+      "topic": "Properties",
+      "question": "What's the difference between a field and a property?",
+      "answer": "A property has `get` and `set` accessors that can run code; a field is just storage",
+      "wrong": [
+        "A field can be `public`; a property can't",
+        "Properties are stored on disk",
+        "There's none"
+      ],
+      "why": "`public string Name { get; set; }` looks like a field to callers but can add checks later without changing them.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/programming-guide/classes-and-structs/properties"
+    },
+    {
+      "id": "cs-delegates",
+      "topic": "Methods",
+      "question": "What is a delegate?",
+      "answer": "A type that holds a reference to a method with a given signature",
+      "wrong": [
+        "A class that forwards calls to another class",
+        "A thread that runs a method",
+        "A method marked `virtual`"
+      ],
+      "why": "`Func<int, int>` and `Action<string>` are ready-made delegates. Lambdas convert to them.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/programming-guide/delegates/"
+    },
+    {
+      "id": "cs-pattern-matching",
+      "topic": "Types",
+      "question": "What does `if (shape is Circle c)` do?",
+      "answer": "Checks that `shape` is a `Circle` and, if so, puts it in `c`",
+      "wrong": [
+        "Casts `shape` and throws if it isn't a `Circle`",
+        "Creates a new `Circle` called `c`",
+        "Compares `shape` to `c` by value"
+      ],
+      "why": "One step instead of a check and a cast. `switch` expressions take patterns too.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/fundamentals/functional/pattern-matching",
+      "twin": "java-switch-patterns"
+    },
+    {
+      "id": "cs-equals-hashcode",
+      "topic": "Objects",
+      "question": "If you override `Equals`, what else should you override?",
+      "answer": "`GetHashCode`, so equal objects have equal hash codes",
+      "wrong": ["`ToString`", "`CompareTo`", "Nothing else"],
+      "why": "`Dictionary` and `HashSet` look objects up by hash code first. Records do both for you.",
+      "source": "https://learn.microsoft.com/dotnet/csharp/programming-guide/statements-expressions-operators/how-to-define-value-equality-for-a-type",
+      "twin": "java-hashcode-equals"
+    }
+  ],
+  "versions": [14, 12]
+}

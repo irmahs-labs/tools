@@ -7,6 +7,8 @@ import { Logo as FoodLogo } from "./tools/anime-game-food/components/logo";
 import { FOOD_HOME } from "./tools/anime-game-food/paths";
 import { Logo as CharacterLogo } from "./tools/character-maker/components/logo";
 import { CHARACTER_HOME } from "./tools/character-maker/paths";
+import { Logo as FlashcardsLogo } from "./tools/dev-flashcards/components/logo";
+import { FLASHCARDS_HOME } from "./tools/dev-flashcards/paths";
 
 /**
  * Every tool on the site. Adding one is an entry here and a folder under
@@ -39,6 +41,18 @@ export const TOOLS: readonly Tool[] = [
       { href: FOOD_HOME, name: { en: "Get a dish", fr: "Tirer un plat" } },
     ],
     slug: "anime-game-food",
+  },
+  {
+    Logo: FlashcardsLogo,
+    blurb: {
+      en: "Multiple-choice cards on Java, Spring Boot, C#, .NET, React and Angular, checked against the official docs. Missed cards come back sooner.",
+      fr: "Des cartes à choix multiples sur Java, Spring Boot, C#, .NET, React et Angular, vérifiées dans la doc officielle. Les cartes ratées reviennent plus tôt.",
+    },
+    href: FLASHCARDS_HOME,
+    legend: "dev-flashcards.exe",
+    name: { en: "Dev Flashcards", fr: "Dev Flashcards" },
+    pages: [{ href: FLASHCARDS_HOME, name: { en: "Study", fr: "Réviser" } }],
+    slug: "dev-flashcards",
   },
   {
     Logo: CharacterLogo,

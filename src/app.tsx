@@ -13,8 +13,11 @@ import { Home as CharacterHome } from "./tools/character-maker/components/home";
 import { PackEditor } from "./tools/character-maker/components/pack-editor";
 import { SheetPage } from "./tools/character-maker/components/sheet-page";
 import { characterPageAt } from "./tools/character-maker/paths";
+import { Flashcards } from "./tools/dev-flashcards/components/flashcards";
+import { FLASHCARDS_HOME } from "./tools/dev-flashcards/paths";
 
 type Page =
+  | "flashcards"
   | "food"
   | "hub"
   | "album"
@@ -27,6 +30,10 @@ type Page =
 /** The page at `path`; any address Tools doesn't know is the hub. */
 export const pageAt = (path: string): Page => {
   const bare = withoutTrailingSlashes(path);
+
+  if (bare === FLASHCARDS_HOME) {
+    return "flashcards";
+  }
 
   if (bare === FOOD_HOME) {
     return "food";
@@ -84,6 +91,7 @@ export const App = () => {
       character: `${editing} · ${characters}`,
       "character-pack": `${pack} · ${characters}`,
       "character-sheet": `${sheet} · ${characters}`,
+      flashcards: `Dev Flashcards ${by} Irma HS`,
       food: `Anime & Game Food ${by} Irma HS`,
       characters,
       hub: `Tools ${by} Irma HS`,
@@ -92,6 +100,10 @@ export const App = () => {
 
     document.title = titles[page];
   }, [page, french]);
+
+  if (page === "flashcards") {
+    return <Flashcards />;
+  }
 
   if (page === "food") {
     return <Food />;

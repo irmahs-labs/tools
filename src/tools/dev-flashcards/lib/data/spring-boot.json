@@ -1,0 +1,333 @@
+{
+  "id": "spring-boot",
+  "name": "Spring Boot 4",
+  "group": "java",
+  "cards": [
+    {
+      "id": "sb-springbootapplication",
+      "topic": "Setup",
+      "question": "What does `@SpringBootApplication` combine?",
+      "answer": "`@SpringBootConfiguration`, `@EnableAutoConfiguration` and `@ComponentScan`",
+      "wrong": [
+        "`@RestController`, `@Service` and `@Repository`",
+        "`@Bean`, `@Autowired` and `@Value`",
+        "Nothing; it only marks the main class"
+      ],
+      "why": "It's a shortcut for three annotations: the class is a configuration, auto-configuration is on, and components in its package and below are scanned.",
+      "source": "https://docs.spring.io/spring-boot/reference/using/using-the-springbootapplication-annotation.html"
+    },
+    {
+      "id": "sb-constructor-injection",
+      "topic": "Dependency injection",
+      "question": "Which way of injecting required dependencies does the Spring team recommend?",
+      "answer": "Constructor injection",
+      "wrong": [
+        "Field injection with `@Autowired` on the field",
+        "Setter injection",
+        "Looking beans up with `ApplicationContext.getBean()`"
+      ],
+      "why": "Constructor injection lets fields be `final`, makes required dependencies explicit, and makes the class easy to test without Spring.",
+      "source": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html"
+    },
+    {
+      "id": "sb-auto-configuration",
+      "topic": "Setup",
+      "question": "What does auto-configuration do?",
+      "answer": "Sets up beans from what's on the classpath, and backs off when you define your own",
+      "wrong": [
+        "Generates your controllers from the database",
+        "Updates your dependencies to their latest versions",
+        "Writes `application.properties` for you"
+      ],
+      "why": "Add a database driver and Boot configures a `DataSource`. Define your own `DataSource` bean and Boot's steps aside.",
+      "source": "https://docs.spring.io/spring-boot/reference/using/auto-configuration.html"
+    },
+    {
+      "id": "sb-starters",
+      "topic": "Setup",
+      "question": "What is a Spring Boot starter?",
+      "answer": "One dependency that brings in a tested set of libraries for one job",
+      "wrong": [
+        "A template project you copy",
+        "The class with the `main` method",
+        "A script that starts the server"
+      ],
+      "why": "Starters are named `spring-boot-starter-*`. You add one and get the libraries and versions that work together.",
+      "source": "https://docs.spring.io/spring-boot/reference/using/build-systems.html#using.build-systems.starters"
+    },
+    {
+      "id": "sb-profiles",
+      "topic": "Configuration",
+      "question": "What are profiles for?",
+      "answer": "Switching configuration and beans per environment, like `dev` or `prod`",
+      "wrong": [
+        "Measuring how fast the app runs",
+        "Storing each user's settings",
+        "Choosing which JDK to run on"
+      ],
+      "why": "With the `dev` profile active, `application-dev.properties` is read on top of `application.properties`, and `@Profile(\"dev\")` beans are created.",
+      "source": "https://docs.spring.io/spring-boot/reference/features/profiles.html"
+    },
+    {
+      "id": "sb-config-precedence",
+      "topic": "Configuration",
+      "question": "A property is in `application.properties` and also set as an environment variable. Which wins?",
+      "answer": "The environment variable",
+      "wrong": [
+        "`application.properties`",
+        "Whichever was changed last",
+        "Neither: the app fails to start"
+      ],
+      "why": "Boot reads many sources in a fixed order. Environment variables come after the packaged properties files, so they override them.",
+      "source": "https://docs.spring.io/spring-boot/reference/features/external-config.html"
+    },
+    {
+      "id": "sb-default-scope",
+      "topic": "Beans",
+      "question": "What is a Spring bean's default scope?",
+      "answer": "Singleton: one instance per application context",
+      "wrong": [
+        "Prototype: a new instance each time",
+        "Request: one per HTTP request",
+        "Session: one per user"
+      ],
+      "why": "Because one instance is shared, a singleton bean should hold no per-request or per-user state.",
+      "source": "https://docs.spring.io/spring-framework/reference/core/beans/factory-scopes.html"
+    },
+    {
+      "id": "sb-prototype-scope",
+      "topic": "Beans",
+      "question": "What does the `prototype` scope mean?",
+      "answer": "A new instance every time the bean is asked for",
+      "wrong": [
+        "One instance per thread",
+        "A bean only used in tests",
+        "A bean that's created lazily, once"
+      ],
+      "why": "Spring creates and hands over a prototype bean, but doesn't manage the rest of its life (no destroy callbacks).",
+      "source": "https://docs.spring.io/spring-framework/reference/core/beans/factory-scopes.html"
+    },
+    {
+      "id": "sb-stereotypes",
+      "topic": "Beans",
+      "question": "What do `@Service`, `@Repository` and `@Controller` have in common?",
+      "answer": "They're all kinds of `@Component`, picked up by component scanning",
+      "wrong": [
+        "They each start a new thread",
+        "They can only be used once per app",
+        "They make a class `final`"
+      ],
+      "why": "The names say what the class is for. Scanning registers each as a bean.",
+      "source": "https://docs.spring.io/spring-framework/reference/core/beans/classpath-scanning.html"
+    },
+    {
+      "id": "sb-repository-exceptions",
+      "topic": "Beans",
+      "question": "What does `@Repository` add on top of `@Component`?",
+      "answer": "Translating database exceptions into Spring's `DataAccessException`",
+      "wrong": [
+        "Writing the SQL queries for you",
+        "Caching every result",
+        "Opening a transaction on every method"
+      ],
+      "why": "Your code can catch one family of exceptions whatever the database or library underneath.",
+      "source": "https://docs.spring.io/spring-framework/reference/core/beans/classpath-scanning.html"
+    },
+    {
+      "id": "sb-restcontroller",
+      "topic": "Web",
+      "question": "What is `@RestController` short for?",
+      "answer": "`@Controller` plus `@ResponseBody`, so return values are written to the response body",
+      "wrong": [
+        "`@Controller` plus `@Service`",
+        "A controller that only accepts `GET`",
+        "A controller that renders HTML templates"
+      ],
+      "why": "Return an object and it's turned into JSON (or another format) instead of being read as a view name.",
+      "source": "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller/ann.html"
+    },
+    {
+      "id": "sb-requestbody",
+      "topic": "Web",
+      "question": "What does `@RequestBody` do on a parameter?",
+      "answer": "Reads the request body and converts it into that object",
+      "wrong": [
+        "Copies the parameter into the response",
+        "Reads one query parameter",
+        "Makes the parameter optional"
+      ],
+      "why": "A message converter does the work, such as Jackson for JSON. Add `@Valid` to check the object too.",
+      "source": "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller/ann-methods/requestbody.html"
+    },
+    {
+      "id": "sb-pathvariable",
+      "topic": "Web",
+      "question": "What's the difference between `@PathVariable` and `@RequestParam`?",
+      "answer": "One reads a part of the path like `/users/{id}`; the other a query parameter like `?page=2`",
+      "wrong": [
+        "One is for `GET`, the other for `POST`",
+        "One reads headers; the other reads cookies",
+        "There's none: they're aliases"
+      ],
+      "why": "`/users/42?page=2` gives `@PathVariable id = 42` and `@RequestParam page = 2`.",
+      "source": "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller/ann-methods/requestparam.html",
+      "twin": "net-binding-sources"
+    },
+    {
+      "id": "sb-transactional",
+      "topic": "Data",
+      "question": "What does `@Transactional` on a method do?",
+      "answer": "Runs it in a transaction: committed if it succeeds, rolled back if it throws",
+      "wrong": [
+        "Makes the method run on a background thread",
+        "Retries the method until it succeeds",
+        "Logs each SQL statement"
+      ],
+      "why": "Spring wraps the bean in a proxy that opens the transaction before the call and ends it after.",
+      "source": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html"
+    },
+    {
+      "id": "sb-transactional-checked",
+      "topic": "Data",
+      "question": "By default, does `@Transactional` roll back on a checked exception?",
+      "answer": "No: only on unchecked ones (`RuntimeException` and `Error`)",
+      "wrong": [
+        "Yes, on every exception",
+        "Only on `SQLException`",
+        "Never: you must roll back yourself"
+      ],
+      "why": "Use `rollbackFor` to roll back on a checked exception too.",
+      "source": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html"
+    },
+    {
+      "id": "sb-self-invocation",
+      "topic": "Data",
+      "question": "Why doesn't `@Transactional` apply when a method calls another method of the same class?",
+      "answer": "The call doesn't go through Spring's proxy, so nothing intercepts it",
+      "wrong": [
+        "Spring only allows one transaction per class",
+        "Private methods are always transactional",
+        "The second method's annotation replaces the first"
+      ],
+      "why": "The proxy only sees calls from outside the bean. A call on `this` skips it.",
+      "source": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html"
+    },
+    {
+      "id": "sb-query-methods",
+      "topic": "Data",
+      "question": "In a Spring Data repository, what does `findByEmail(String email)` do?",
+      "answer": "Spring Data builds the query from the method's name",
+      "wrong": [
+        "Nothing until you write its body",
+        "Searches every table for that email",
+        "Calls a stored procedure named `findByEmail`"
+      ],
+      "why": "Names like `findByLastNameAndAgeGreaterThan` become queries. For anything harder, use `@Query`.",
+      "source": "https://docs.spring.io/spring-data/jpa/reference/repositories/query-methods-details.html"
+    },
+    {
+      "id": "sb-actuator",
+      "topic": "Production",
+      "question": "What is Spring Boot Actuator for?",
+      "answer": "Endpoints to monitor and manage a running app, like health and metrics",
+      "wrong": [
+        "Generating client code from controllers",
+        "Running database migrations",
+        "Hot-reloading code in production"
+      ],
+      "why": "`/actuator/health` is the best known. Only a few endpoints are exposed over HTTP by default.",
+      "source": "https://docs.spring.io/spring-boot/reference/actuator/endpoints.html"
+    },
+    {
+      "id": "sb-springboottest",
+      "topic": "Testing",
+      "question": "What does `@SpringBootTest` do?",
+      "answer": "Starts the whole application context for the test",
+      "wrong": [
+        "Runs a test without Spring at all",
+        "Only loads the web layer",
+        "Starts a real browser"
+      ],
+      "why": "It's the widest kind of test, and the slowest. Slice tests like `@WebMvcTest` load less.",
+      "source": "https://docs.spring.io/spring-boot/reference/testing/spring-boot-applications.html"
+    },
+    {
+      "id": "sb-webmvctest",
+      "topic": "Testing",
+      "question": "What does `@WebMvcTest` load?",
+      "answer": "Only the MVC layer, like controllers and their advice, not services or repositories",
+      "wrong": [
+        "The whole application",
+        "Only the database",
+        "Nothing: it's for plain unit tests"
+      ],
+      "why": "Dependencies like services are replaced with mocks, so the test stays fast and focused.",
+      "source": "https://docs.spring.io/spring-boot/reference/testing/spring-boot-applications.html"
+    },
+    {
+      "id": "sb-embedded-server",
+      "topic": "Web",
+      "question": "How does a Spring Boot web app run without being deployed to a separate server?",
+      "answer": "It embeds the web server, Tomcat by default, inside the app",
+      "wrong": [
+        "It compiles to native code that serves HTTP itself",
+        "It uses the JDK's built-in browser",
+        "It can't: it always needs a separate server"
+      ],
+      "why": "You run it like any Java program: `java -jar app.jar`.",
+      "source": "https://docs.spring.io/spring-boot/reference/web/servlet.html"
+    },
+    {
+      "id": "sb-bean-annotation",
+      "topic": "Beans",
+      "question": "What does `@Bean` on a method in a `@Configuration` class do?",
+      "answer": "Registers the object the method returns as a bean",
+      "wrong": [
+        "Runs the method on every request",
+        "Marks the method as an HTTP endpoint",
+        "Makes the method `static`"
+      ],
+      "why": "Use `@Bean` for objects you can't annotate yourself, like a class from another library.",
+      "source": "https://docs.spring.io/spring-framework/reference/core/beans/java/bean-annotation.html"
+    },
+    {
+      "id": "sb-qualifier",
+      "topic": "Dependency injection",
+      "question": "Two beans have the same type. How do you choose which one is injected?",
+      "answer": "Mark one `@Primary`, or name the one you want with `@Qualifier`",
+      "wrong": [
+        "Spring picks one at random",
+        "The one declared first is always used",
+        "You can't: only one bean per type is allowed"
+      ],
+      "why": "Without either, Spring fails at startup because it can't decide.",
+      "source": "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-qualifiers.html"
+    },
+    {
+      "id": "sb-controlleradvice",
+      "topic": "Web",
+      "question": "What is `@ControllerAdvice` (or `@RestControllerAdvice`) for?",
+      "answer": "Handling exceptions for all controllers in one place, with `@ExceptionHandler`",
+      "wrong": [
+        "Logging every request",
+        "Adding security to controllers",
+        "Generating API documentation"
+      ],
+      "why": "One class can turn, say, a `NotFoundException` into a 404 response for every controller.",
+      "source": "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller/ann-advice.html"
+    },
+    {
+      "id": "sb-configuration-properties",
+      "topic": "Configuration",
+      "question": "What does `@ConfigurationProperties(\"mail\")` do on a class?",
+      "answer": "Binds every property starting with `mail.` to that class's fields",
+      "wrong": [
+        "Sends emails with those properties",
+        "Reads only one property called `mail`",
+        "Writes the class's fields to `application.properties`"
+      ],
+      "why": "It's typed, can be validated, and saves writing `@Value` on each field.",
+      "source": "https://docs.spring.io/spring-boot/reference/features/external-config.html#features.external-config.typesafe-configuration-properties"
+    }
+  ]
+}

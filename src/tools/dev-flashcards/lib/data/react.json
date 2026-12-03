@@ -1,0 +1,337 @@
+{
+  "id": "react",
+  "name": "React 19",
+  "group": "front-end",
+  "cards": [
+    {
+      "id": "react-keys",
+      "topic": "Lists",
+      "question": "Why does React want a `key` on each item in a list?",
+      "answer": "So React can tell which item is which between renders",
+      "wrong": [
+        "To style each item",
+        "To sort the list",
+        "Keys are only needed for lists longer than 100 items"
+      ],
+      "why": "Keys let React match items when the list changes, so state stays with the right item. Use a stable id, not the index, if items can move.",
+      "source": "https://react.dev/learn/rendering-lists#keeping-list-items-in-order-with-key"
+    },
+    {
+      "id": "react-rules-of-hooks",
+      "topic": "Hooks",
+      "question": "Where can you call a Hook like `useState`?",
+      "answer": "At the top level of a component or custom Hook",
+      "wrong": [
+        "Anywhere in a component, including inside `if` blocks",
+        "Only inside `useEffect`",
+        "In any JavaScript function"
+      ],
+      "why": "React relies on Hooks being called in the same order on every render, so not inside loops, conditions or nested functions.",
+      "source": "https://react.dev/reference/rules/rules-of-hooks"
+    },
+    {
+      "id": "react-state-snapshot",
+      "topic": "State",
+      "question": "Just after `setCount(count + 1)`, what is `count` in the rest of that handler?",
+      "answer": "Still the old value: state is a snapshot for this render",
+      "wrong": [
+        "The new value",
+        "`undefined` until the next render",
+        "It depends on how fast the browser is"
+      ],
+      "why": "Setting state asks for a new render. The variable in the current render doesn't change.",
+      "source": "https://react.dev/learn/state-as-a-snapshot"
+    },
+    {
+      "id": "react-updater",
+      "topic": "State",
+      "question": "Why write `setCount(c => c + 1)` instead of `setCount(count + 1)`?",
+      "answer": "It works from the latest pending value, so calling it three times adds three",
+      "wrong": [
+        "It's faster",
+        "It skips the re-render",
+        "It's required inside effects"
+      ],
+      "why": "`setCount(count + 1)` three times adds one, because `count` is the same snapshot each time.",
+      "source": "https://react.dev/learn/queueing-a-series-of-state-updates"
+    },
+    {
+      "id": "react-props-readonly",
+      "topic": "Props",
+      "question": "Can a component change its own props?",
+      "answer": "No: props are read-only; use state for values that change",
+      "wrong": [
+        "Yes, by assigning to them",
+        "Yes, but only once",
+        "Only in class components"
+      ],
+      "why": "A parent passes new props by re-rendering. To change something, a child calls a function the parent passed down.",
+      "source": "https://react.dev/learn/passing-props-to-a-component"
+    },
+    {
+      "id": "react-useeffect",
+      "topic": "Effects",
+      "question": "What is `useEffect` for?",
+      "answer": "Keeping a component in sync with something outside React, like a subscription",
+      "wrong": [
+        "Working out values from props",
+        "Handling click events",
+        "Styling the component"
+      ],
+      "why": "Effects run after rendering. Connecting to a chat server or a browser API are typical uses.",
+      "source": "https://react.dev/reference/react/useEffect"
+    },
+    {
+      "id": "react-effect-empty-deps",
+      "topic": "Effects",
+      "question": "When does an Effect with an empty dependency array `[]` run?",
+      "answer": "Once after the component first appears, with its clean-up when it goes away",
+      "wrong": ["After every render", "Never", "Before the first render"],
+      "why": "In development, Strict Mode runs it, cleans up and runs it again once, to catch a missing clean-up.",
+      "source": "https://react.dev/reference/react/useEffect"
+    },
+    {
+      "id": "react-no-effect",
+      "topic": "Effects",
+      "question": "Should you use an Effect to work out a value from props or state?",
+      "answer": "No: work it out while rendering",
+      "wrong": [
+        "Yes, it's what Effects are for",
+        "Yes, with `[]` as dependencies",
+        "Only if the value is a string"
+      ],
+      "why": "An Effect that sets state from other state renders twice and can show stale values. Use `useMemo` if the calculation is slow.",
+      "source": "https://react.dev/learn/you-might-not-need-an-effect"
+    },
+    {
+      "id": "react-strict-mode",
+      "topic": "Rendering",
+      "question": "Why do components render twice in development with `<StrictMode>`?",
+      "answer": "To catch rendering that isn't pure; it only happens in development",
+      "wrong": [
+        "It's a bug in React",
+        "To make the page load faster",
+        "It happens in production too"
+      ],
+      "why": "If rendering twice changes the result, the component has a side effect it shouldn't.",
+      "source": "https://react.dev/reference/react/StrictMode"
+    },
+    {
+      "id": "react-pure",
+      "topic": "Rendering",
+      "question": "What does it mean for a component to be pure?",
+      "answer": "Same inputs, same JSX, and it doesn't change existing variables while rendering",
+      "wrong": [
+        "It has no props",
+        "It uses no Hooks",
+        "It's written as a class"
+      ],
+      "why": "Pure components can be rendered in any order, skipped or repeated, which React relies on.",
+      "source": "https://react.dev/learn/keeping-components-pure"
+    },
+    {
+      "id": "react-useref",
+      "topic": "Hooks",
+      "question": "When should you use `useRef` instead of `useState`?",
+      "answer": "For a value that shouldn't cause a re-render, like a DOM node or a timer id",
+      "wrong": [
+        "For any value shown on screen",
+        "For values shared between components",
+        "Never: `useRef` is old"
+      ],
+      "why": "Changing `ref.current` doesn't re-render. Don't read or write it during rendering.",
+      "source": "https://react.dev/reference/react/useRef"
+    },
+    {
+      "id": "react-usememo",
+      "topic": "Hooks",
+      "question": "What does `useMemo` do?",
+      "answer": "Caches a calculation's result until its dependencies change",
+      "wrong": [
+        "Caches a whole component",
+        "Saves state to localStorage",
+        "Runs a function after rendering"
+      ],
+      "why": "It's for slow calculations. React may throw the cache away, so it's an optimisation, not a guarantee.",
+      "source": "https://react.dev/reference/react/useMemo"
+    },
+    {
+      "id": "react-usecallback",
+      "topic": "Hooks",
+      "question": "What does `useCallback` cache?",
+      "answer": "A function, so it stays the same between renders until its dependencies change",
+      "wrong": [
+        "The value a function returns",
+        "A network response",
+        "The component's state"
+      ],
+      "why": "Useful when passing a function to a child wrapped in `memo`, which would otherwise re-render every time.",
+      "source": "https://react.dev/reference/react/useCallback"
+    },
+    {
+      "id": "react-context",
+      "topic": "State",
+      "question": "What problem does context solve?",
+      "answer": "Passing data deep down the tree without handing props through every level",
+      "wrong": [
+        "Storing data on the server",
+        "Making state update faster",
+        "Sharing state between browser tabs"
+      ],
+      "why": "A theme or the signed-in user are typical. `useContext` reads the nearest provider's value.",
+      "source": "https://react.dev/learn/passing-data-deeply-with-context"
+    },
+    {
+      "id": "react-lifting-state",
+      "topic": "State",
+      "question": "Two sibling components need the same state. What do you do?",
+      "answer": "Lift it up to their closest common parent and pass it down",
+      "wrong": [
+        "Give each one a copy and keep them in sync with Effects",
+        "Store it in a global variable",
+        "Use `useRef` in both"
+      ],
+      "why": "One source of truth, with the parent passing the value and a function to change it.",
+      "source": "https://react.dev/learn/sharing-state-between-components"
+    },
+    {
+      "id": "react-controlled-input",
+      "topic": "Forms",
+      "question": "What is a controlled input?",
+      "answer": "One whose `value` comes from state, updated in `onChange`",
+      "wrong": [
+        "An input that can't be edited",
+        "An input with validation",
+        "An input React doesn't render"
+      ],
+      "why": "React state is the source of truth for what the input shows.",
+      "source": "https://react.dev/reference/react-dom/components/input#controlling-an-input-with-a-state-variable"
+    },
+    {
+      "id": "react-fragment",
+      "topic": "Rendering",
+      "question": "What does `<>...</>` do?",
+      "answer": "Groups elements without adding an extra element to the page",
+      "wrong": [
+        "Makes an empty `<div>`",
+        "Comments out its children",
+        "Renders its children only once"
+      ],
+      "why": "It's a Fragment. Write `<Fragment key={id}>` when the group needs a key.",
+      "source": "https://react.dev/reference/react/Fragment"
+    },
+    {
+      "id": "react-and-zero",
+      "topic": "Rendering",
+      "question": "Why can `{count && <p>New</p>}` show a `0` on the page?",
+      "answer": "When `count` is 0, the expression is 0, and React renders numbers",
+      "wrong": [
+        "It's a bug in React",
+        "Because `<p>` is empty",
+        "React always shows the left side"
+      ],
+      "why": "Make the left side a boolean: `{count > 0 && <p>New</p>}`.",
+      "source": "https://react.dev/learn/conditional-rendering"
+    },
+    {
+      "id": "react-key-reset",
+      "topic": "State",
+      "question": "How can you reset a component's state from its parent?",
+      "answer": "Give it a different `key`",
+      "wrong": [
+        "Call `setState(null)` on it",
+        "Unmount the whole page",
+        "Pass `reset={true}`"
+      ],
+      "why": "A new key makes React treat it as a new component, so its state starts fresh.",
+      "source": "https://react.dev/learn/preserving-and-resetting-state"
+    },
+    {
+      "id": "react-use",
+      "topic": "React 19",
+      "question": "What can the `use` API read?",
+      "answer": "A promise or a context, and unlike Hooks it can be called inside `if`",
+      "wrong": ["Only a context", "A ref", "Any variable"],
+      "why": "Reading a promise with `use` suspends the component until it resolves, showing the nearest `Suspense` fallback.",
+      "source": "https://react.dev/reference/react/use"
+    },
+    {
+      "id": "react-form-actions",
+      "topic": "React 19",
+      "question": "In React 19, what happens when you pass a function to `<form action={...}>`?",
+      "answer": "React calls it with the form's `FormData` when the form is submitted",
+      "wrong": [
+        "The form posts to that function's URL",
+        "Nothing: `action` only takes a string",
+        "The function runs on every keystroke"
+      ],
+      "why": "React tracks the pending state and resets the form when an uncontrolled form's action succeeds.",
+      "source": "https://react.dev/reference/react-dom/components/form"
+    },
+    {
+      "id": "react-useoptimistic",
+      "topic": "React 19",
+      "question": "What is `useOptimistic` for?",
+      "answer": "Showing the expected result straight away while an async action finishes",
+      "wrong": [
+        "Making renders faster",
+        "Retrying failed requests",
+        "Caching server data"
+      ],
+      "why": "Like a message appearing as sent before the server answers. If it fails, the real state comes back.",
+      "source": "https://react.dev/reference/react/useOptimistic"
+    },
+    {
+      "id": "react-server-components",
+      "topic": "React 19",
+      "question": "What's special about Server Components?",
+      "answer": "They render ahead of time on the server, so their own code isn't sent to the browser",
+      "wrong": [
+        "They can use `useState` and `useEffect`",
+        "They run in a web worker",
+        "They can only render text"
+      ],
+      "why": "They can read data directly, but can't use state or effects. Mark interactive parts with `'use client'`.",
+      "source": "https://react.dev/reference/rsc/server-components"
+    },
+    {
+      "id": "react-use-client",
+      "topic": "React 19",
+      "question": "What does `'use client'` at the top of a file do?",
+      "answer": "Marks where Client Components start, code that also runs in the browser",
+      "wrong": [
+        "Makes the file run only on the server",
+        "Turns off server rendering for the whole app",
+        "Imports React automatically"
+      ],
+      "why": "Everything that file imports becomes part of the client bundle.",
+      "source": "https://react.dev/reference/rsc/use-client"
+    },
+    {
+      "id": "react-compiler",
+      "topic": "React 19",
+      "question": "What does React Compiler do?",
+      "answer": "Adds memoisation for you when building, so you need `useMemo` and `memo` less",
+      "wrong": [
+        "Turns React into plain HTML",
+        "Checks your types",
+        "Compiles JSX to JavaScript"
+      ],
+      "why": "It works out what can be cached from your components' code, as long as they follow the rules of React.",
+      "source": "https://react.dev/learn/react-compiler"
+    },
+    {
+      "id": "react-ref-prop",
+      "topic": "React 19",
+      "question": "In React 19, how do you pass a `ref` to your own function component?",
+      "answer": "As a normal `ref` prop: `forwardRef` isn't needed any more",
+      "wrong": [
+        "Only with `forwardRef`",
+        "Function components can't take refs",
+        "Through context"
+      ],
+      "why": "The component reads `ref` from its props and passes it to a DOM element.",
+      "source": "https://react.dev/blog/2024/12/05/react-19#ref-as-a-prop"
+    }
+  ]
+}

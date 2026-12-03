@@ -364,6 +364,10 @@ test("contacts no other site but the account service, on every tool, photo and f
   await page.goto("/anime-game-food");
   await page.getByRole("button", { name: "give me a dish" }).click();
   await expect(page.getByRole("article")).toBeVisible();
+  await page.goto("/dev-flashcards");
+  await page.getByRole("button", { name: "start" }).click();
+  await page.keyboard.press("1");
+  await expect(page.getByRole("link", { name: /Read more/u })).toBeVisible();
 
   expect([...elsewhere]).toEqual([]);
 });
@@ -388,6 +392,7 @@ for (const path of [
   "/album-cover-maker/make",
   "/anime-game-food",
   "/character-maker",
+  "/dev-flashcards",
 ]) {
   test(`${path} fits a phone screen without sideways scrolling`, async ({
     page,
@@ -465,4 +470,22 @@ test("Anime & Game Food draws a dish with its ingredients", async ({
   await expect(
     page.getByRole("button", { name: "another dish" })
   ).toBeVisible();
+});
+
+test("Dev Flashcards marks the answer, and keeps progress after a reload", async ({
+  page,
+}) => {
+  await page.goto("/dev-flashcards");
+  await page.getByRole("button", { name: "C# + .NET" }).click();
+  await page.getByRole("button", { name: "start" }).click();
+
+  const card = page.getByRole("article");
+  await card.locator(".flash-option").first().click();
+  await expect(card.locator(".flash-option.right")).toHaveCount(1);
+  await expect(page.getByRole("button", { name: "next card" })).toBeVisible();
+
+  await page.reload();
+  await expect(page.getByRole("checkbox", { name: "C#" })).toBeChecked();
+  // 58 C# 14 and .NET cards, one answered: due again today only if missed
+  await expect(page.getByText(/^[01] due · 57 new$/u)).toBeVisible();
 });
