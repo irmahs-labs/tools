@@ -1,0 +1,2413 @@
+{
+  "id": "food-wars",
+  "kind": "anime",
+  "name": "Food Wars!",
+  "notes": "From Irma’s Obsidian note food-wars-notes.md, in story order, dish names as the note gives them. Ingredients are simplified to what you’d buy: a variety or a cut is the plain ingredient (sea bream is fish, Japanese yam is yam, clarified butter is butter), a sauce, stock or garnish is its main ingredients, and amounts and techniques are left out.",
+  "scenes": {
+    "disgusting": {
+      "en": "Disgusting dishes",
+      "fr": "Plats immondes"
+    },
+    "s1-breakfast": {
+      "en": "Season 1 · Training camp breakfast buffet (eggs)",
+      "fr": "Saison 1 · Buffet du petit-déjeuner du camp (œufs)"
+    },
+    "s1-camp": {
+      "en": "Season 1 · Training camp",
+      "fr": "Saison 1 · Camp d’entraînement"
+    },
+    "s1-curry": {
+      "en": "Season 1 · Autumn Election preliminaries (curry)",
+      "fr": "Saison 1 · Qualifications de l’Élection d’automne (curry)"
+    },
+    "s1-diner": {
+      "en": "Season 1 · Yukihira diner and early Tōtsuki days",
+      "fr": "Saison 1 · Le restaurant Yukihira et les débuts à Tōtsuki"
+    },
+    "s1-donburi": {
+      "en": "Season 1 · Donburi duel, Sōma vs Mito Ikumi",
+      "fr": "Saison 1 · Duel de donburi, Sōma contre Mito Ikumi"
+    },
+    "s1-joichiro": {
+      "en": "Season 1 · Yukihira Jōichirō’s cooking",
+      "fr": "Saison 1 · La cuisine de Yukihira Jōichirō"
+    },
+    "s1-other": {
+      "en": "Season 1 · First-year dishes",
+      "fr": "Saison 1 · Plats de première année"
+    },
+    "s1-polar": {
+      "en": "Season 1 · Polar Star dorm",
+      "fr": "Saison 1 · Le foyer de l’Étoile polaire"
+    },
+    "s2-after": {
+      "en": "Season 2 · After the Autumn Election",
+      "fr": "Saison 2 · Après l’Élection d’automne"
+    },
+    "s2-bento": {
+      "en": "Season 2 · Autumn Election quarterfinals (bento)",
+      "fr": "Saison 2 · Quarts de finale de l’Élection d’automne (bento)"
+    },
+    "s2-burger": {
+      "en": "Season 2 · Autumn Election quarterfinals (hamburger)",
+      "fr": "Saison 2 · Quarts de finale de l’Élection d’automne (hamburger)"
+    },
+    "s2-dessert": {
+      "en": "Season 2 · Autumn Election quarterfinals (dessert)",
+      "fr": "Saison 2 · Quarts de finale de l’Élection d’automne (dessert)"
+    },
+    "s2-final": {
+      "en": "Season 2 · Autumn Election final (Pacific saury)",
+      "fr": "Saison 2 · Finale de l’Élection d’automne (balaou du Japon)"
+    },
+    "s2-ramen": {
+      "en": "Season 2 · Autumn Election quarterfinals (ramen)",
+      "fr": "Saison 2 · Quarts de finale de l’Élection d’automne (ramen)"
+    },
+    "s2-semi": {
+      "en": "Season 2 · Autumn Election semifinals (main dish)",
+      "fr": "Saison 2 · Demi-finales de l’Élection d’automne (plat principal)"
+    },
+    "s3-central": {
+      "en": "Season 3 · The Central era",
+      "fr": "Saison 3 · L’ère de Central"
+    },
+    "s3-eizan": {
+      "en": "Season 3 · Shokugeki against Eizan",
+      "fr": "Saison 3 · Shokugeki contre Eizan"
+    },
+    "s3-exams": {
+      "en": "Season 3 · Promotion exams in Hokkaidō",
+      "fr": "Saison 3 · Examens de passage à Hokkaidō"
+    },
+    "s3-moon": {
+      "en": "Season 3 · Moon Banquet Festival",
+      "fr": "Saison 3 · Festival du banquet de la lune"
+    },
+    "s3-team1": {
+      "en": "Season 3 · Team shokugeki, first round",
+      "fr": "Saison 3 · Shokugeki par équipes, premier tour"
+    },
+    "s3-training": {
+      "en": "Season 3 · Team shokugeki training (hachis Parmentier)",
+      "fr": "Saison 3 · Entraînement au shokugeki par équipes (hachis Parmentier)"
+    },
+    "s4-final": {
+      "en": "Season 4 · Team shokugeki, final round",
+      "fr": "Saison 4 · Shokugeki par équipes, dernier tour"
+    },
+    "s4-team2": {
+      "en": "Season 4 · Team shokugeki, second round",
+      "fr": "Saison 4 · Shokugeki par équipes, deuxième tour"
+    },
+    "s4-team3": {
+      "en": "Season 4 · Team shokugeki, third round",
+      "fr": "Saison 4 · Shokugeki par équipes, troisième tour"
+    },
+    "s4-team4": {
+      "en": "Season 4 · Team shokugeki, fourth round",
+      "fr": "Saison 4 · Shokugeki par équipes, quatrième tour"
+    },
+    "s5-blue": {
+      "en": "Season 5 · BLUE",
+      "fr": "Saison 5 · BLUE"
+    },
+    "s5-blue-soup": {
+      "en": "Season 5 · BLUE preliminaries (soup)",
+      "fr": "Saison 5 · Qualifications du BLUE (soupe)"
+    },
+    "s5-summer": {
+      "en": "Season 5 · Summer exam",
+      "fr": "Saison 5 · Examen d’été"
+    },
+    "ova": {
+      "en": "OVAs",
+      "fr": "OVA"
+    }
+  },
+  "dishes": [
+    {
+      "name": "Fried rice",
+      "cook": "Yukihira diner",
+      "scene": "s1-diner",
+      "ingredients": ["rice"],
+      "blurb": {
+        "en": "The Yukihira diner’s everyday fried rice.",
+        "fr": "Le riz sauté de tous les jours du restaurant Yukihira."
+      }
+    },
+    {
+      "name": "Roast Pork, Just Kidding",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-diner",
+      "ingredients": ["bacon", "potato"],
+      "blurb": {
+        "en": "A whole potato wrapped in bacon and roasted until crisp.",
+        "fr": "Une pomme de terre entière enroulée de bacon et rôtie jusqu’à être croustillante."
+      }
+    },
+    {
+      "name": "Transforming Furikake Gohan",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-diner",
+      "ingredients": [
+        "rice",
+        "scallion",
+        "egg",
+        "chicken",
+        "onion",
+        "bonito flakes",
+        "sake",
+        "mirin",
+        "soy sauce",
+        "ginger",
+        "sugar",
+        "salt"
+      ],
+      "blurb": {
+        "en": "Rice topped with a jellied furikake that melts into the warm rice.",
+        "fr": "Du riz garni d’un furikake en gelée qui fond dans le riz chaud."
+      }
+    },
+    {
+      "name": "Bœuf Bourguignon",
+      "cook": "Yukihira Sōma and Tadokoro Megumi",
+      "scene": "s1-diner",
+      "ingredients": [
+        "beef",
+        "onion",
+        "mushroom",
+        "carrot",
+        "cauliflower",
+        "garlic",
+        "butter",
+        "honey",
+        "bouquet garni",
+        "salt",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "Beef braised with mushrooms and carrots, made tender with honey.",
+        "fr": "Du bœuf braisé avec champignons et carottes, attendri au miel."
+      }
+    },
+    {
+      "name": "Improvised Mackerel Burger Meal",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-diner",
+      "ingredients": ["fish", "egg", "onion"],
+      "blurb": {
+        "en": "A hamburger steak made from mackerel instead of beef.",
+        "fr": "Un steak haché fait de maquereau plutôt que de bœuf."
+      }
+    },
+    {
+      "name": "Pepper Mackerel with a Purée Garnish",
+      "cook": "Isshiki Satoshi",
+      "scene": "s1-polar",
+      "ingredients": ["fish", "cabbage", "sanshō pepper"],
+      "blurb": {
+        "en": "Grilled mackerel with sanshō pepper on a smooth cabbage purée.",
+        "fr": "Du maquereau grillé au poivre sanshō sur une purée de chou onctueuse."
+      }
+    },
+    {
+      "name": "Revamped Mackerel Onigiri Chazuke",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-polar",
+      "ingredients": ["fish", "rice", "kombu tea"],
+      "blurb": {
+        "en": "Mackerel rice balls with kombu tea poured over.",
+        "fr": "Des boulettes de riz au maquereau, arrosées de thé au kombu."
+      }
+    },
+    {
+      "name": "Three Kinds of Onigiri",
+      "cook": "Tadokoro Megumi",
+      "scene": "s1-polar",
+      "ingredients": [
+        "rice",
+        "chicken",
+        "seaweed",
+        "cheese",
+        "pork",
+        "miso",
+        "sake",
+        "honey",
+        "garlic"
+      ],
+      "blurb": {
+        "en": "Three rice balls: chicken, kombu and cheese, and miso pork.",
+        "fr": "Trois onigiri : poulet, kombu et fromage, et porc au miso."
+      }
+    },
+    {
+      "name": "Beef Cutlet Don",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-donburi",
+      "ingredients": ["beef", "egg", "rice"],
+      "blurb": {
+        "en": "A beef cutlet bowl bound with quail and hen eggs.",
+        "fr": "Un bol de bœuf pané lié aux œufs de caille et de poule."
+      }
+    },
+    {
+      "name": "Sukiyaki Don",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-donburi",
+      "ingredients": ["beef", "beef fat", "egg", "rice"],
+      "blurb": {
+        "en": "Sukiyaki beef over rice, topped with a poached egg.",
+        "fr": "Du bœuf façon sukiyaki sur du riz, coiffé d’un œuf poché."
+      }
+    },
+    {
+      "name": "Chaliapin Steak Don",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-donburi",
+      "ingredients": [
+        "beef",
+        "rice",
+        "pickled plum",
+        "wine",
+        "onion",
+        "soy sauce"
+      ],
+      "blurb": {
+        "en": "Onion-tenderised steak over pickled-plum rice with red wine sauce.",
+        "fr": "Un steak attendri à l’oignon sur un riz à la prune umeboshi, sauce au vin rouge."
+      }
+    },
+    {
+      "name": "A5 Japanese Beef Roti Don",
+      "cook": "Mito Ikumi",
+      "scene": "s1-donburi",
+      "ingredients": ["beef", "garlic", "rice"],
+      "blurb": {
+        "en": "Slices of roast beef over garlic rice.",
+        "fr": "Des tranches de rôti de bœuf sur un riz à l’ail."
+      }
+    },
+    {
+      "name": "Aigamo Grilled with Spices",
+      "cook": "Aldini Takumi and Aldini Isami",
+      "scene": "s1-camp",
+      "ingredients": ["duck", "spices", "salsa verde"],
+      "blurb": {
+        "en": "Spiced roast duck with a Japanese-style green sauce.",
+        "fr": "Du canard rôti aux épices, avec une sauce verte à la japonaise."
+      }
+    },
+    {
+      "name": "Char Okakiage",
+      "cook": "Yukihira Sōma and Tadokoro Megumi",
+      "scene": "s1-camp",
+      "ingredients": ["fish", "rice cracker", "egg", "oil", "sanshō pepper"],
+      "blurb": {
+        "en": "Fish tempura crusted in crushed rice crackers instead of panko.",
+        "fr": "Un tempura de poisson enrobé de crackers de riz écrasés au lieu de panko."
+      }
+    },
+    {
+      "name": "Nine Vegetable Terrine",
+      "cook": "Shinomiya Kojirō",
+      "scene": "s1-camp",
+      "ingredients": [
+        "cabbage",
+        "carrot",
+        "okra",
+        "zucchini",
+        "cauliflower",
+        "squash",
+        "asparagus",
+        "corn"
+      ],
+      "blurb": {
+        "en": "A terrine of nine vegetables set in neat, jewel-like layers.",
+        "fr": "Une terrine de neuf légumes, rangés en couches comme des bijoux."
+      }
+    },
+    {
+      "name": "Rainbow Terrine",
+      "cook": "Tadokoro Megumi and Yukihira Sōma",
+      "scene": "s1-camp",
+      "ingredients": [
+        "chicken",
+        "pork",
+        "egg",
+        "eggplant",
+        "potato",
+        "tomato",
+        "salt",
+        "carrot",
+        "zucchini",
+        "cabbage",
+        "radish",
+        "mushroom",
+        "allspice",
+        "sudachi",
+        "shiso",
+        "basil",
+        "walnut",
+        "pine nut",
+        "parsley"
+      ],
+      "blurb": {
+        "en": "A colourful vegetable and liver terrine with two bright sauces.",
+        "fr": "Une terrine colorée de légumes et de foie, avec deux sauces vives."
+      }
+    },
+    {
+      "name": "Chou Farci",
+      "cook": "Shinomiya Kojirō",
+      "scene": "s1-camp",
+      "ingredients": [
+        "cabbage",
+        "chicken",
+        "beef fat",
+        "mushroom",
+        "asparagus",
+        "egg",
+        "cream",
+        "butter"
+      ],
+      "blurb": {
+        "en": "Cabbage stuffed with chicken, morels and asparagus.",
+        "fr": "Du chou farci au poulet, aux morilles et aux asperges."
+      }
+    },
+    {
+      "name": "Insalata Frittata",
+      "cook": "Aldini Takumi",
+      "scene": "s1-breakfast",
+      "ingredients": ["egg", "lettuce", "vinegar"],
+      "blurb": {
+        "en": "An Italian omelette with a salad and balsamic dressing.",
+        "fr": "Une omelette italienne avec une salade et une vinaigrette balsamique."
+      }
+    },
+    {
+      "name": "Breakfast Oden",
+      "cook": "Tadokoro Megumi",
+      "scene": "s1-breakfast",
+      "ingredients": [
+        "egg",
+        "octopus",
+        "fried tofu",
+        "carrot",
+        "Brussels sprouts",
+        "dashi"
+      ],
+      "blurb": {
+        "en": "A light morning oden of quail eggs and baby octopus in dashi.",
+        "fr": "Un oden léger du matin, œufs de caille et petits poulpes dans un dashi."
+      }
+    },
+    {
+      "name": "Petit Size Loco Moco Don",
+      "cook": "Mito Ikumi",
+      "scene": "s1-breakfast",
+      "ingredients": [
+        "egg",
+        "beef",
+        "rice",
+        "lettuce",
+        "tomato",
+        "avocado",
+        "vinegar"
+      ],
+      "blurb": {
+        "en": "A small Hawaiian rice bowl: burger patty, soft fried egg and avocado.",
+        "fr": "Un petit bol hawaïen : steak haché, œuf au plat coulant et avocat."
+      }
+    },
+    {
+      "name": "Eggs Benedict",
+      "cook": "Nakiri Erina",
+      "scene": "s1-breakfast",
+      "ingredients": ["egg", "bacon", "fish roe", "bread", "butter"],
+      "blurb": {
+        "en": "Poached eggs on a muffin with bacon, hollandaise and karasumi.",
+        "fr": "Des œufs pochés sur un muffin, avec bacon, hollandaise et karasumi."
+      }
+    },
+    {
+      "name": "Three Forms of Egg Dishes",
+      "cook": "Nakiri Alice",
+      "scene": "s1-breakfast",
+      "ingredients": [
+        "egg",
+        "fish roe",
+        "gelatine",
+        "salt water",
+        "asparagus",
+        "milk",
+        "caramel"
+      ],
+      "blurb": {
+        "en": "Egg three ways, with a molecular twist.",
+        "fr": "L’œuf de trois façons, avec une touche moléculaire."
+      }
+    },
+    {
+      "name": "Mini Soufflé Omelette",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-breakfast",
+      "ingredients": [
+        "egg",
+        "flour",
+        "cream",
+        "salt",
+        "pepper",
+        "parsley",
+        "tomato",
+        "garlic"
+      ],
+      "blurb": {
+        "en": "A small, airy soufflé omelette with tomato and parsley sauce.",
+        "fr": "Une petite omelette soufflée et aérienne, sauce tomate et persil."
+      }
+    },
+    {
+      "name": "Lamb with Harissa",
+      "cook": "Yukihira Jōichirō",
+      "scene": "s1-joichiro",
+      "ingredients": ["lamb", "parsley", "harissa", "garam masala"],
+      "blurb": {
+        "en": "Lamb spiced with harissa and garam masala.",
+        "fr": "De l’agneau relevé à la harissa et au garam masala."
+      }
+    },
+    {
+      "name": "Zuppa Di Pesce",
+      "cook": "Yukihira Jōichirō",
+      "scene": "s1-joichiro",
+      "ingredients": ["fish"],
+      "blurb": {
+        "en": "A Ligurian fish soup made with stockfish.",
+        "fr": "Une soupe de poisson ligure au stockfisch."
+      }
+    },
+    {
+      "name": "Jōichirō Special Rich Ramen",
+      "cook": "Yukihira Jōichirō",
+      "scene": "s1-joichiro",
+      "ingredients": [
+        "noodles",
+        "tempeh",
+        "yuzu",
+        "taro",
+        "garlic",
+        "lotus root",
+        "burdock",
+        "carrot",
+        "radish",
+        "soy milk",
+        "chili oil",
+        "miso",
+        "seaweed",
+        "mushroom",
+        "ginger"
+      ],
+      "blurb": {
+        "en": "A meat-free ramen of tempeh, yuzu and roasted roots in soy milk broth.",
+        "fr": "Un ramen sans viande : tempeh, yuzu et racines rôties dans un bouillon au lait de soja."
+      }
+    },
+    {
+      "name": "Apple Risotto",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-other",
+      "ingredients": ["rice", "bacon", "apple", "lemon", "onion"],
+      "blurb": {
+        "en": "An apple and bacon risotto, brightened with lemon.",
+        "fr": "Un risotto pomme et bacon, relevé de citron."
+      }
+    },
+    {
+      "name": "Mozuya's Karaage",
+      "cook": "Mozuya",
+      "scene": "s1-other",
+      "ingredients": [
+        "chicken",
+        "starch",
+        "apple",
+        "onion",
+        "soy sauce",
+        "ginger"
+      ],
+      "blurb": {
+        "en": "Fried chicken marinated with grated apple, the rival shop’s recipe.",
+        "fr": "Du poulet frit mariné à la pomme râpée, la recette de la boutique rivale."
+      }
+    },
+    {
+      "name": "Cheese and Curry Karaage",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-other",
+      "ingredients": [
+        "chicken",
+        "curry powder",
+        "cheese",
+        "starch",
+        "soy sauce",
+        "fish sauce",
+        "chili"
+      ],
+      "blurb": {
+        "en": "Fried chicken coated in curry and cheese, with a chili sauce.",
+        "fr": "Du poulet frit enrobé de curry et de fromage, avec une sauce pimentée."
+      }
+    },
+    {
+      "name": "Kozhi Varutha Curry",
+      "cook": "Hayama Akira",
+      "scene": "s1-other",
+      "ingredients": ["chicken", "curry powder"],
+      "blurb": {
+        "en": "South Indian chicken dry-fried in roasted spices.",
+        "fr": "Un poulet du sud de l’Inde sauté à sec dans des épices torréfiées."
+      }
+    },
+    {
+      "name": "Goa Fish Curry",
+      "cook": "Hayama Akira",
+      "scene": "s1-other",
+      "ingredients": ["fish", "curry powder"],
+      "blurb": {
+        "en": "A tangy Goan curry with swordfish and salmon.",
+        "fr": "Un curry de Goa acidulé à l’espadon et au saumon."
+      }
+    },
+    {
+      "name": "Jet Black Curry Laksa",
+      "cook": "Sadatsuka Nao",
+      "scene": "s1-curry",
+      "ingredients": ["fish", "squid ink", "curry powder"],
+      "blurb": {
+        "en": "A spicy laksa made bold with kusaya and squid ink.",
+        "fr": "Un laksa épicé, rendu intense par le kusaya et l’encre de seiche."
+      }
+    },
+    {
+      "name": "Mutton Meat Shimotsu-to Curry",
+      "cook": "Arato Hisako",
+      "scene": "s1-curry",
+      "ingredients": [
+        "mutton",
+        "Chinese herbs",
+        "turmeric",
+        "star anise",
+        "fennel seed"
+      ],
+      "blurb": {
+        "en": "Mutton curry built on Chinese medicinal roots.",
+        "fr": "Un curry de mouton à base de racines médicinales chinoises."
+      }
+    },
+    {
+      "name": "Pineapple Fried Curry Rice",
+      "cook": "Hōjō Miyoko",
+      "scene": "s1-curry",
+      "ingredients": ["rice", "pineapple", "curry powder"],
+      "blurb": {
+        "en": "Curry-spiced fried rice with pineapple.",
+        "fr": "Du riz sauté au curry et à l’ananas."
+      }
+    },
+    {
+      "name": "Duck Cutlet Curry",
+      "cook": "Yoshino Yūki",
+      "scene": "s1-curry",
+      "ingredients": [
+        "duck",
+        "breadcrumbs",
+        "orange",
+        "garam masala",
+        "turmeric"
+      ],
+      "blurb": {
+        "en": "A curry of breaded duck with an orange sauce.",
+        "fr": "Un curry de canard pané à la sauce à l’orange."
+      }
+    },
+    {
+      "name": "Curry Bread Calzone",
+      "cook": "Aldini Isami",
+      "scene": "s1-curry",
+      "ingredients": [
+        "flour",
+        "tomato",
+        "nutmeg",
+        "clove",
+        "cinnamon",
+        "garam masala"
+      ],
+      "blurb": {
+        "en": "A folded pizza filled with spiced tomato curry.",
+        "fr": "Une pizza pliée garnie d’un curry de tomate épicé."
+      }
+    },
+    {
+      "name": "Naporitan Curry Fettuccine",
+      "cook": "Aldini Takumi",
+      "scene": "s1-curry",
+      "ingredients": ["pasta", "soy sauce", "cheese", "curry powder"],
+      "blurb": {
+        "en": "Parmesan-filled fettuccine in a curry and tamari sauce.",
+        "fr": "Des fettuccine fourrées au parmesan, sauce curry et tamari."
+      }
+    },
+    {
+      "name": "Thermal Sense Curry",
+      "cook": "Nakiri Alice",
+      "scene": "s1-curry",
+      "ingredients": [
+        "foie gras",
+        "turmeric",
+        "potato",
+        "cheese",
+        "pastry",
+        "coriander",
+        "tomato",
+        "thyme",
+        "curry powder"
+      ],
+      "blurb": {
+        "en": "A frozen-and-hot curry plate that plays with temperature.",
+        "fr": "Une assiette de curry glacée et chaude qui joue avec les températures."
+      }
+    },
+    {
+      "name": "Monkfish Dobu-Jiru Curry",
+      "cook": "Tadokoro Megumi",
+      "scene": "s1-curry",
+      "ingredients": [
+        "fish",
+        "vegetables",
+        "curry leaf",
+        "cinnamon",
+        "clove",
+        "coriander",
+        "cumin",
+        "garam masala"
+      ],
+      "blurb": {
+        "en": "A rich monkfish hot pot turned curry, with local vegetables.",
+        "fr": "Une marmite de lotte devenue curry, avec des légumes de la région."
+      }
+    },
+    {
+      "name": "French Curry Lobster Rice with Cognac",
+      "cook": "Kurokiba Ryō",
+      "scene": "s1-curry",
+      "ingredients": ["lobster", "rice", "brandy", "curry powder"],
+      "blurb": {
+        "en": "Lobster curry rice flambéed with cognac.",
+        "fr": "Un riz au curry de homard flambé au cognac."
+      }
+    },
+    {
+      "name": "Dongpo Pork Curry Don",
+      "cook": "Mito Ikumi",
+      "scene": "s1-curry",
+      "ingredients": [
+        "pork",
+        "rice",
+        "soy sauce",
+        "oyster sauce",
+        "star anise",
+        "ginger",
+        "Sichuan pepper"
+      ],
+      "blurb": {
+        "en": "Braised dongpo pork belly in curry over rice.",
+        "fr": "De la poitrine de porc dongpo braisée en curry, sur du riz."
+      }
+    },
+    {
+      "name": "Curry Soy-Natto Rice",
+      "cook": "Sakaki Ryōko",
+      "scene": "s1-curry",
+      "ingredients": ["natto", "rice", "koji", "curry powder"],
+      "blurb": {
+        "en": "A fermented curry of natto and soy sauce koji.",
+        "fr": "Un curry fermenté au natto et au koji de sauce soja."
+      }
+    },
+    {
+      "name": "White Potage Curry Udon",
+      "cook": "Marui Zenji",
+      "scene": "s1-curry",
+      "ingredients": [
+        "udon",
+        "potato",
+        "leek",
+        "egg",
+        "cheese",
+        "curry powder"
+      ],
+      "blurb": {
+        "en": "Udon in a creamy potato and leek curry soup.",
+        "fr": "Des udon dans une soupe crémeuse au curry, pomme de terre et poireau."
+      }
+    },
+    {
+      "name": "Special Smoked Curry",
+      "cook": "Ibusaki Shun",
+      "scene": "s1-curry",
+      "ingredients": [
+        "bacon",
+        "egg",
+        "potato",
+        "salt",
+        "cinnamon",
+        "cardamom",
+        "clove"
+      ],
+      "blurb": {
+        "en": "A curry where the bacon, egg and potato are all smoked.",
+        "fr": "Un curry où le bacon, l’œuf et la pomme de terre sont tous fumés."
+      }
+    },
+    {
+      "name": "Naan Pot Pie Curry",
+      "cook": "Hayama Akira",
+      "scene": "s1-curry",
+      "ingredients": [
+        "flour",
+        "fish",
+        "yogurt",
+        "fennel",
+        "lemongrass",
+        "basil",
+        "cinnamon"
+      ],
+      "blurb": {
+        "en": "A fish curry baked under a naan lid that lets out its aroma.",
+        "fr": "Un curry de poisson cuit sous un couvercle de naan qui libère ses arômes."
+      }
+    },
+    {
+      "name": "Curry Risotto Omurice",
+      "cook": "Yukihira Sōma",
+      "scene": "s1-curry",
+      "ingredients": [
+        "rice",
+        "egg",
+        "mango chutney",
+        "oyster sauce",
+        "honey",
+        "cumin",
+        "cardamom",
+        "clove"
+      ],
+      "blurb": {
+        "en": "A curry risotto wrapped in an omelette.",
+        "fr": "Un risotto au curry enveloppé dans une omelette."
+      }
+    },
+    {
+      "name": "Temari Bento",
+      "cook": "Nakiri Alice",
+      "scene": "s2-bento",
+      "ingredients": [
+        "rice",
+        "abalone",
+        "seaweed",
+        "sea urchin",
+        "fish roe",
+        "bonito flakes",
+        "tomato",
+        "beef",
+        "fish"
+      ],
+      "blurb": {
+        "en": "A bento of small round sushi balls, each with its own topping.",
+        "fr": "Un bento de petites boules de sushi, chacune avec sa garniture."
+      }
+    },
+    {
+      "name": "Evolved Nori Bento",
+      "cook": "Yukihira Sōma",
+      "scene": "s2-bento",
+      "ingredients": [
+        "fish cake",
+        "beer",
+        "burdock",
+        "mayonnaise",
+        "vinegar",
+        "sesame",
+        "fish",
+        "bonito flakes",
+        "seaweed",
+        "bacon",
+        "onion",
+        "starch"
+      ],
+      "blurb": {
+        "en": "A bento with seaweed and kelp in every dish.",
+        "fr": "Un bento avec des algues et du varech dans chaque plat."
+      }
+    },
+    {
+      "name": "Soupe De Poisson Ramen",
+      "cook": "Kurokiba Ryō",
+      "scene": "s2-ramen",
+      "ingredients": [
+        "noodles",
+        "fish",
+        "lobster",
+        "shrimp",
+        "tempura flakes",
+        "bread",
+        "butter",
+        "cheese",
+        "garlic",
+        "cayenne"
+      ],
+      "blurb": {
+        "en": "Ramen in a French fish soup broth, with rouille.",
+        "fr": "Un ramen dans un bouillon de soupe de poisson, avec une rouille."
+      }
+    },
+    {
+      "name": "Kozuyu Chicken Soy Sauce Ramen",
+      "cook": "Tadokoro Megumi",
+      "scene": "s2-ramen",
+      "ingredients": [
+        "noodles",
+        "chicken",
+        "scallop",
+        "soy sauce",
+        "mushroom",
+        "burdock",
+        "green beans",
+        "onion",
+        "shiso",
+        "pickled plum"
+      ],
+      "blurb": {
+        "en": "A gentle chicken and scallop ramen inspired by Aizu’s kozuyu soup.",
+        "fr": "Un ramen doux au poulet et aux saint-jacques, inspiré du kozuyu d’Aizu."
+      }
+    },
+    {
+      "name": "Köfta Kebab Burger",
+      "cook": "Hayama Akira",
+      "scene": "s2-burger",
+      "ingredients": [
+        "meat",
+        "bread",
+        "yogurt",
+        "onion",
+        "garlic",
+        "chili",
+        "mustard oil",
+        "lemon",
+        "honey",
+        "amchoor",
+        "clove",
+        "cumin",
+        "pepper",
+        "ginger",
+        "paprika"
+      ],
+      "blurb": {
+        "en": "A köfte burger in pita with yogurt sauce and a spiced onion pickle.",
+        "fr": "Un burger de köfte dans une pita, sauce yaourt et pickles d’oignon épicés."
+      }
+    },
+    {
+      "name": "Soft-Shelled Turtle Hamburger",
+      "cook": "Arato Hisako",
+      "scene": "s2-burger",
+      "ingredients": [
+        "turtle",
+        "pork",
+        "bread",
+        "lily buds",
+        "rice wine",
+        "schisandra berry",
+        "ginger"
+      ],
+      "blurb": {
+        "en": "A soft-shell turtle patty in a steamed bao bun.",
+        "fr": "Un steak de tortue à carapace molle dans un pain bao vapeur."
+      }
+    },
+    {
+      "name": "Lemon Curd Italiano Semifreddo",
+      "cook": "Aldini Takumi",
+      "scene": "s2-dessert",
+      "ingredients": ["lemon", "praline", "sponge cake", "egg", "cream"],
+      "blurb": {
+        "en": "A half-frozen lemon curd dessert on a praline crust.",
+        "fr": "Un dessert mi-glacé au lemon curd, sur une croûte pralinée."
+      }
+    },
+    {
+      "name": "Beef Stew: Autumn Election Special",
+      "cook": "Yukihira Sōma",
+      "scene": "s2-semi",
+      "ingredients": [
+        "beef",
+        "onion",
+        "carrot",
+        "celery",
+        "clove",
+        "pepper",
+        "bay leaf",
+        "wine",
+        "parsley",
+        "salt",
+        "flour",
+        "butter",
+        "olive oil"
+      ],
+      "blurb": {
+        "en": "Several cuts of beef and oxtail stewed on onion, carrot and celery.",
+        "fr": "Plusieurs morceaux de bœuf et de la queue de bœuf mijotés sur oignon, carotte et céleri."
+      }
+    },
+    {
+      "name": "Beef Stew with Bacon Garnish",
+      "cook": "Mimasaka Subaru",
+      "scene": "s2-semi",
+      "ingredients": [
+        "beef",
+        "bacon",
+        "sage",
+        "nutmeg",
+        "bay leaf",
+        "sugar",
+        "onion",
+        "mushroom"
+      ],
+      "blurb": {
+        "en": "A copy of Sōma’s beef stew, crowned with smoked bacon.",
+        "fr": "Une copie du ragoût de bœuf de Sōma, couronnée de lard fumé."
+      }
+    },
+    {
+      "name": "Canard Apicius",
+      "cook": "Hayama Akira",
+      "scene": "s2-semi",
+      "ingredients": ["duck", "fennel", "honey", "coriander", "oregano"],
+      "blurb": {
+        "en": "Roast duck with honey and spices, after an ancient Roman recipe.",
+        "fr": "Un canard rôti au miel et aux épices, d’après une recette de la Rome antique."
+      }
+    },
+    {
+      "name": "Eel Matelote",
+      "cook": "Kurokiba Ryō",
+      "scene": "s2-semi",
+      "ingredients": ["eel", "bread", "potato", "prune", "wine", "cinnamon"],
+      "blurb": {
+        "en": "Eel stewed in red wine, served with brioche.",
+        "fr": "De l’anguille mijotée au vin rouge, servie avec une brioche."
+      }
+    },
+    {
+      "name": "Ojiya-Style Pacific Saury Takikomi Gohan",
+      "cook": "Yukihira Sōma",
+      "scene": "s2-final",
+      "ingredients": [
+        "fish",
+        "rice",
+        "rice bran",
+        "pickled plum",
+        "soy milk",
+        "cheese",
+        "miso"
+      ],
+      "blurb": {
+        "en": "Rice cooked with saury, finished as a soft rice porridge.",
+        "fr": "Du riz cuit avec du balaou, fini en bouillie de riz moelleuse."
+      }
+    },
+    {
+      "name": "Scorched Pacific Saury Carpaccio",
+      "cook": "Hayama Akira",
+      "scene": "s2-final",
+      "ingredients": [
+        "fish",
+        "olive oil",
+        "vinegar",
+        "soy sauce",
+        "mirin",
+        "sake",
+        "allspice"
+      ],
+      "blurb": {
+        "en": "Seared raw saury in a soy and vinegar dressing.",
+        "fr": "Du balaou cru saisi, sauce soja et vinaigre."
+      }
+    },
+    {
+      "name": "Autumn Pacific Saury Cartoccio",
+      "cook": "Kurokiba Ryō",
+      "scene": "s2-final",
+      "ingredients": ["fish", "shrimp", "mussel", "clam", "butter", "herbs"],
+      "blurb": {
+        "en": "Saury baked in a parcel with shrimp, mussels and clams.",
+        "fr": "Du balaou cuit en papillote avec crevettes, moules et palourdes."
+      }
+    },
+    {
+      "name": "Quiche De Légumes Oubliés",
+      "cook": "Shinomiya Kojirō",
+      "scene": "s2-after",
+      "ingredients": [
+        "chicken",
+        "egg",
+        "pastry",
+        "mushroom",
+        "burdock",
+        "soy milk",
+        "cheese",
+        "miso",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "A chicken and mushroom quiche with soy milk and miso.",
+        "fr": "Une quiche au poulet et aux champignons, au lait de soja et au miso."
+      }
+    },
+    {
+      "name": "Quail Stuffed with Risotto and Eggs ~Brazen Youngster Style~",
+      "cook": "Yukihira Sōma",
+      "scene": "s2-after",
+      "ingredients": [
+        "quail",
+        "egg",
+        "chicken",
+        "rice",
+        "onion",
+        "cabbage",
+        "cream",
+        "wine",
+        "honey",
+        "soy sauce",
+        "sugar"
+      ],
+      "blurb": {
+        "en": "A chicken and egg rice bowl reworked with quail and a Madeira sauce.",
+        "fr": "Un bol de riz poulet et œuf revisité, avec de la caille et une sauce au madère."
+      }
+    },
+    {
+      "name": "Mapo Doufu",
+      "cook": "Kuga Terunori",
+      "scene": "s3-moon",
+      "ingredients": [
+        "tofu",
+        "pork",
+        "scallion",
+        "chili bean paste",
+        "rice wine",
+        "soy sauce",
+        "Sichuan pepper"
+      ],
+      "blurb": {
+        "en": "Fiery Sichuan tofu with minced pork and numbing pepper.",
+        "fr": "Un tofu du Sichuan brûlant, porc haché et poivre qui engourdit."
+      }
+    },
+    {
+      "name": "Hujiao Bing",
+      "cook": "Yukihira Sōma",
+      "scene": "s3-moon",
+      "ingredients": [
+        "flour",
+        "sesame",
+        "pork",
+        "scallion",
+        "sesame oil",
+        "pepper",
+        "five-spice",
+        "star anise"
+      ],
+      "blurb": {
+        "en": "A crisp baked bun filled with peppery pork.",
+        "fr": "Un pain croustillant cuit au four, fourré de porc poivré."
+      }
+    },
+    {
+      "name": "Fake Dan Zai Noodles",
+      "cook": "Yukihira Sōma",
+      "scene": "s3-moon",
+      "ingredients": [
+        "flour",
+        "garlic",
+        "scallion",
+        "shrimp",
+        "bonito flakes",
+        "pork"
+      ],
+      "blurb": {
+        "en": "Noodles made from the pepper bun dough, topped with its pork filling.",
+        "fr": "Des nouilles faites avec la pâte des petits pains, garnies de leur farce au porc."
+      }
+    },
+    {
+      "name": "Time Fuse Mapo Curry Noodles",
+      "cook": "Yukihira Sōma",
+      "scene": "s3-moon",
+      "ingredients": ["noodles", "meat", "curry powder"],
+      "blurb": {
+        "en": "Noodles in a mapo-style curry with a curry meatball.",
+        "fr": "Des nouilles dans un curry façon mapo, avec une boulette au curry."
+      }
+    },
+    {
+      "name": "Cheese-Feathered Hanetsuki Gyōza",
+      "cook": "Yukihira Sōma",
+      "scene": "s3-eizan",
+      "ingredients": [
+        "chicken",
+        "chives",
+        "cabbage",
+        "mushroom",
+        "garlic",
+        "ginger",
+        "soy sauce",
+        "oyster sauce",
+        "pepper",
+        "pork",
+        "lard"
+      ],
+      "blurb": {
+        "en": "Boned chicken wings stuffed with gyoza filling.",
+        "fr": "Des ailes de poulet désossées et farcies de garniture à gyoza."
+      }
+    },
+    {
+      "name": "Hainan Ji Fan",
+      "cook": "Eizan Etsuya",
+      "scene": "s3-eizan",
+      "ingredients": ["chicken", "rice", "egg", "chili sauce", "ginger"],
+      "blurb": {
+        "en": "Poached chicken over rice cooked in its stock, with chili and ginger sauces.",
+        "fr": "Du poulet poché sur un riz cuit dans son bouillon, sauces piment et gingembre."
+      }
+    },
+    {
+      "name": "Saumon Confit Flamme",
+      "cook": "Kusunoki Rentarō",
+      "scene": "s3-central",
+      "ingredients": [
+        "fish",
+        "olive oil",
+        "salt",
+        "pepper",
+        "bacon",
+        "berries",
+        "coriander"
+      ],
+      "blurb": {
+        "en": "Slow-cooked salmon confit, flambéed, with salmon ice cream.",
+        "fr": "Un confit de saumon cuit lentement, flambé, avec une glace au saumon."
+      }
+    },
+    {
+      "name": "Salmon Coulibiac",
+      "cook": "Kurokiba Ryō",
+      "scene": "s3-central",
+      "ingredients": [
+        "fish",
+        "buckwheat",
+        "rice",
+        "butter",
+        "spinach",
+        "flour",
+        "bacon",
+        "garlic",
+        "thyme",
+        "oregano",
+        "ginger",
+        "nutmeg",
+        "cumin",
+        "fennel seed",
+        "salt"
+      ],
+      "blurb": {
+        "en": "A Russian salmon pie with buckwheat, buttered rice and a spinach crêpe.",
+        "fr": "Un pâté russe au saumon, avec sarrasin, riz au beurre et crêpe aux épinards."
+      }
+    },
+    {
+      "name": "Charcoal Grilled Venison Round Steak~Chestnut Sauce~",
+      "cook": "Yukihira Sōma",
+      "scene": "s3-central",
+      "ingredients": [
+        "venison",
+        "stock",
+        "cinnamon",
+        "orange",
+        "chestnut",
+        "coffee"
+      ],
+      "blurb": {
+        "en": "Venison thigh grilled over charcoal with a sweet chestnut sauce.",
+        "fr": "Une cuisse de chevreuil grillée au charbon, sauce aux châtaignes."
+      }
+    },
+    {
+      "name": "Venison Roast Showing Two Expressions",
+      "cook": "Tsukasa Eishi",
+      "scene": "s3-central",
+      "ingredients": [
+        "venison",
+        "salt",
+        "pepper",
+        "blueberry",
+        "red currant",
+        "blackberry",
+        "liqueur",
+        "wine",
+        "vinegar",
+        "jam",
+        "watercress"
+      ],
+      "blurb": {
+        "en": "Roast venison with two sauces: black pepper, and berries.",
+        "fr": "Du chevreuil rôti à deux sauces : poivre noir, et fruits rouges."
+      }
+    },
+    {
+      "name": "Chicken Egg Tempura Don",
+      "cook": "Yukihira Sōma",
+      "scene": "s3-central",
+      "ingredients": [
+        "egg",
+        "flour",
+        "rice",
+        "shiso",
+        "soy sauce",
+        "mirin",
+        "dashi"
+      ],
+      "blurb": {
+        "en": "A frozen egg fried in tempura batter, over rice.",
+        "fr": "Un œuf congelé frit en tempura, sur du riz."
+      }
+    },
+    {
+      "name": "Yuan-Style Grilled Tokishirazu",
+      "scene": "s3-exams",
+      "ingredients": ["fish", "salt", "yuzu", "sake", "mirin", "soy sauce"],
+      "blurb": {
+        "en": "Salmon grilled with a yuzu, sake and soy glaze.",
+        "fr": "Du saumon grillé, laqué au yuzu, au saké et à la sauce soja."
+      }
+    },
+    {
+      "name": "Hokkaido Lecture Emblem Special Gousetsu Udon",
+      "scene": "s3-exams",
+      "ingredients": ["potato", "flour", "starch", "salt", "scallion", "shiso"],
+      "blurb": {
+        "en": "Udon made from potato, with potato mochi.",
+        "fr": "Des udon faits de pomme de terre, avec des mochi de pomme de terre."
+      }
+    },
+    {
+      "name": "Mincemeat Katsu",
+      "cook": "Yukihira Sōma",
+      "scene": "s3-exams",
+      "ingredients": [
+        "bear meat",
+        "garlic",
+        "onion",
+        "schisandra berry",
+        "honey",
+        "vinegar",
+        "stock",
+        "salt"
+      ],
+      "blurb": {
+        "en": "A breaded cutlet of minced bear meat with a honey-balsamic sauce.",
+        "fr": "Une escalope panée d’ours haché, sauce miel et balsamique."
+      }
+    },
+    {
+      "name": "Fried Bear",
+      "cook": "Hayama Akira",
+      "scene": "s3-exams",
+      "ingredients": [
+        "bear meat",
+        "juniper berry",
+        "flour",
+        "milk",
+        "garlic",
+        "onion",
+        "ginger",
+        "spices",
+        "pepper",
+        "paprika",
+        "thyme",
+        "cayenne",
+        "oregano"
+      ],
+      "blurb": {
+        "en": "Fried bear meat with a juniper gravy.",
+        "fr": "De la viande d’ours frite, sauce au genièvre."
+      }
+    },
+    {
+      "name": "Team Saiba's Hachis Parmentier",
+      "cook": "Team Yukihira Jōichirō",
+      "scene": "s3-training",
+      "ingredients": ["potato", "crêpe", "cheese", "fish", "beef", "wine"],
+      "blurb": {
+        "en": "A cottage pie with crêpes, a potato galette and steak.",
+        "fr": "Un hachis Parmentier avec des crêpes, une galette de pommes de terre et une entrecôte."
+      }
+    },
+    {
+      "name": "Team Dōjima's Hachis Parmentier",
+      "cook": "Team Dōjima Gin",
+      "scene": "s3-training",
+      "ingredients": [
+        "potato",
+        "onion",
+        "garlic",
+        "bell pepper",
+        "olive oil",
+        "meat",
+        "fish",
+        "basil"
+      ],
+      "blurb": {
+        "en": "A cottage pie of meat sauce and mash, with a basil and anchovy sauce.",
+        "fr": "Un hachis Parmentier de sauce à la viande et de purée, sauce basilic et anchois."
+      }
+    },
+    {
+      "name": "Capitone in Umido",
+      "cook": "Shiratsu Jurio",
+      "scene": "s3-team1",
+      "theme": "eel",
+      "ingredients": [
+        "eel",
+        "polenta",
+        "tomato",
+        "onion",
+        "garlic",
+        "olive oil"
+      ],
+      "blurb": {
+        "en": "An Italian eel stew with tomato, served on polenta.",
+        "fr": "Un ragoût d’anguille à l’italienne et à la tomate, sur de la polenta."
+      }
+    },
+    {
+      "name": "Hitsumabushi: Polar Star Dorm Flavor",
+      "cook": "Isshiki Satoshi",
+      "scene": "s3-team1",
+      "theme": "eel",
+      "ingredients": ["eel", "rice", "cheese", "garlic", "bonito flakes"],
+      "blurb": {
+        "en": "Grilled eel over cheese risotto, eaten three ways like hitsumabushi.",
+        "fr": "De l’anguille grillée sur un risotto au fromage, à manger de trois façons comme un hitsumabushi."
+      }
+    },
+    {
+      "name": "Yukihira Style Barley Flour Soba",
+      "cook": "Yukihira Sōma",
+      "scene": "s3-team1",
+      "theme": "soba",
+      "ingredients": [
+        "soba",
+        "soy sauce",
+        "bonito flakes",
+        "sanshō pepper",
+        "ginger"
+      ],
+      "blurb": {
+        "en": "Buckwheat soba stir-fried and seared, with a strong bonito sauce.",
+        "fr": "Des soba de sarrasin sautées et saisies, sauce forte à la bonite."
+      }
+    },
+    {
+      "name": "90% Buckwheat Soba Garnished with Sakura Shrimp Kakiage",
+      "cook": "Kinokuni Nene",
+      "scene": "s3-team1",
+      "theme": "soba",
+      "ingredients": ["soba", "shrimp", "flour", "sesame oil"],
+      "blurb": {
+        "en": "Hand-cut soba with crisp sakura shrimp tempura.",
+        "fr": "Des soba coupées à la main avec un tempura croustillant de crevettes sakura."
+      }
+    },
+    {
+      "name": "Laziji Caiman",
+      "cook": "Kobayashi Rindō",
+      "scene": "s4-team2",
+      "theme": "cayenne",
+      "ingredients": ["alligator", "cayenne"],
+      "blurb": {
+        "en": "Chongqing-style chili-fried alligator meat.",
+        "fr": "De la viande d’alligator frite au piment, façon Chongqing."
+      }
+    },
+    {
+      "name": "African Ramen",
+      "cook": "Megishima Tōsuke",
+      "scene": "s4-team2",
+      "theme": "cayenne",
+      "ingredients": [
+        "noodles",
+        "chicken",
+        "pork",
+        "garlic",
+        "peanut",
+        "soy sauce",
+        "sake",
+        "sugar",
+        "onion",
+        "tomato",
+        "nuts",
+        "lemon",
+        "cayenne",
+        "paprika",
+        "caraway"
+      ],
+      "blurb": {
+        "en": "Ramen in a chicken, peanut and tomato broth with harissa.",
+        "fr": "Un ramen dans un bouillon poulet, cacahuète et tomate, à la harissa."
+      }
+    },
+    {
+      "name": "Ten Pieces of Tuna Ruby Orbs Sushi",
+      "cook": "Saitō Sōmei",
+      "scene": "s4-team2",
+      "theme": "tuna",
+      "ingredients": ["fish", "rice", "mirin", "soy sauce", "wine"],
+      "blurb": {
+        "en": "Ten bite-size tuna sushi, from cheek to head.",
+        "fr": "Dix sushis de thon en bouchées, de la joue à la tête."
+      }
+    },
+    {
+      "name": "Ten Pieces of Tuna Ruby Orbs Sushi With Gunkan Maki",
+      "cook": "Mimasaka Subaru",
+      "scene": "s4-team2",
+      "theme": "tuna",
+      "ingredients": [
+        "fish",
+        "rice",
+        "mirin",
+        "soy sauce",
+        "wine",
+        "scallion",
+        "egg",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "Saitō’s ten tuna sushi copied, plus negitoro and egg battleship rolls.",
+        "fr": "Les dix sushis au thon de Saitō copiés, avec des gunkan au negitoro et à l’œuf."
+      }
+    },
+    {
+      "name": "Purée Soup from Four Types of Green Teas",
+      "cook": "Tsukasa Eishi",
+      "scene": "s4-team2",
+      "theme": "green tea",
+      "ingredients": [
+        "green tea",
+        "chickpea",
+        "artichoke",
+        "mushroom",
+        "asparagus"
+      ],
+      "blurb": {
+        "en": "Vegetable purée soups matched with four green teas and a green tea cappuccino sauce.",
+        "fr": "Des soupes de légumes accordées à quatre thés verts, avec une sauce cappuccino au thé vert."
+      }
+    },
+    {
+      "name": "Green Tea Kurozubuta",
+      "cook": "Kuga Terunori",
+      "scene": "s4-team2",
+      "theme": "green tea",
+      "ingredients": ["pork", "green tea", "vinegar", "soy sauce", "sugar"],
+      "blurb": {
+        "en": "Pork shoulder smoked with tea, with a matcha and black vinegar sauce.",
+        "fr": "Une épaule de porc fumée au thé, sauce au matcha et au vinaigre noir."
+      }
+    },
+    {
+      "name": "Doppio Mezzaluna Pizza",
+      "cook": "Aldini Takumi",
+      "scene": "s4-team3",
+      "theme": "beef",
+      "ingredients": [
+        "flour",
+        "beef",
+        "onion",
+        "cheese",
+        "yuzu",
+        "miso",
+        "mirin",
+        "sugar",
+        "ginger",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "A half-moon pizza: one half beef and yuzu miso, the other four cheeses.",
+        "fr": "Une pizza demi-lune : une moitié bœuf et miso au yuzu, l’autre quatre fromages."
+      }
+    },
+    {
+      "name": "Roast Beef of Temptation~Etsuya Eizan Edition",
+      "cook": "Eizan Etsuya",
+      "scene": "s4-team3",
+      "theme": "beef",
+      "ingredients": [
+        "beef",
+        "egg",
+        "fish",
+        "horseradish",
+        "cream",
+        "yogurt",
+        "artichoke"
+      ],
+      "blurb": {
+        "en": "Roast beef with a poached egg and a horseradish cream sauce.",
+        "fr": "Un rôti de bœuf avec un œuf poché et une sauce crème au raifort."
+      }
+    },
+    {
+      "name": "Yukihira Style Fragrant Butter Pilaf Inarizushi",
+      "cook": "Yukihira Sōma",
+      "scene": "s4-team3",
+      "theme": "butter",
+      "ingredients": [
+        "butter",
+        "rice",
+        "fried tofu",
+        "chicken",
+        "shrimp",
+        "onion",
+        "mochi",
+        "soy milk",
+        "salt",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "Butter pilaf tucked into fried tofu pouches.",
+        "fr": "Un pilaf au beurre glissé dans des poches de tofu frit."
+      }
+    },
+    {
+      "name": "Jewel Butter Seafood Bowl",
+      "cook": "Saitō Sōmei",
+      "scene": "s4-team3",
+      "theme": "butter",
+      "ingredients": [
+        "butter",
+        "rice",
+        "squid",
+        "garlic",
+        "soy sauce",
+        "fish",
+        "fish roe",
+        "tonburi",
+        "pomegranate",
+        "orange",
+        "lemon"
+      ],
+      "blurb": {
+        "en": "A seafood rice bowl with salmon meunière and citrus sushi rice.",
+        "fr": "Un bol de fruits de mer, saumon meunière et riz vinaigré aux agrumes."
+      }
+    },
+    {
+      "name": "Dorayaki",
+      "cook": "Tadokoro Megumi",
+      "scene": "s4-team3",
+      "theme": "apple",
+      "ingredients": [
+        "tofu",
+        "apple",
+        "jam",
+        "ginger",
+        "butter",
+        "lemon",
+        "sugar",
+        "bean paste",
+        "honey"
+      ],
+      "blurb": {
+        "en": "Pancakes sandwiching apple butter, apple jam and white bean paste.",
+        "fr": "Des pancakes fourrés de beurre de pomme, de confiture de pomme et de pâte de haricots blancs."
+      }
+    },
+    {
+      "name": "Queen's Apple Tart",
+      "cook": "Akanegakubo Momo",
+      "scene": "s4-team3",
+      "theme": "apple",
+      "ingredients": ["apple", "pastry", "syrup"],
+      "blurb": {
+        "en": "A thin apple tart glazed with damask rose syrup.",
+        "fr": "Une fine tarte aux pommes nappée de sirop de rose de Damas."
+      }
+    },
+    {
+      "name": "Lièvre À La Royale",
+      "cook": "Tsukasa Eishi",
+      "scene": "s4-team4",
+      "theme": "rabbit",
+      "ingredients": [
+        "rabbit",
+        "egg",
+        "chestnut",
+        "fig",
+        "apple",
+        "chocolate",
+        "wine"
+      ],
+      "blurb": {
+        "en": "A grand French rabbit dish with a chocolate and blood sauce.",
+        "fr": "Un grand plat français de lapin, sauce au chocolat et au sang."
+      }
+    },
+    {
+      "name": "Japanese Wild Rabbit Soup",
+      "cook": "Isshiki Satoshi",
+      "scene": "s4-team4",
+      "theme": "rabbit",
+      "ingredients": ["rabbit", "seaweed", "clam", "mochi", "scallion", "miso"],
+      "blurb": {
+        "en": "A clear Japanese soup with wild rabbit dumplings.",
+        "fr": "Une soupe claire japonaise aux boulettes de lapin de garenne."
+      }
+    },
+    {
+      "name": "Spear Squid Causa",
+      "cook": "Kobayashi Rindō",
+      "scene": "s4-team4",
+      "theme": "squid",
+      "ingredients": [
+        "fish",
+        "squid",
+        "egg",
+        "onion",
+        "lemon",
+        "mayonnaise",
+        "soy sauce",
+        "potato",
+        "chili"
+      ],
+      "blurb": {
+        "en": "A Peruvian layered potato dish with arapaima and a squid burger.",
+        "fr": "Un plat péruvien en couches de pomme de terre, avec de l’arapaïma et un burger de calmar."
+      }
+    },
+    {
+      "name": "Calamari Ripieni",
+      "cook": "Aldini Takumi",
+      "scene": "s4-team4",
+      "theme": "squid",
+      "ingredients": [
+        "squid",
+        "fish",
+        "bell pepper",
+        "garlic",
+        "olive oil",
+        "cream",
+        "wine"
+      ],
+      "blurb": {
+        "en": "Stuffed squid cooked with its own liver, anchovy and white wine.",
+        "fr": "Des calmars farcis, cuits avec leur foie, des anchois et du vin blanc."
+      }
+    },
+    {
+      "name": "Japanese Roll Cake Castle",
+      "cook": "Akanegakubo Momo",
+      "scene": "s4-team4",
+      "theme": "brown sugar",
+      "ingredients": [
+        "brown sugar",
+        "blueberry",
+        "strawberry",
+        "cream",
+        "green tea",
+        "cocoa",
+        "soy sauce",
+        "sesame",
+        "vanilla"
+      ],
+      "blurb": {
+        "en": "A castle built from rolled sponge cakes in many flavours.",
+        "fr": "Un château fait de gâteaux roulés aux saveurs variées."
+      }
+    },
+    {
+      "name": "Soufflé Léger de Grâce",
+      "cook": "Nakiri Erina",
+      "scene": "s4-team4",
+      "theme": "brown sugar",
+      "ingredients": ["brown sugar", "egg", "flour", "yogurt", "bean paste"],
+      "blurb": {
+        "en": "Fluffy soufflé pancakes with a brown sugar tuile.",
+        "fr": "Des pancakes soufflés et légers, avec une tuile au sucre roux."
+      }
+    },
+    {
+      "name": "Mushroom Mille-Feuille~Stuffed with Duxelles~",
+      "cook": "Kobayashi Rindō",
+      "scene": "s4-final",
+      "ingredients": [
+        "truffle",
+        "mushroom",
+        "shallot",
+        "garlic",
+        "nuts",
+        "ants",
+        "butter",
+        "cream"
+      ],
+      "blurb": {
+        "en": "A mille-feuille of mushroom duxelles with truffle and ants.",
+        "fr": "Un mille-feuille de duxelles de champignons, à la truffe et aux fourmis."
+      }
+    },
+    {
+      "name": "White Armor Plate: Sauce Chevreuil",
+      "cook": "Tsukasa Eishi",
+      "scene": "s4-final",
+      "ingredients": ["venison", "egg", "flour", "salt", "mushroom"],
+      "blurb": {
+        "en": "Venison roasted inside a salt crust.",
+        "fr": "Du chevreuil rôti dans une croûte de sel."
+      }
+    },
+    {
+      "name": "Time Fuse: Brazen Youngster-Style Primeval Meat",
+      "cook": "Yukihira Sōma",
+      "scene": "s4-final",
+      "ingredients": [
+        "beef",
+        "bacon",
+        "chicken",
+        "onion",
+        "green beans",
+        "carrot",
+        "mushroom",
+        "cream",
+        "barbecue sauce",
+        "honey",
+        "orange",
+        "gelatine"
+      ],
+      "blurb": {
+        "en": "“Caveman meat”: a country pâté of beef, bacon and chicken liver in jellied consommé.",
+        "fr": "La « viande des cavernes » : un pâté de campagne au bœuf, au lard et au foie de volaille, en consommé en gelée."
+      }
+    },
+    {
+      "name": "Le Plat Véritable ~Delinquent Daughter Style~",
+      "cook": "Nakiri Erina",
+      "scene": "s4-final",
+      "ingredients": [
+        "chicken",
+        "egg",
+        "rice",
+        "squid",
+        "rice cracker",
+        "peanut butter",
+        "tamarind",
+        "salt",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "A chicken and egg rice bowl rebuilt as French haute cuisine.",
+        "fr": "Un bol de riz poulet et œuf repensé en grande cuisine française."
+      }
+    },
+    {
+      "name": "Yakisoba",
+      "scene": "s5-summer",
+      "ingredients": [
+        "noodles",
+        "squid",
+        "egg",
+        "shrimp",
+        "oil",
+        "wine",
+        "cabbage",
+        "onion",
+        "tomato"
+      ],
+      "blurb": {
+        "en": "Noodles fried with squid in its own ink.",
+        "fr": "Des nouilles sautées au calmar dans sa propre encre."
+      }
+    },
+    {
+      "name": "Smoked squid",
+      "scene": "s5-summer",
+      "ingredients": ["squid"],
+      "blurb": {
+        "en": "Simply smoked squid.",
+        "fr": "Du calmar fumé, tout simplement."
+      }
+    },
+    {
+      "name": "Smoked Frankfurter",
+      "scene": "s5-summer",
+      "ingredients": ["sausage"],
+      "blurb": {
+        "en": "A smoked frankfurter sausage.",
+        "fr": "Une saucisse de Francfort fumée."
+      }
+    },
+    {
+      "name": "Cheesy lobster",
+      "scene": "s5-summer",
+      "ingredients": ["lobster", "cheese"],
+      "blurb": {
+        "en": "Lobster baked with cheese.",
+        "fr": "Du homard gratiné au fromage."
+      }
+    },
+    {
+      "name": "Cheese Fondue Pork Loin Katsu Combo Meal",
+      "cook": "Yukihira Sōma",
+      "scene": "s5-blue",
+      "ingredients": ["pork", "eggplant", "cheese", "garlic"],
+      "blurb": {
+        "en": "A pork cutlet with grilled eggplant and a black cheese sauce.",
+        "fr": "Une côtelette de porc panée, aubergine grillée et sauce au fromage noir."
+      }
+    },
+    {
+      "name": "Pork cutlet with white sauce",
+      "cook": "Saiba Asahi",
+      "scene": "s5-blue",
+      "ingredients": [
+        "pork",
+        "cream",
+        "tarragon",
+        "shallot",
+        "capers",
+        "chili sauce"
+      ],
+      "blurb": {
+        "en": "A pork cutlet with a whipped cream sauce of tarragon, shallot and capers.",
+        "fr": "Une côtelette de porc panée, sauce à la crème fouettée, estragon, échalote et câpres."
+      }
+    },
+    {
+      "name": "Red Riding Hood-style Gibier Soup",
+      "cook": "Yoshino Yūki",
+      "scene": "s5-blue-soup",
+      "ingredients": ["meat", "cayenne"],
+      "blurb": {
+        "en": "A spicy soup of several game meats.",
+        "fr": "Une soupe épicée de plusieurs gibiers."
+      }
+    },
+    {
+      "name": "Koji Tofu Soup",
+      "cook": "Sakaki Ryōko",
+      "scene": "s5-blue-soup",
+      "ingredients": ["tofu", "koji"],
+      "blurb": {
+        "en": "A hot pot of many kinds of tofu with koji.",
+        "fr": "Une marmite de nombreux tofus, avec du koji."
+      }
+    },
+    {
+      "name": "Three Greatest Soups Marui Special",
+      "cook": "Marui Zenji",
+      "scene": "s5-blue-soup",
+      "ingredients": ["shrimp", "beetroot", "shark fin"],
+      "blurb": {
+        "en": "Tom yum, borscht and shark fin soup in one.",
+        "fr": "Tom yum, bortsch et soupe d’aileron de requin en un seul plat."
+      }
+    },
+    {
+      "name": "Three Kinds of Smoked Soy Milk",
+      "cook": "Ibusaki Shun",
+      "scene": "s5-blue-soup",
+      "ingredients": ["soy milk"],
+      "blurb": {
+        "en": "Soy milk smoked over three different woods.",
+        "fr": "Du lait de soja fumé sur trois bois différents."
+      }
+    },
+    {
+      "name": "A5 Rank Beef Tail Soup Don",
+      "cook": "Mito Ikumi",
+      "scene": "s5-blue-soup",
+      "ingredients": ["beef", "rice"],
+      "blurb": {
+        "en": "A5 beef tail soup with the rice hidden underneath.",
+        "fr": "Une soupe de queue de bœuf A5, le riz caché dessous."
+      }
+    },
+    {
+      "name": "Spirulina and Šaltibarščiai Medicinal Soup",
+      "cook": "Arato Hisako",
+      "scene": "s5-blue-soup",
+      "ingredients": ["algae", "beetroot"],
+      "blurb": {
+        "en": "Lithuania’s cold beetroot soup, with spirulina.",
+        "fr": "La soupe froide lituanienne à la betterave, avec de la spiruline."
+      }
+    },
+    {
+      "name": "Tapioca Cold Soup",
+      "cook": "Nakiri Alice",
+      "scene": "s5-blue-soup",
+      "ingredients": ["tapioca"],
+      "blurb": {
+        "en": "A cold soup of black tapioca coloured with natural pigments.",
+        "fr": "Une soupe froide de tapioca noir, colorée de pigments naturels."
+      }
+    },
+    {
+      "name": "Red King Crab Innards and Sea Urchin Soup with Salmon Roe",
+      "cook": "Kurokiba Ryō",
+      "scene": "s5-blue-soup",
+      "ingredients": ["crab", "sea urchin", "fish roe"],
+      "blurb": {
+        "en": "A soup of red king crab, sea urchin and salmon roe.",
+        "fr": "Une soupe de crabe royal, d’oursin et d’œufs de saumon."
+      }
+    },
+    {
+      "name": "Luxurious Sobagaki Soup",
+      "cook": "Kinokuni Nene",
+      "scene": "s5-blue-soup",
+      "ingredients": ["buckwheat flour"],
+      "blurb": {
+        "en": "Buckwheat dumplings in a rich soup.",
+        "fr": "Des boulettes de sarrasin dans une soupe riche."
+      }
+    },
+    {
+      "name": "Five Kinds of Curry Soup",
+      "cook": "Hayama Akira",
+      "scene": "s5-blue-soup",
+      "ingredients": ["curry powder"],
+      "blurb": {
+        "en": "Five curry soups in one serving.",
+        "fr": "Cinq soupes au curry en une seule portion."
+      }
+    },
+    {
+      "name": "Aldini Style Cold Taglierini",
+      "cook": "Aldini Isami",
+      "scene": "s5-blue-soup",
+      "ingredients": ["pasta", "chili"],
+      "blurb": {
+        "en": "Cold pasta with a jalapeño soup that turns liquid as you eat it.",
+        "fr": "Des pâtes froides avec une soupe au jalapeño qui devient liquide en bouche."
+      }
+    },
+    {
+      "name": "Aldini Style Cheese Fondue Minestrone",
+      "cook": "Aldini Takumi",
+      "scene": "s5-blue-soup",
+      "ingredients": ["tomato", "cheese", "olive oil", "vegetables"],
+      "blurb": {
+        "en": "Minestrone served with cheese fondue in a tomato bowl.",
+        "fr": "Un minestrone servi avec une fondue au fromage dans un bol en tomate."
+      }
+    },
+    {
+      "name": "Yukihira Style Golden Eggs Lunch Set",
+      "cook": "Yukihira Sōma",
+      "scene": "s5-blue-soup",
+      "ingredients": ["egg"],
+      "blurb": {
+        "en": "A lunch set of eggs, each hiding a different soup.",
+        "fr": "Un repas d’œufs, chacun cachant une soupe différente."
+      }
+    },
+    {
+      "name": "Miso Kusudama Soup",
+      "cook": "Tadokoro Megumi",
+      "scene": "s5-blue-soup",
+      "ingredients": ["meat", "miso"],
+      "blurb": {
+        "en": "Meatballs that burst into different miso soups.",
+        "fr": "Des boulettes qui éclatent en plusieurs soupes miso."
+      }
+    },
+    {
+      "name": "Anki-Monaka",
+      "cook": "Yukihira Sōma",
+      "scene": "s5-blue",
+      "ingredients": ["fish", "wafer", "yam", "dashi", "soy sauce", "shichimi"],
+      "blurb": {
+        "en": "Monkfish liver between two crisp monaka wafers.",
+        "fr": "Du foie de lotte entre deux gaufrettes monaka croustillantes."
+      }
+    },
+    {
+      "name": "Six-shot roast beef revolver",
+      "cook": "Tommy Revolver",
+      "scene": "s5-blue",
+      "ingredients": ["beef", "cabbage"],
+      "blurb": {
+        "en": "Six rounds of roast beef stewed in a salted cabbage sauce.",
+        "fr": "Six tranches de rôti de bœuf mijotées dans une sauce au chou salé."
+      }
+    },
+    {
+      "name": "Instant! Canned Beef Sukiyaki Course",
+      "cook": "Yukihira Sōma",
+      "scene": "s5-blue",
+      "ingredients": [
+        "beef",
+        "scallion",
+        "mushroom",
+        "sesame oil",
+        "tofu",
+        "ginger",
+        "pepper",
+        "jam"
+      ],
+      "blurb": {
+        "en": "Sukiyaki made from canned beef.",
+        "fr": "Un sukiyaki fait de bœuf en conserve."
+      }
+    },
+    {
+      "name": "Out-of-Season Killer Osechi",
+      "cook": "Yukihira Sōma",
+      "scene": "s5-blue",
+      "ingredients": [
+        "chestnut",
+        "sweet potato",
+        "orange",
+        "egg",
+        "fish cake",
+        "sugar",
+        "salt",
+        "carrot",
+        "radish",
+        "lettuce",
+        "vinegar",
+        "ham",
+        "honey",
+        "mustard",
+        "fish",
+        "chicken",
+        "potato",
+        "taro",
+        "rice",
+        "yuzu",
+        "walnut",
+        "seaweed",
+        "cream",
+        "sesame"
+      ],
+      "blurb": {
+        "en": "A New Year osechi box made in the wrong season.",
+        "fr": "Une boîte d’osechi du Nouvel An, faite hors saison."
+      }
+    },
+    {
+      "name": "Demi-Glace Accompanied Beef & Chicken Duet",
+      "cook": "Tsukasa Eishi",
+      "scene": "s5-blue",
+      "ingredients": [
+        "chicken",
+        "egg",
+        "mushroom",
+        "cream",
+        "beef",
+        "pastry",
+        "wine",
+        "savory"
+      ],
+      "blurb": {
+        "en": "Beef and chicken mousse in pastry with a red wine demi-glace, made from frozen and canned food.",
+        "fr": "Bœuf et mousse de poulet en croûte, demi-glace au vin rouge, à partir de surgelés et de conserves."
+      }
+    },
+    {
+      "name": "Bûche de Noël",
+      "cook": "Yukihira Sōma",
+      "scene": "s5-blue",
+      "ingredients": [
+        "soy milk",
+        "tofu",
+        "banana",
+        "yam",
+        "avocado",
+        "cocoa",
+        "rice",
+        "orange",
+        "almond",
+        "apple",
+        "walnut",
+        "coffee",
+        "cinnamon"
+      ],
+      "blurb": {
+        "en": "A Christmas log with no dairy or added sugar, sweetened with banana.",
+        "fr": "Une bûche de Noël sans produits laitiers ni sucre ajouté, adoucie à la banane."
+      }
+    },
+    {
+      "name": "Cluster Bomb Cake",
+      "cook": "Sarge",
+      "scene": "s5-blue",
+      "ingredients": ["chocolate", "almond", "mint", "pastry"],
+      "blurb": {
+        "en": "A cake hiding chocolate, almonds and mint inside its pastry.",
+        "fr": "Un gâteau qui cache chocolat, amandes et menthe dans sa pâte."
+      }
+    },
+    {
+      "name": "Poussin Chicken Rōtir",
+      "cook": "Tsukasa Eishi",
+      "scene": "s5-blue",
+      "ingredients": ["chicken", "feijoa"],
+      "blurb": {
+        "en": "A roast young chicken with a feijoa mousse.",
+        "fr": "Un coquelet rôti avec une mousse de feijoa."
+      }
+    },
+    {
+      "name": "Batter-fried Chicken with Boudin Noir",
+      "cook": "Saiba Asahi",
+      "scene": "s5-blue",
+      "ingredients": [
+        "chicken",
+        "sausage",
+        "mustard",
+        "butter",
+        "breadcrumbs",
+        "spices"
+      ],
+      "blurb": {
+        "en": "Crisp fried young chicken stuffed with black pudding.",
+        "fr": "Un coquelet frit et croustillant, farci de boudin noir."
+      }
+    },
+    {
+      "name": "Yin and yang verrine",
+      "cook": "Aldini Takumi",
+      "scene": "s5-blue",
+      "ingredients": [
+        "walnut",
+        "sesame",
+        "peanut",
+        "almond",
+        "rice cracker",
+        "onion",
+        "cream",
+        "cheese",
+        "egg",
+        "butter",
+        "turtle"
+      ],
+      "blurb": {
+        "en": "A black and white verrine of savoury flans under a crunchy nut topping.",
+        "fr": "Une verrine noire et blanche de flans salés sous un croquant de fruits à coque."
+      }
+    },
+    {
+      "name": "Little girl three verrine set",
+      "cook": "Don Calma",
+      "scene": "s5-blue",
+      "ingredients": [
+        "pineapple",
+        "blackberry",
+        "raspberry",
+        "strawberry",
+        "banana",
+        "blueberry",
+        "lemon",
+        "scallop",
+        "fish",
+        "sea urchin",
+        "mint",
+        "rosemary",
+        "parsley",
+        "coriander",
+        "mutton",
+        "yam",
+        "onion",
+        "carrot"
+      ],
+      "blurb": {
+        "en": "Three verrines: fruit, fish and meat.",
+        "fr": "Trois verrines : fruits, poisson et viande."
+      }
+    },
+    {
+      "name": "Chinese-style lunch set",
+      "cook": "Tadokoro Megumi",
+      "scene": "s5-blue",
+      "ingredients": [
+        "rice",
+        "shrimp",
+        "peas",
+        "corn",
+        "beef",
+        "tofu",
+        "Sichuan pepper",
+        "meat",
+        "black bean sauce",
+        "stock",
+        "egg",
+        "scallion",
+        "potato",
+        "noodles",
+        "carrot",
+        "zucchini",
+        "ginger",
+        "goji"
+      ],
+      "blurb": {
+        "en": "A whole Chinese lunch made in fifteen minutes, from fried rice to pudding.",
+        "fr": "Un déjeuner chinois complet fait en quinze minutes, du riz sauté au pudding."
+      }
+    },
+    {
+      "name": "Fragranceless Fried Rice",
+      "cook": "Yukihira Sōma",
+      "scene": "s5-blue",
+      "ingredients": [
+        "rice",
+        "pork",
+        "soy sauce",
+        "green beans",
+        "coconut",
+        "chili",
+        "mustard seed",
+        "oil",
+        "carrot",
+        "celery",
+        "onion",
+        "egg",
+        "mayonnaise",
+        "fish"
+      ],
+      "blurb": {
+        "en": "Five pilafs from around the world on one plate.",
+        "fr": "Cinq pilafs du monde dans une seule assiette."
+      }
+    },
+    {
+      "name": "Basuti",
+      "cook": "Saiba Asahi",
+      "scene": "s5-blue",
+      "ingredients": [
+        "shark fin",
+        "pastry",
+        "pasta",
+        "ginger",
+        "scallion",
+        "stock",
+        "ginkgo nut",
+        "carrot",
+        "mushroom"
+      ],
+      "blurb": {
+        "en": "A shark fin pie from Nagasaki’s shippoku banquet.",
+        "fr": "Une tourte à l’aileron de requin, tirée du banquet shippoku de Nagasaki."
+      }
+    },
+    {
+      "name": "Eggs Benedict Don Fit For a Queen",
+      "cook": "Yukihira Sōma",
+      "scene": "s5-blue",
+      "ingredients": ["egg", "flour", "meat", "rice"],
+      "blurb": {
+        "en": "Eggs Benedict over rice, the poached eggs fried in tempura.",
+        "fr": "Des œufs Bénédicte sur du riz, les œufs pochés frits en tempura."
+      }
+    },
+    {
+      "name": "Mukozuke Seasonal Sashimi",
+      "cook": "Satō Shōji",
+      "scene": "ova",
+      "ingredients": ["konjac", "seaweed"],
+      "blurb": {
+        "en": "Konjac sliced to look like seasonal sashimi.",
+        "fr": "Du konjac tranché pour ressembler à des sashimis de saison."
+      }
+    },
+    {
+      "name": "Autumn Leaf Viewing Entremet",
+      "cook": "Akanegakubo Momo",
+      "scene": "ova",
+      "ingredients": [
+        "egg",
+        "walnut",
+        "cheese",
+        "apple",
+        "gelatine",
+        "cranberry",
+        "caramel",
+        "green tea"
+      ],
+      "blurb": {
+        "en": "A walnut sponge and cheese mousse cake with apple and cranberry jellies.",
+        "fr": "Un entremets de génoise aux noix et de mousse au fromage, avec gelées de pomme et de canneberge."
+      }
+    },
+    {
+      "name": "Grilled Squid Tentacles Dressed in Peanut Butter",
+      "cook": "Yukihira Sōma",
+      "scene": "disgusting",
+      "ingredients": ["squid", "peanut butter"],
+      "blurb": {
+        "en": "Dried squid grilled with peanut butter: don’t try this at home.",
+        "fr": "Du calmar séché grillé au beurre de cacahuète : à ne pas reproduire."
+      }
+    },
+    {
+      "name": "Grilled dried squid with honey",
+      "scene": "disgusting",
+      "ingredients": ["squid", "honey"],
+      "blurb": {
+        "en": "Dried squid grilled with honey: a sticky mistake.",
+        "fr": "Du calmar séché grillé au miel : une erreur collante."
+      }
+    },
+    {
+      "name": "Dried Sardines Garnished with Strawberry Jam",
+      "cook": "Yukihira Jōichirō",
+      "scene": "disgusting",
+      "ingredients": ["fish", "jam"],
+      "blurb": {
+        "en": "Sardines with strawberries. Yes, really.",
+        "fr": "Des sardines aux fraises. Si, si."
+      }
+    },
+    {
+      "name": "Snake Dish",
+      "cook": "Yukihira Jōichirō",
+      "scene": "disgusting",
+      "ingredients": ["snake"],
+      "blurb": {
+        "en": "A soup made with snake.",
+        "fr": "Une soupe de serpent."
+      }
+    },
+    {
+      "name": "Mackerel with maple syrup",
+      "scene": "disgusting",
+      "ingredients": ["fish", "maple syrup"],
+      "blurb": {
+        "en": "Mackerel drenched in maple syrup.",
+        "fr": "Du maquereau noyé dans le sirop d’érable."
+      }
+    }
+  ]
+}

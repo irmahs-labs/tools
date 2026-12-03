@@ -1,53 +1,38 @@
 import type { Language } from "../../../lib/language";
-import { BLURBS } from "./data/blurbs";
-import { SCENES } from "./data/scenes";
-import type { SceneId } from "./data/scenes";
+import { SOURCES } from "./data";
+import type { SourceId, SourceKind, Words } from "./schema";
 
-export type SourceKind = "anime" | "game";
+export type { SourceId, SourceKind } from "./schema";
 
-export type SourceId = "food-wars" | "pokemon-sleep";
-
-/** An anime or a game the dishes come from. Its name is the same in both languages. */
+/**
+ * An anime or a game the dishes come from, from its file in
+ * `data/sources/`. Its name is the same in both languages; `scenes` names
+ * where each of its dishes appears.
+ */
 export interface Source {
   id: SourceId;
   kind: SourceKind;
   name: string;
+  scenes: Readonly<Record<string, Words>>;
 }
 
-export const SOURCES: readonly Source[] = [
-  { id: "food-wars", kind: "anime", name: "Food Wars!" },
-  { id: "pokemon-sleep", kind: "game", name: "Pokémon Sleep" },
-];
-
 /**
- * A dish as it's written in the data: its name as the show or game gives
+ * A dish, read from its source's file: its name as the show or game gives
  * it (the same in both languages), who cooked it ("" when nobody in
- * particular), where it appears (a key of SCENES), a theme ingredient when
- * the challenge had one, and its ingredients in English, the keys of
- * INGREDIENT_FR.
+ * particular), where it appears (a key of its source's `scenes`), a theme
+ * ingredient when the challenge had one, its ingredients in English (the
+ * keys of `data/ingredients.json`, a game's own names already turned into
+ * real food), and its one-liner.
  */
 export interface Dish {
   source: SourceId;
   name: string;
   cook: string;
-  scene: SceneId;
+  scene: string;
   theme?: string;
   ingredients: readonly string[];
+  blurb: Words;
 }
-
-/** "Season 1 · Training camp", in the page's language. */
-export const sceneOf = (dish: Dish, language: Language): string =>
-  SCENES[dish.scene][language];
-
-/** The one line on a dish, in the page's language; "" if it has none. */
-export const blurbOf = (dish: Dish, language: Language): string => {
-  const blurbs: Readonly<Record<string, readonly [string, string]>> =
-    BLURBS[dish.source];
-
-  const [en, fr] = blurbs[dish.name] ?? ["", ""];
-
-  return language === "fr" ? fr : en;
-};
 
 /** The source a dish comes from. */
 export const sourceOf = (dish: Dish): Source => {
@@ -59,6 +44,14 @@ export const sourceOf = (dish: Dish): Source => {
 
   return source;
 };
+
+/** "Season 1 · Training camp", in the page's language. */
+export const sceneOf = (dish: Dish, language: Language): string =>
+  sourceOf(dish).scenes[dish.scene]?.[language] ?? "";
+
+/** The one line on a dish, in the page's language. */
+export const blurbOf = (dish: Dish, language: Language): string =>
+  dish.blurb[language];
 
 /** The ids of every source of a kind, or of every source. */
 export const sourcesOfKind = (kind?: SourceKind): SourceId[] =>

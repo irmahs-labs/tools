@@ -1,24 +1,40 @@
 import { describe, expect, it } from "vitest";
 
-import { BLURBS } from "./data/blurbs";
-import { FOOD_WARS } from "./data/food-wars";
-import { hasFrench, ingredientName } from "./data/ingredients";
-import { POKEMON_SLEEP, realIngredient } from "./data/pokemon-sleep";
-import { SCENES } from "./data/scenes";
-import { blurbOf, cookOf, pickDish, sourcesOfKind } from "./dish";
+import {
+  byCategory,
+  categoryColour,
+  categoryName,
+  categoryOf,
+  DISHES,
+  ingredientName,
+  isKnownIngredient,
+  SOURCE_FILES,
+} from "./data";
+import ingredientsFile from "./data/ingredients.json";
+import { cookOf, pickDish, sceneOf, sourcesOfKind } from "./dish";
 import type { SourceId } from "./dish";
-import { DISHES } from "./dishes";
+import { CATEGORY_IDS, SOURCE_IDS } from "./schema";
+
+const ofSource = (id: SourceId) => DISHES.filter((d) => d.source === id);
 
 describe("the dishes", () => {
+  it("has a file for every source, each once", () => {
+    const ids = SOURCE_FILES.map((f) => f.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(new Set(ids)).toEqual(new Set(SOURCE_IDS));
+  });
+
   it("has every Pokémon Sleep recipe but the three Mixed ones", () => {
-    expect(POKEMON_SLEEP).toHaveLength(81);
-    expect(POKEMON_SLEEP.some((d) => d.name.startsWith("Mixed"))).toBe(false);
+    const pokemonSleep = ofSource("pokemon-sleep");
+    expect(pokemonSleep).toHaveLength(81);
+    expect(pokemonSleep.some((d) => d.name.startsWith("Mixed"))).toBe(false);
   });
 
   it("gives every dish a name, a known scene and at least one ingredient", () => {
     for (const dish of DISHES) {
       expect(dish.name.trim(), dish.name).not.toBe("");
-      expect(SCENES[dish.scene], `${dish.name}: ${dish.scene}`).toBeDefined();
+      expect(sceneOf(dish, "en"), `${dish.name}: ${dish.scene}`).not.toBe("");
+      expect(sceneOf(dish, "fr"), `${dish.name}: ${dish.scene}`).not.toBe("");
       expect(dish.ingredients.length, dish.name).toBeGreaterThan(0);
     }
   });
@@ -41,44 +57,91 @@ describe("the dishes", () => {
     }
   });
 
-  it("has a French name for every ingredient and theme", () => {
+  it("knows every ingredient and theme, with its French name and category", () => {
     for (const dish of DISHES) {
       for (const ingredient of [...dish.ingredients, dish.theme ?? "egg"]) {
-        expect(hasFrench(ingredient), ingredient).toBe(true);
+        expect(isKnownIngredient(ingredient), ingredient).toBe(true);
       }
+    }
+  });
+
+  it("only keeps ingredients a dish uses", () => {
+    const used = new Set(
+      DISHES.flatMap((d) => [...d.ingredients, d.theme ?? "egg"])
+    );
+
+    for (const ingredient of Object.keys(ingredientsFile.ingredients)) {
+      expect(used.has(ingredient), ingredient).toBe(true);
     }
   });
 
   it("gives every dish a one-liner in both languages", () => {
     for (const dish of DISHES) {
-      expect(blurbOf(dish, "en"), dish.name).not.toBe("");
-      expect(blurbOf(dish, "fr"), dish.name).not.toBe("");
+      expect(dish.blurb.en.trim(), dish.name).not.toBe("");
+      expect(dish.blurb.fr.trim(), dish.name).not.toBe("");
     }
   });
 
-  it("has no one-liner for a dish that isn't there", () => {
-    for (const [source, blurbs] of Object.entries(BLURBS)) {
-      for (const name of Object.keys(blurbs)) {
+  it("only keeps scenes a dish uses", () => {
+    for (const file of SOURCE_FILES) {
+      for (const scene of Object.keys(file.scenes)) {
         expect(
-          DISHES.some((d) => d.source === source && d.name === name),
-          `${source}: ${name}`
+          file.dishes.some((d) => d.scene === scene),
+          `${file.id}: ${scene}`
         ).toBe(true);
       }
     }
   });
 
   it("uses real food for the game's ingredient names", () => {
-    expect(realIngredient("Fancy Apple")).toBe("apple");
-    expect(realIngredient("Moomoo Milk")).toBe("milk");
-    expect(realIngredient("Slowpoke Tail")).toBe("protein");
-    expect(() => realIngredient("Fancy Pear")).toThrow();
-    expect(POKEMON_SLEEP.flatMap((d) => d.ingredients)).not.toContain(
+    const pokemonSleep = ofSource("pokemon-sleep");
+    const apples = pokemonSleep.find((d) => d.name === "Fancy Apple Curry");
+    const tail = pokemonSleep.find((d) => d.name === "Grilled Tail Curry");
+
+    expect(apples?.ingredients).toEqual(["apple"]);
+    expect(tail?.ingredients).toContain("protein");
+    expect(pokemonSleep.flatMap((d) => d.ingredients)).not.toContain(
       "Fancy Apple"
     );
   });
 
+  it("sorts every ingredient into a category named in both languages", () => {
+    expect(categoryOf("egg")).toBe("protein");
+    expect(categoryOf("soy sauce")).toBe("sauce");
+    expect(categoryOf("ginger")).toBe("spices");
+    expect(categoryOf("rice")).toBe("carbs");
+    expect(categoryOf("sake")).toBe("alcohol");
+    expect(categoryOf("dashi")).toBe("liquid");
+    expect(categoryOf("not food")).toBe("other");
+    expect(categoryName("protein", "fr")).toBe("Protéines");
+
+    for (const category of CATEGORY_IDS) {
+      expect(categoryName(category, "en"), category).not.toBe("");
+      expect(categoryName(category, "fr"), category).not.toBe("");
+    }
+  });
+
+  it("gives each category its own colour", () => {
+    const colours = CATEGORY_IDS.map(categoryColour);
+    expect(new Set(colours).size).toBe(CATEGORY_IDS.length);
+  });
+
+  it("groups a dish's ingredients by category, in the categories' order", () => {
+    expect(
+      byCategory(["soy sauce", "rice", "egg", "scallion", "salt"])
+    ).toEqual([
+      { category: "protein", ingredients: ["egg"] },
+      { category: "vegetable", ingredients: ["scallion"] },
+      { category: "carbs", ingredients: ["rice"] },
+      { category: "sauce", ingredients: ["soy sauce", "salt"] },
+    ]);
+  });
+
   it("says who cooked a dish in French", () => {
-    const duo = FOOD_WARS.find((d) => d.name === "Bœuf bourguignon");
+    const duo = ofSource("food-wars").find(
+      (d) => d.name === "Bœuf Bourguignon"
+    );
+
     expect(duo && cookOf(duo, "fr")).toBe("Yukihira Sōma et Tadokoro Megumi");
     expect(ingredientName("egg", "fr")).toBe("œuf");
     expect(ingredientName("egg", "en")).toBe("egg");
@@ -96,7 +159,10 @@ describe("pickDish", () => {
     }
 
     const anime = new Set<SourceId>(sourcesOfKind("anime"));
-    expect(pickDish(DISHES, anime, null)?.source).toBe("food-wars");
+
+    for (let i = 0; i < 20; i += 1) {
+      expect(pickDish(DISHES, anime, null)?.source).not.toBe("pokemon-sleep");
+    }
   });
 
   it("never shows the same dish twice in a row", () => {

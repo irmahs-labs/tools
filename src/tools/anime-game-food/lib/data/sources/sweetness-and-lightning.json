@@ -1,0 +1,195 @@
+{
+  "id": "sweetness-and-lightning",
+  "kind": "anime",
+  "name": "Sweetness & Lightning",
+  "notes": "From Irma’s Obsidian note “Anime recipes”, only the dishes it gives ingredients for. Ingredients are simplified to what you’d buy: a variety or a cut is the plain ingredient (sea bream is fish), a sauce is its main ingredients, and amounts and techniques are left out.",
+  "scenes": {
+    "recipes": {
+      "en": "End-of-chapter recipes",
+      "fr": "Recettes de fin de chapitre"
+    }
+  },
+  "dishes": [
+    {
+      "name": "Donabe Rice",
+      "scene": "recipes",
+      "ingredients": ["rice", "sake"],
+      "blurb": {
+        "en": "Rice cooked in a clay pot, with a splash of sake.",
+        "fr": "Du riz cuit en marmite de terre, avec un trait de saké."
+      }
+    },
+    {
+      "name": "Pork Miso Soup",
+      "scene": "recipes",
+      "ingredients": [
+        "radish",
+        "carrot",
+        "scallion",
+        "burdock",
+        "potato",
+        "pork",
+        "konjac",
+        "peas",
+        "fried tofu",
+        "sesame oil",
+        "dashi",
+        "miso"
+      ],
+      "blurb": {
+        "en": "A hearty miso soup full of pork and root vegetables.",
+        "fr": "Une soupe miso copieuse, pleine de porc et de légumes racines."
+      }
+    },
+    {
+      "name": "Salisbury Steak",
+      "scene": "recipes",
+      "ingredients": [
+        "pork",
+        "beef",
+        "onion",
+        "egg",
+        "breadcrumbs",
+        "milk",
+        "salt",
+        "pepper",
+        "olive oil",
+        "garlic",
+        "bay leaf",
+        "tomato"
+      ],
+      "blurb": {
+        "en": "Pork and beef patties in tomato sauce, with a fried egg on top.",
+        "fr": "Des steaks hachés porc et bœuf en sauce tomate, un œuf au plat dessus."
+      }
+    },
+    {
+      "name": "Fried Chicken",
+      "scene": "recipes",
+      "ingredients": [
+        "chicken",
+        "starch",
+        "sesame",
+        "soy sauce",
+        "sake",
+        "ginger",
+        "garlic",
+        "sugar",
+        "mirin"
+      ],
+      "blurb": {
+        "en": "Soy-marinated fried chicken with a sweet glaze.",
+        "fr": "Du poulet frit mariné au soja, avec un glaçage sucré."
+      }
+    },
+    {
+      "name": "Chawanmushi",
+      "scene": "recipes",
+      "ingredients": [
+        "egg",
+        "fish cake",
+        "herbs",
+        "dashi",
+        "soy sauce",
+        "salt",
+        "sake",
+        "bonito flakes",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "A silky savoury egg custard steamed in a cup.",
+        "fr": "Un flan d’œuf salé tout doux, cuit à la vapeur en tasse."
+      }
+    },
+    {
+      "name": "Gratin",
+      "scene": "recipes",
+      "ingredients": [
+        "potato",
+        "pumpkin",
+        "zucchini",
+        "chicken",
+        "asparagus",
+        "carrot",
+        "bell pepper",
+        "onion",
+        "tomato",
+        "cheese",
+        "butter",
+        "flour",
+        "milk",
+        "stock",
+        "salt",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "Chicken and vegetables in béchamel under melted cheese.",
+        "fr": "Du poulet et des légumes en béchamel, sous du fromage fondu."
+      }
+    },
+    {
+      "name": "Yeast Doughnuts",
+      "scene": "recipes",
+      "ingredients": [
+        "flour",
+        "yeast",
+        "sugar",
+        "salt",
+        "egg",
+        "milk",
+        "butter",
+        "oil"
+      ],
+      "blurb": {
+        "en": "Soft fried doughnuts raised with yeast.",
+        "fr": "Des beignets moelleux à la levure, frits."
+      }
+    },
+    {
+      "name": "Squid and Taro Stew",
+      "scene": "recipes",
+      "ingredients": [
+        "taro",
+        "squid",
+        "okra",
+        "dashi",
+        "sake",
+        "mirin",
+        "soy sauce"
+      ],
+      "blurb": {
+        "en": "Squid and taro simmered in a sweet soy broth.",
+        "fr": "Calmar et taro mijotés dans un bouillon soja sucré."
+      }
+    },
+    {
+      "name": "Gyoza",
+      "scene": "recipes",
+      "ingredients": [
+        "flour",
+        "salt",
+        "cabbage",
+        "onion",
+        "chives",
+        "ginger",
+        "soy sauce",
+        "sake",
+        "pork",
+        "sesame oil"
+      ],
+      "blurb": {
+        "en": "Homemade dumplings filled with pork and cabbage.",
+        "fr": "Des raviolis maison farcis de porc et de chou."
+      }
+    },
+    {
+      "name": "Onigiri",
+      "scene": "recipes",
+      "ingredients": ["rice", "salt", "seaweed", "fish", "pickled plum"],
+      "blurb": {
+        "en": "Rice balls wrapped in nori, filled with salmon or pickled plum.",
+        "fr": "Des boulettes de riz dans du nori, garnies de saumon ou de prune salée."
+      }
+    }
+  ]
+}

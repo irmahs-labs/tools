@@ -1,0 +1,1143 @@
+{
+  "categories": {
+    "protein": {
+      "en": "Protein",
+      "fr": "Protéines",
+      "colour": "#f4a3a3"
+    },
+    "dairy": {
+      "en": "Dairy",
+      "fr": "Produits laitiers",
+      "colour": "#fcf0c4"
+    },
+    "vegetable": {
+      "en": "Vegetables",
+      "fr": "Légumes",
+      "colour": "#a8d89e"
+    },
+    "fruit": {
+      "en": "Fruit",
+      "fr": "Fruits",
+      "colour": "#f8c27e"
+    },
+    "carbs": {
+      "en": "Carbs",
+      "fr": "Féculents",
+      "colour": "#e6cf8f"
+    },
+    "spices": {
+      "en": "Spices",
+      "fr": "Épices",
+      "colour": "#e39b7b"
+    },
+    "sauce": {
+      "en": "Sauce",
+      "fr": "Sauces",
+      "colour": "#aab4e6"
+    },
+    "oils": {
+      "en": "Oils",
+      "fr": "Huiles",
+      "colour": "#dedc6e"
+    },
+    "nuts": {
+      "en": "Nuts",
+      "fr": "Fruits à coque",
+      "colour": "#c9a88a"
+    },
+    "sweetener": {
+      "en": "Sweetener",
+      "fr": "Sucrants",
+      "colour": "#f7bfd6"
+    },
+    "alcohol": {
+      "en": "Alcohol",
+      "fr": "Alcools",
+      "colour": "#c993cc"
+    },
+    "liquid": {
+      "en": "Liquid",
+      "fr": "Liquides",
+      "colour": "#9fd8e6"
+    },
+    "other": {
+      "en": "Other",
+      "fr": "Autres",
+      "colour": "#d4d4cc"
+    }
+  },
+  "ingredients": {
+    "abalone": {
+      "category": "protein",
+      "fr": "ormeau"
+    },
+    "agar": {
+      "category": "other",
+      "fr": "agar-agar"
+    },
+    "algae": {
+      "category": "vegetable",
+      "fr": "micro-algues"
+    },
+    "alligator": {
+      "category": "protein",
+      "fr": "alligator"
+    },
+    "allspice": {
+      "category": "spices",
+      "fr": "piment de la Jamaïque"
+    },
+    "almond": {
+      "category": "nuts",
+      "fr": "amande"
+    },
+    "amchoor": {
+      "category": "spices",
+      "fr": "amchoor"
+    },
+    "ants": {
+      "category": "protein",
+      "fr": "fourmis"
+    },
+    "apple": {
+      "category": "fruit",
+      "fr": "pomme"
+    },
+    "artichoke": {
+      "category": "vegetable",
+      "fr": "artichaut"
+    },
+    "asparagus": {
+      "category": "vegetable",
+      "fr": "asperge"
+    },
+    "avocado": {
+      "category": "fruit",
+      "fr": "avocat"
+    },
+    "bacon": {
+      "category": "protein",
+      "fr": "bacon"
+    },
+    "bamboo shoot": {
+      "category": "vegetable",
+      "fr": "pousse de bambou"
+    },
+    "banana": {
+      "category": "fruit",
+      "fr": "banane"
+    },
+    "barbecue sauce": {
+      "category": "sauce",
+      "fr": "sauce barbecue"
+    },
+    "barley": {
+      "category": "carbs",
+      "fr": "orge"
+    },
+    "basil": {
+      "category": "spices",
+      "fr": "basilic"
+    },
+    "bay leaf": {
+      "category": "spices",
+      "fr": "laurier"
+    },
+    "bean paste": {
+      "category": "sweetener",
+      "fr": "pâte de haricots"
+    },
+    "bean sprouts": {
+      "category": "vegetable",
+      "fr": "pousses de soja"
+    },
+    "bear meat": {
+      "category": "protein",
+      "fr": "viande d’ours"
+    },
+    "beef": {
+      "category": "protein",
+      "fr": "bœuf"
+    },
+    "beef fat": {
+      "category": "oils",
+      "fr": "graisse de bœuf"
+    },
+    "beer": {
+      "category": "alcohol",
+      "fr": "bière"
+    },
+    "beetroot": {
+      "category": "vegetable",
+      "fr": "betterave"
+    },
+    "bell pepper": {
+      "category": "vegetable",
+      "fr": "poivron"
+    },
+    "berries": {
+      "category": "fruit",
+      "fr": "baies"
+    },
+    "black bean sauce": {
+      "category": "sauce",
+      "fr": "sauce aux haricots noirs"
+    },
+    "blackberry": {
+      "category": "fruit",
+      "fr": "mûre"
+    },
+    "blueberry": {
+      "category": "fruit",
+      "fr": "myrtille"
+    },
+    "bonito flakes": {
+      "category": "sauce",
+      "fr": "bonite séchée"
+    },
+    "bouquet garni": {
+      "category": "spices",
+      "fr": "bouquet garni"
+    },
+    "brandy": {
+      "category": "alcohol",
+      "fr": "eau-de-vie"
+    },
+    "bread": {
+      "category": "carbs",
+      "fr": "pain"
+    },
+    "breadcrumbs": {
+      "category": "carbs",
+      "fr": "chapelure"
+    },
+    "brown sauce": {
+      "category": "sauce",
+      "fr": "sauce brune"
+    },
+    "brown sugar": {
+      "category": "sweetener",
+      "fr": "sucre roux"
+    },
+    "Brussels sprouts": {
+      "category": "vegetable",
+      "fr": "choux de Bruxelles"
+    },
+    "buckwheat": {
+      "category": "carbs",
+      "fr": "sarrasin"
+    },
+    "buckwheat flour": {
+      "category": "carbs",
+      "fr": "farine de sarrasin"
+    },
+    "burdock": {
+      "category": "vegetable",
+      "fr": "bardane"
+    },
+    "butter": {
+      "category": "dairy",
+      "fr": "beurre"
+    },
+    "cabbage": {
+      "category": "vegetable",
+      "fr": "chou"
+    },
+    "capers": {
+      "category": "spices",
+      "fr": "câpres"
+    },
+    "caramel": {
+      "category": "sweetener",
+      "fr": "caramel"
+    },
+    "caraway": {
+      "category": "spices",
+      "fr": "carvi"
+    },
+    "cardamom": {
+      "category": "spices",
+      "fr": "cardamome"
+    },
+    "carrot": {
+      "category": "vegetable",
+      "fr": "carotte"
+    },
+    "cauliflower": {
+      "category": "vegetable",
+      "fr": "chou-fleur"
+    },
+    "cayenne": {
+      "category": "spices",
+      "fr": "piment de Cayenne"
+    },
+    "celery": {
+      "category": "vegetable",
+      "fr": "céleri"
+    },
+    "cheese": {
+      "category": "dairy",
+      "fr": "fromage"
+    },
+    "chestnut": {
+      "category": "nuts",
+      "fr": "châtaigne"
+    },
+    "chicken": {
+      "category": "protein",
+      "fr": "poulet"
+    },
+    "chickpea": {
+      "category": "vegetable",
+      "fr": "pois chiche"
+    },
+    "chili": {
+      "category": "spices",
+      "fr": "piment"
+    },
+    "chili bean paste": {
+      "category": "sauce",
+      "fr": "pâte de piment"
+    },
+    "chili oil": {
+      "category": "oils",
+      "fr": "huile pimentée"
+    },
+    "chili sauce": {
+      "category": "sauce",
+      "fr": "sauce pimentée"
+    },
+    "Chinese herbs": {
+      "category": "spices",
+      "fr": "plantes médicinales chinoises"
+    },
+    "chives": {
+      "category": "vegetable",
+      "fr": "ciboulette"
+    },
+    "chocolate": {
+      "category": "sweetener",
+      "fr": "chocolat"
+    },
+    "cinnamon": {
+      "category": "spices",
+      "fr": "cannelle"
+    },
+    "clam": {
+      "category": "protein",
+      "fr": "palourde"
+    },
+    "clove": {
+      "category": "spices",
+      "fr": "clou de girofle"
+    },
+    "cocoa": {
+      "category": "sweetener",
+      "fr": "cacao"
+    },
+    "coconut": {
+      "category": "fruit",
+      "fr": "noix de coco"
+    },
+    "coffee": {
+      "category": "liquid",
+      "fr": "café"
+    },
+    "coriander": {
+      "category": "spices",
+      "fr": "coriandre"
+    },
+    "corn": {
+      "category": "vegetable",
+      "fr": "maïs"
+    },
+    "crab": {
+      "category": "protein",
+      "fr": "crabe"
+    },
+    "cranberry": {
+      "category": "fruit",
+      "fr": "canneberge"
+    },
+    "cream": {
+      "category": "dairy",
+      "fr": "crème"
+    },
+    "crêpe": {
+      "category": "carbs",
+      "fr": "crêpe"
+    },
+    "cucumber": {
+      "category": "vegetable",
+      "fr": "concombre"
+    },
+    "cumin": {
+      "category": "spices",
+      "fr": "cumin"
+    },
+    "curry leaf": {
+      "category": "spices",
+      "fr": "feuille de curry"
+    },
+    "curry powder": {
+      "category": "spices",
+      "fr": "curry en poudre"
+    },
+    "dashi": {
+      "category": "liquid",
+      "fr": "dashi"
+    },
+    "dried fruit": {
+      "category": "fruit",
+      "fr": "fruits secs"
+    },
+    "dryad buds": {
+      "category": "vegetable",
+      "fr": "bourgeons de dryade"
+    },
+    "dryad fruit": {
+      "category": "fruit",
+      "fr": "fruit de dryade"
+    },
+    "duck": {
+      "category": "protein",
+      "fr": "canard"
+    },
+    "eel": {
+      "category": "protein",
+      "fr": "anguille"
+    },
+    "egg": {
+      "category": "protein",
+      "fr": "œuf"
+    },
+    "eggplant": {
+      "category": "vegetable",
+      "fr": "aubergine"
+    },
+    "feijoa": {
+      "category": "fruit",
+      "fr": "feijoa"
+    },
+    "fennel": {
+      "category": "vegetable",
+      "fr": "fenouil"
+    },
+    "fennel seed": {
+      "category": "spices",
+      "fr": "graines de fenouil"
+    },
+    "fig": {
+      "category": "fruit",
+      "fr": "figue"
+    },
+    "fish": {
+      "category": "protein",
+      "fr": "poisson"
+    },
+    "fish cake": {
+      "category": "protein",
+      "fr": "pâte de poisson"
+    },
+    "fish roe": {
+      "category": "protein",
+      "fr": "œufs de poisson"
+    },
+    "fish sauce": {
+      "category": "sauce",
+      "fr": "sauce de poisson"
+    },
+    "five-spice": {
+      "category": "spices",
+      "fr": "cinq-épices"
+    },
+    "flour": {
+      "category": "carbs",
+      "fr": "farine"
+    },
+    "foie gras": {
+      "category": "protein",
+      "fr": "foie gras"
+    },
+    "fried tofu": {
+      "category": "protein",
+      "fr": "tofu frit"
+    },
+    "garam masala": {
+      "category": "spices",
+      "fr": "garam masala"
+    },
+    "garlic": {
+      "category": "vegetable",
+      "fr": "ail"
+    },
+    "gelatine": {
+      "category": "other",
+      "fr": "gélatine"
+    },
+    "ginger": {
+      "category": "spices",
+      "fr": "gingembre"
+    },
+    "ginkgo nut": {
+      "category": "nuts",
+      "fr": "noix de ginkgo"
+    },
+    "goji": {
+      "category": "fruit",
+      "fr": "baies de goji"
+    },
+    "grape": {
+      "category": "fruit",
+      "fr": "raisin"
+    },
+    "green beans": {
+      "category": "vegetable",
+      "fr": "haricots verts"
+    },
+    "green tea": {
+      "category": "liquid",
+      "fr": "thé vert"
+    },
+    "greens": {
+      "category": "vegetable",
+      "fr": "feuilles vertes"
+    },
+    "ham": {
+      "category": "protein",
+      "fr": "jambon"
+    },
+    "harissa": {
+      "category": "sauce",
+      "fr": "harissa"
+    },
+    "herbs": {
+      "category": "spices",
+      "fr": "herbes"
+    },
+    "honey": {
+      "category": "sweetener",
+      "fr": "miel"
+    },
+    "horseradish": {
+      "category": "spices",
+      "fr": "raifort"
+    },
+    "ice cream": {
+      "category": "dairy",
+      "fr": "glace"
+    },
+    "insects": {
+      "category": "protein",
+      "fr": "insectes"
+    },
+    "jam": {
+      "category": "sweetener",
+      "fr": "confiture"
+    },
+    "juniper berry": {
+      "category": "spices",
+      "fr": "baie de genièvre"
+    },
+    "ketchup": {
+      "category": "sauce",
+      "fr": "ketchup"
+    },
+    "kimchi": {
+      "category": "vegetable",
+      "fr": "kimchi"
+    },
+    "koji": {
+      "category": "sauce",
+      "fr": "koji"
+    },
+    "kombu tea": {
+      "category": "liquid",
+      "fr": "thé de kombu"
+    },
+    "konjac": {
+      "category": "vegetable",
+      "fr": "konjac"
+    },
+    "lamb": {
+      "category": "protein",
+      "fr": "agneau"
+    },
+    "lard": {
+      "category": "oils",
+      "fr": "saindoux"
+    },
+    "leek": {
+      "category": "vegetable",
+      "fr": "poireau"
+    },
+    "lemon": {
+      "category": "fruit",
+      "fr": "citron"
+    },
+    "lemongrass": {
+      "category": "spices",
+      "fr": "citronnelle"
+    },
+    "lettuce": {
+      "category": "vegetable",
+      "fr": "laitue"
+    },
+    "lily buds": {
+      "category": "vegetable",
+      "fr": "boutons de lys"
+    },
+    "lime": {
+      "category": "fruit",
+      "fr": "citron vert"
+    },
+    "liqueur": {
+      "category": "alcohol",
+      "fr": "liqueur"
+    },
+    "lobster": {
+      "category": "protein",
+      "fr": "homard"
+    },
+    "lotus root": {
+      "category": "vegetable",
+      "fr": "racine de lotus"
+    },
+    "mandrake": {
+      "category": "vegetable",
+      "fr": "mandragore"
+    },
+    "mango": {
+      "category": "fruit",
+      "fr": "mangue"
+    },
+    "mango chutney": {
+      "category": "sauce",
+      "fr": "chutney de mangue"
+    },
+    "maple syrup": {
+      "category": "sweetener",
+      "fr": "sirop d’érable"
+    },
+    "mayonnaise": {
+      "category": "sauce",
+      "fr": "mayonnaise"
+    },
+    "meat": {
+      "category": "protein",
+      "fr": "viande"
+    },
+    "milk": {
+      "category": "dairy",
+      "fr": "lait"
+    },
+    "mint": {
+      "category": "spices",
+      "fr": "menthe"
+    },
+    "mirin": {
+      "category": "sauce",
+      "fr": "mirin"
+    },
+    "miso": {
+      "category": "sauce",
+      "fr": "miso"
+    },
+    "mochi": {
+      "category": "carbs",
+      "fr": "mochi"
+    },
+    "mugwort": {
+      "category": "spices",
+      "fr": "armoise"
+    },
+    "mushroom": {
+      "category": "vegetable",
+      "fr": "champignon"
+    },
+    "mussel": {
+      "category": "protein",
+      "fr": "moule"
+    },
+    "mustard": {
+      "category": "sauce",
+      "fr": "moutarde"
+    },
+    "mustard oil": {
+      "category": "oils",
+      "fr": "huile de moutarde"
+    },
+    "mustard seed": {
+      "category": "spices",
+      "fr": "graines de moutarde"
+    },
+    "mutton": {
+      "category": "protein",
+      "fr": "mouton"
+    },
+    "natto": {
+      "category": "protein",
+      "fr": "natto"
+    },
+    "noodles": {
+      "category": "carbs",
+      "fr": "nouilles"
+    },
+    "nutmeg": {
+      "category": "spices",
+      "fr": "muscade"
+    },
+    "nuts": {
+      "category": "nuts",
+      "fr": "fruits à coque"
+    },
+    "octopus": {
+      "category": "protein",
+      "fr": "poulpe"
+    },
+    "oil": {
+      "category": "oils",
+      "fr": "huile"
+    },
+    "okra": {
+      "category": "vegetable",
+      "fr": "gombo"
+    },
+    "olive oil": {
+      "category": "oils",
+      "fr": "huile d’olive"
+    },
+    "onion": {
+      "category": "vegetable",
+      "fr": "oignon"
+    },
+    "orange": {
+      "category": "fruit",
+      "fr": "orange"
+    },
+    "oregano": {
+      "category": "spices",
+      "fr": "origan"
+    },
+    "oyster": {
+      "category": "protein",
+      "fr": "huître"
+    },
+    "oyster sauce": {
+      "category": "sauce",
+      "fr": "sauce d’huître"
+    },
+    "paprika": {
+      "category": "spices",
+      "fr": "paprika"
+    },
+    "parsley": {
+      "category": "spices",
+      "fr": "persil"
+    },
+    "pasta": {
+      "category": "carbs",
+      "fr": "pâtes"
+    },
+    "pastry": {
+      "category": "carbs",
+      "fr": "pâte"
+    },
+    "peach": {
+      "category": "fruit",
+      "fr": "pêche"
+    },
+    "peanut": {
+      "category": "nuts",
+      "fr": "cacahuète"
+    },
+    "peanut butter": {
+      "category": "nuts",
+      "fr": "beurre de cacahuète"
+    },
+    "peas": {
+      "category": "vegetable",
+      "fr": "petits pois"
+    },
+    "pepper": {
+      "category": "spices",
+      "fr": "poivre"
+    },
+    "pickled plum": {
+      "category": "sauce",
+      "fr": "prune salée"
+    },
+    "pickles": {
+      "category": "vegetable",
+      "fr": "pickles"
+    },
+    "pine nut": {
+      "category": "nuts",
+      "fr": "pignon de pin"
+    },
+    "pineapple": {
+      "category": "fruit",
+      "fr": "ananas"
+    },
+    "polenta": {
+      "category": "carbs",
+      "fr": "polenta"
+    },
+    "pomegranate": {
+      "category": "fruit",
+      "fr": "grenade"
+    },
+    "pork": {
+      "category": "protein",
+      "fr": "porc"
+    },
+    "potato": {
+      "category": "vegetable",
+      "fr": "pomme de terre"
+    },
+    "praline": {
+      "category": "sweetener",
+      "fr": "praliné"
+    },
+    "protein": {
+      "category": "protein",
+      "fr": "protéines"
+    },
+    "prune": {
+      "category": "fruit",
+      "fr": "pruneau"
+    },
+    "pumpkin": {
+      "category": "vegetable",
+      "fr": "potiron"
+    },
+    "quail": {
+      "category": "protein",
+      "fr": "caille"
+    },
+    "rabbit": {
+      "category": "protein",
+      "fr": "lapin"
+    },
+    "radish": {
+      "category": "vegetable",
+      "fr": "radis"
+    },
+    "raspberry": {
+      "category": "fruit",
+      "fr": "framboise"
+    },
+    "red currant": {
+      "category": "fruit",
+      "fr": "groseille"
+    },
+    "rice": {
+      "category": "carbs",
+      "fr": "riz"
+    },
+    "rice bran": {
+      "category": "carbs",
+      "fr": "son de riz"
+    },
+    "rice cracker": {
+      "category": "carbs",
+      "fr": "crackers de riz"
+    },
+    "rice flour": {
+      "category": "carbs",
+      "fr": "farine de riz"
+    },
+    "rice wine": {
+      "category": "alcohol",
+      "fr": "vin de riz"
+    },
+    "rosemary": {
+      "category": "spices",
+      "fr": "romarin"
+    },
+    "sage": {
+      "category": "spices",
+      "fr": "sauge"
+    },
+    "sake": {
+      "category": "alcohol",
+      "fr": "saké"
+    },
+    "salsa verde": {
+      "category": "sauce",
+      "fr": "salsa verde"
+    },
+    "salt": {
+      "category": "sauce",
+      "fr": "sel"
+    },
+    "salt water": {
+      "category": "liquid",
+      "fr": "eau salée"
+    },
+    "sanshō pepper": {
+      "category": "spices",
+      "fr": "poivre sanshō"
+    },
+    "sausage": {
+      "category": "protein",
+      "fr": "saucisse"
+    },
+    "savory": {
+      "category": "spices",
+      "fr": "sarriette"
+    },
+    "scallion": {
+      "category": "vegetable",
+      "fr": "oignon vert"
+    },
+    "scallop": {
+      "category": "protein",
+      "fr": "noix de Saint-Jacques"
+    },
+    "schisandra berry": {
+      "category": "spices",
+      "fr": "baie de schisandra"
+    },
+    "sea urchin": {
+      "category": "protein",
+      "fr": "oursin"
+    },
+    "seaweed": {
+      "category": "vegetable",
+      "fr": "algues"
+    },
+    "sesame": {
+      "category": "nuts",
+      "fr": "sésame"
+    },
+    "sesame oil": {
+      "category": "oils",
+      "fr": "huile de sésame"
+    },
+    "shallot": {
+      "category": "vegetable",
+      "fr": "échalote"
+    },
+    "shark fin": {
+      "category": "protein",
+      "fr": "aileron de requin"
+    },
+    "shichimi": {
+      "category": "spices",
+      "fr": "shichimi"
+    },
+    "shiso": {
+      "category": "spices",
+      "fr": "shiso"
+    },
+    "shrimp": {
+      "category": "protein",
+      "fr": "crevette"
+    },
+    "Sichuan pepper": {
+      "category": "spices",
+      "fr": "poivre du Sichuan"
+    },
+    "snake": {
+      "category": "protein",
+      "fr": "serpent"
+    },
+    "soba": {
+      "category": "carbs",
+      "fr": "soba"
+    },
+    "soy flour": {
+      "category": "carbs",
+      "fr": "farine de soja"
+    },
+    "soy milk": {
+      "category": "liquid",
+      "fr": "lait de soja"
+    },
+    "soy sauce": {
+      "category": "sauce",
+      "fr": "sauce soja"
+    },
+    "soybeans": {
+      "category": "vegetable",
+      "fr": "fèves de soja"
+    },
+    "spices": {
+      "category": "spices",
+      "fr": "épices"
+    },
+    "spinach": {
+      "category": "vegetable",
+      "fr": "épinards"
+    },
+    "sponge cake": {
+      "category": "carbs",
+      "fr": "génoise"
+    },
+    "squash": {
+      "category": "vegetable",
+      "fr": "courge"
+    },
+    "squid": {
+      "category": "protein",
+      "fr": "calmar"
+    },
+    "squid ink": {
+      "category": "sauce",
+      "fr": "encre de seiche"
+    },
+    "star anise": {
+      "category": "spices",
+      "fr": "anis étoilé"
+    },
+    "starch": {
+      "category": "carbs",
+      "fr": "fécule"
+    },
+    "stock": {
+      "category": "liquid",
+      "fr": "bouillon"
+    },
+    "strawberry": {
+      "category": "fruit",
+      "fr": "fraise"
+    },
+    "sudachi": {
+      "category": "fruit",
+      "fr": "sudachi"
+    },
+    "sugar": {
+      "category": "sweetener",
+      "fr": "sucre"
+    },
+    "sweet potato": {
+      "category": "vegetable",
+      "fr": "patate douce"
+    },
+    "syrup": {
+      "category": "sweetener",
+      "fr": "sirop"
+    },
+    "tamarind": {
+      "category": "sauce",
+      "fr": "tamarin"
+    },
+    "tapioca": {
+      "category": "carbs",
+      "fr": "tapioca"
+    },
+    "taro": {
+      "category": "vegetable",
+      "fr": "taro"
+    },
+    "tarragon": {
+      "category": "spices",
+      "fr": "estragon"
+    },
+    "tempeh": {
+      "category": "protein",
+      "fr": "tempeh"
+    },
+    "tempura flakes": {
+      "category": "carbs",
+      "fr": "miettes de tempura"
+    },
+    "tequila": {
+      "category": "alcohol",
+      "fr": "tequila"
+    },
+    "thyme": {
+      "category": "spices",
+      "fr": "thym"
+    },
+    "tofu": {
+      "category": "protein",
+      "fr": "tofu"
+    },
+    "tomato": {
+      "category": "vegetable",
+      "fr": "tomate"
+    },
+    "tonburi": {
+      "category": "vegetable",
+      "fr": "tonburi"
+    },
+    "truffle": {
+      "category": "vegetable",
+      "fr": "truffe"
+    },
+    "tuna": {
+      "category": "protein",
+      "fr": "thon"
+    },
+    "turmeric": {
+      "category": "spices",
+      "fr": "curcuma"
+    },
+    "turnip": {
+      "category": "vegetable",
+      "fr": "navet"
+    },
+    "turtle": {
+      "category": "protein",
+      "fr": "tortue"
+    },
+    "udon": {
+      "category": "carbs",
+      "fr": "udon"
+    },
+    "vanilla": {
+      "category": "spices",
+      "fr": "vanille"
+    },
+    "vegetables": {
+      "category": "vegetable",
+      "fr": "légumes"
+    },
+    "venison": {
+      "category": "protein",
+      "fr": "chevreuil"
+    },
+    "vinegar": {
+      "category": "sauce",
+      "fr": "vinaigre"
+    },
+    "wafer": {
+      "category": "carbs",
+      "fr": "gaufrette"
+    },
+    "walnut": {
+      "category": "nuts",
+      "fr": "noix"
+    },
+    "watercress": {
+      "category": "vegetable",
+      "fr": "cresson"
+    },
+    "wine": {
+      "category": "alcohol",
+      "fr": "vin"
+    },
+    "yam": {
+      "category": "vegetable",
+      "fr": "igname"
+    },
+    "yeast": {
+      "category": "other",
+      "fr": "levure"
+    },
+    "yogurt": {
+      "category": "dairy",
+      "fr": "yaourt"
+    },
+    "yuzu": {
+      "category": "fruit",
+      "fr": "yuzu"
+    },
+    "zucchini": {
+      "category": "vegetable",
+      "fr": "courgette"
+    }
+  }
+}

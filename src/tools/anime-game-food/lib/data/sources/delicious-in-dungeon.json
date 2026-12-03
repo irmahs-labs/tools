@@ -1,0 +1,699 @@
+{
+  "id": "delicious-in-dungeon",
+  "kind": "anime",
+  "name": "Delicious in Dungeon",
+  "notes": "From Irma’s Obsidian note “Anime recipes”, only the dishes it gives ingredients for. Ingredients are simplified to what you’d buy: a variety or a cut is the plain ingredient (sea bream is fish), a sauce is its main ingredients, and amounts and techniques are left out. Monster meats are the real meat the note swaps them for (a dragon is beef, a basilisk is chicken); slime is gelatine, and the dungeon’s own plants keep their names.",
+  "scenes": {
+    "anime": {
+      "en": "Anime season 1",
+      "fr": "Animé, saison 1"
+    },
+    "manga": {
+      "en": "Manga only",
+      "fr": "Manga seulement"
+    }
+  },
+  "dishes": [
+    {
+      "name": "Salted Pork",
+      "scene": "anime",
+      "ingredients": ["pork", "salt", "bread"],
+      "blurb": {
+        "en": "Salted pork with bread, a simple breakfast.",
+        "fr": "Du porc salé avec du pain, un petit-déjeuner simple."
+      }
+    },
+    {
+      "name": "Huge Scorpion and Walking Mushroom Hotpot",
+      "scene": "anime",
+      "ingredients": [
+        "shrimp",
+        "mushroom",
+        "seaweed",
+        "vegetables",
+        "gelatine",
+        "soy sauce"
+      ],
+      "blurb": {
+        "en": "A hotpot of scorpion and walking mushroom in a light broth.",
+        "fr": "Une marmite de scorpion et de champignon marcheur dans un bouillon léger."
+      }
+    },
+    {
+      "name": "Man-Eating Plant Tart",
+      "scene": "anime",
+      "ingredients": ["stock", "gelatine", "vegetables", "salt", "pepper"],
+      "blurb": {
+        "en": "A tart of man-eating plants set in slime jelly.",
+        "fr": "Une tarte de plantes carnivores prise dans une gelée de slime."
+      }
+    },
+    {
+      "name": "Roast Basilisk",
+      "scene": "anime",
+      "ingredients": ["chicken", "herbs", "salt", "pepper"],
+      "blurb": {
+        "en": "A whole bird roasted with a stuffing of medicinal herbs.",
+        "fr": "Une volaille entière rôtie, farcie d’herbes médicinales."
+      }
+    },
+    {
+      "name": "Mandrake and Basilisk Omelet",
+      "scene": "anime",
+      "ingredients": ["mandrake", "bacon", "egg", "salt", "pepper", "ketchup"],
+      "blurb": {
+        "en": "An omelette of mandrake and fatty bacon, with ketchup.",
+        "fr": "Une omelette de mandragore et de lard gras, au ketchup."
+      }
+    },
+    {
+      "name": "Mandrake Kakiage & Giant Bat Tempura",
+      "scene": "anime",
+      "ingredients": [
+        "mandrake",
+        "chicken",
+        "egg",
+        "flour",
+        "soy sauce",
+        "sake",
+        "salt",
+        "garlic",
+        "ginger"
+      ],
+      "blurb": {
+        "en": "Crisp mandrake fritters and bat meat in tempura.",
+        "fr": "Des beignets croustillants de mandragore et de la chauve-souris en tempura."
+      }
+    },
+    {
+      "name": "Living Armor Full Course Meal",
+      "scene": "anime",
+      "ingredients": [
+        "herbs",
+        "mussel",
+        "salt",
+        "pepper",
+        "soy sauce",
+        "vinegar"
+      ],
+      "blurb": {
+        "en": "The shellfish inside a living armour, stir-fried and steamed.",
+        "fr": "Les coquillages d’une armure vivante, sautés et cuits à la vapeur."
+      }
+    },
+    {
+      "name": "Golem Field Fresh Veggie Lunch",
+      "scene": "anime",
+      "ingredients": [
+        "cabbage",
+        "carrot",
+        "potato",
+        "onion",
+        "bacon",
+        "salt",
+        "pepper",
+        "turnip",
+        "olive oil"
+      ],
+      "blurb": {
+        "en": "A bacon and vegetable stew with a turnip salad, grown on a golem’s back.",
+        "fr": "Un ragoût de légumes au lard et une salade de navets, cultivés sur le dos d’un golem."
+      }
+    },
+    {
+      "name": "Freshly Stolen Vegetables and Chicken Stewed with Cabbage, Accompanied by Plundered Bread",
+      "scene": "anime",
+      "ingredients": [
+        "chicken",
+        "cabbage",
+        "carrot",
+        "onion",
+        "cayenne",
+        "salt",
+        "pepper",
+        "flour",
+        "olive oil",
+        "sugar",
+        "yeast"
+      ],
+      "blurb": {
+        "en": "Chicken stewed with cabbage, with crêpes and fresh bread.",
+        "fr": "Du poulet mijoté au chou, avec des crêpes et du pain frais."
+      }
+    },
+    {
+      "name": "Naturally Delicious Treasure Insect Snacks",
+      "scene": "anime",
+      "ingredients": ["insects", "sugar", "oil", "salt"],
+      "blurb": {
+        "en": "Jam, crackers and skewers made from the insects in a treasure chest.",
+        "fr": "Confiture, crackers et brochettes faits des insectes d’un coffre au trésor."
+      }
+    },
+    {
+      "name": "Special Interfaith Holy Water",
+      "scene": "anime",
+      "ingredients": ["jam", "liqueur", "salt", "sugar", "gelatine", "mint"],
+      "blurb": {
+        "en": "A sweet drink of insect jam, liqueur and mint.",
+        "fr": "Une boisson sucrée à la confiture d’insectes, à la liqueur et à la menthe."
+      }
+    },
+    {
+      "name": "Boiled Mimic",
+      "scene": "anime",
+      "ingredients": ["crab", "salt"],
+      "blurb": {
+        "en": "A huge crab-like mimic boiled in salted water.",
+        "fr": "Un énorme mimic façon crabe, bouilli à l’eau salée."
+      }
+    },
+    {
+      "name": "Giant Parasite from Giant Kraken, Grilled Plain and Kabayaki-Style",
+      "scene": "anime",
+      "ingredients": ["eel", "soy sauce", "mirin", "sugar", "sake"],
+      "blurb": {
+        "en": "Eel grilled plain and with a sweet soy glaze.",
+        "fr": "De l’anguille grillée nature et laquée à la sauce soja sucrée."
+      }
+    },
+    {
+      "name": "Grilled Kelpie",
+      "scene": "anime",
+      "ingredients": ["beef", "seaweed", "cabbage", "onion"],
+      "blurb": {
+        "en": "Cuts of water horse grilled with greens.",
+        "fr": "Des morceaux de cheval d’eau grillés avec des légumes."
+      }
+    },
+    {
+      "name": "Tentacles with Vinegar Dressing",
+      "scene": "anime",
+      "ingredients": ["octopus", "vinegar"],
+      "blurb": {
+        "en": "Tentacles in a sharp vinegar dressing.",
+        "fr": "Des tentacules en vinaigrette acidulée."
+      }
+    },
+    {
+      "name": "Tentacle & Kelpie Stew, Prepared with Undine",
+      "scene": "anime",
+      "ingredients": [
+        "beef",
+        "octopus",
+        "onion",
+        "carrot",
+        "brown sauce",
+        "salt",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "Water horse shank and tentacles stewed in brown sauce.",
+        "fr": "Jarret de cheval d’eau et tentacules mijotés en sauce brune."
+      }
+    },
+    {
+      "name": "Tentacle Gnocchi",
+      "scene": "anime",
+      "ingredients": [
+        "octopus",
+        "chicken",
+        "flour",
+        "salt",
+        "olive oil",
+        "garlic",
+        "chili"
+      ],
+      "blurb": {
+        "en": "Gnocchi with tentacles and chicken, in garlic and chili oil.",
+        "fr": "Des gnocchis aux tentacules et au poulet, à l’huile d’ail et de piment."
+      }
+    },
+    {
+      "name": "Let's Cutlet the Dragon to Pieces!",
+      "scene": "anime",
+      "ingredients": [
+        "chicken",
+        "salt",
+        "pepper",
+        "flour",
+        "breadcrumbs",
+        "butter",
+        "onion",
+        "wine",
+        "garlic",
+        "soy sauce",
+        "sugar"
+      ],
+      "blurb": {
+        "en": "A breaded dragon cutlet with a red wine and soy sauce.",
+        "fr": "Une escalope de dragon panée, sauce au vin rouge et au soja."
+      }
+    },
+    {
+      "name": "Red Dragon Meal",
+      "scene": "anime",
+      "ingredients": [
+        "beef",
+        "wine",
+        "salt",
+        "pepper",
+        "onion",
+        "turnip",
+        "flour",
+        "cheese"
+      ],
+      "blurb": {
+        "en": "Roast dragon, tail soup and onion pizza bread.",
+        "fr": "Rôti de dragon, soupe de queue et pain-pizza à l’oignon."
+      }
+    },
+    {
+      "name": "Boneless Dragon Ham",
+      "scene": "anime",
+      "ingredients": ["beef", "salt"],
+      "blurb": {
+        "en": "A whole cut of dragon cured into ham.",
+        "fr": "Un morceau entier de dragon transformé en jambon."
+      }
+    },
+    {
+      "name": "Portable Meal Set for Adventurers",
+      "scene": "anime",
+      "ingredients": ["meat", "dried fruit", "nuts", "bread", "wine"],
+      "blurb": {
+        "en": "Cured meat, dried fruit, nuts, bread and wine for the road.",
+        "fr": "Viande séchée, fruits secs, noix, pain et vin pour la route."
+      }
+    },
+    {
+      "name": "Jack-o'-Lantern Potage and Sautéed Dryad Buds with Cheese",
+      "scene": "anime",
+      "ingredients": [
+        "dryad fruit",
+        "mandrake",
+        "dryad buds",
+        "cheese",
+        "salt",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "A pumpkin-like soup, and buds fried with cheese.",
+        "fr": "Un potage façon citrouille, et des bourgeons poêlés au fromage."
+      }
+    },
+    {
+      "name": "Eisbein-Style Cockatrice and Dryad Bud Sauerkraut",
+      "scene": "anime",
+      "ingredients": ["pork", "dryad buds", "herbs"],
+      "blurb": {
+        "en": "Braised pork knuckle with a sauerkraut of dryad buds.",
+        "fr": "Jarret de porc braisé avec une choucroute de bourgeons de dryade."
+      }
+    },
+    {
+      "name": "Stone-Baked Cockatrice and Egg Ankake",
+      "scene": "anime",
+      "ingredients": [
+        "chicken",
+        "dryad fruit",
+        "herbs",
+        "mandrake",
+        "barley",
+        "egg"
+      ],
+      "blurb": {
+        "en": "Chicken and barley baked on a hot stone, under a thick egg sauce.",
+        "fr": "Poulet et orge cuits sur pierre chaude, nappés d’une sauce épaisse à l’œuf."
+      }
+    },
+    {
+      "name": "An Eastern Meal",
+      "scene": "anime",
+      "ingredients": ["fish", "mirin", "rice", "seaweed", "pickles", "spices"],
+      "blurb": {
+        "en": "Dried fish, rice, seaweed and pickles, as they eat in the East.",
+        "fr": "Poisson séché, riz, algues et pickles, comme on mange dans l’Est."
+      }
+    },
+    {
+      "name": "Rolled Harpy-Egg Omelet",
+      "scene": "anime",
+      "ingredients": ["egg", "oil"],
+      "blurb": {
+        "en": "A rolled omelette made from one giant egg.",
+        "fr": "Une omelette roulée faite d’un seul œuf géant."
+      }
+    },
+    {
+      "name": "Fifth Floor Meal",
+      "scene": "anime",
+      "ingredients": [
+        "rice",
+        "mandrake",
+        "chicken",
+        "mushroom",
+        "egg",
+        "dryad buds",
+        "dryad fruit",
+        "butter"
+      ],
+      "blurb": {
+        "en": "Pilaf, chicken piccata and buttered dryad fruit.",
+        "fr": "Un pilaf, une piccata de poulet et du fruit de dryade au beurre."
+      }
+    },
+    {
+      "name": "Risotto with Mushrooms Picked in a Graveyard and Cheese from the Orcs",
+      "scene": "anime",
+      "ingredients": ["rice", "mushroom", "cheese"],
+      "blurb": {
+        "en": "A mushroom and cheese risotto.",
+        "fr": "Un risotto aux champignons et au fromage."
+      }
+    },
+    {
+      "name": "Nightmares Steamed in Sake",
+      "scene": "anime",
+      "ingredients": ["clam", "wine"],
+      "blurb": {
+        "en": "Clam-like nightmares steamed in white wine.",
+        "fr": "Des cauchemars façon palourdes cuits à la vapeur au vin blanc."
+      }
+    },
+    {
+      "name": "Ice Golem Savory Egg Custard and Cooked Fish",
+      "scene": "anime",
+      "ingredients": [
+        "egg",
+        "stock",
+        "soy sauce",
+        "salt",
+        "clam",
+        "mandrake",
+        "mushroom",
+        "chicken",
+        "fish",
+        "butter",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "A savoury egg custard and buttered fish, cooked with a golem’s help.",
+        "fr": "Un flan d’œuf salé et du poisson au beurre, cuits avec l’aide d’un golem."
+      }
+    },
+    {
+      "name": "Barometz Balut",
+      "scene": "anime",
+      "ingredients": [
+        "lamb",
+        "bean sprouts",
+        "salt",
+        "pepper",
+        "garlic",
+        "wine"
+      ],
+      "blurb": {
+        "en": "Lamb chops fried with bean sprouts and garlic.",
+        "fr": "Des côtelettes d’agneau sautées aux pousses de soja et à l’ail."
+      }
+    },
+    {
+      "name": "Candied Mandrake",
+      "scene": "anime",
+      "ingredients": ["mandrake", "sugar"],
+      "blurb": {
+        "en": "Mandrake glazed in a sweet sauce.",
+        "fr": "De la mandragore glacée dans une sauce sucrée."
+      }
+    },
+    {
+      "name": "Soul Eggs Benedict",
+      "scene": "anime",
+      "ingredients": ["bread", "egg", "lamb", "butter", "lemon"],
+      "blurb": {
+        "en": "Eggs Benedict on lamb, with a lemony hollandaise.",
+        "fr": "Des œufs Bénédicte sur de l’agneau, hollandaise citronnée."
+      }
+    },
+    {
+      "name": "Sky Fish and Chips",
+      "scene": "anime",
+      "ingredients": ["egg", "flour", "fish", "salt", "pepper", "vinegar"],
+      "blurb": {
+        "en": "Battered white fish, with vinegar or tartar sauce.",
+        "fr": "Du poisson blanc en pâte à frire, avec vinaigre ou sauce tartare."
+      }
+    },
+    {
+      "name": "Hippogriff Soup",
+      "scene": "anime",
+      "ingredients": ["chicken", "salt"],
+      "blurb": {
+        "en": "A clear soup from a single chunk of meat.",
+        "fr": "Un bouillon clair tiré d’un seul morceau de viande."
+      }
+    },
+    {
+      "name": "Griffin Soup",
+      "scene": "anime",
+      "ingredients": ["chicken", "salt"],
+      "blurb": {
+        "en": "Two clear soups, one from each half of the beast.",
+        "fr": "Deux bouillons clairs, un par moitié de la bête."
+      }
+    },
+    {
+      "name": "Hippogriff Soup Dumplings",
+      "scene": "anime",
+      "ingredients": [
+        "flour",
+        "egg",
+        "salt",
+        "chicken",
+        "onion",
+        "carrot",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "Dumplings filled with meat and vegetables.",
+        "fr": "Des raviolis farcis de viande et de légumes."
+      }
+    },
+    {
+      "name": "Hamburg Steak with Changeling Sauce",
+      "scene": "manga",
+      "ingredients": [
+        "chicken",
+        "beef",
+        "egg",
+        "onion",
+        "breadcrumbs",
+        "mushroom",
+        "mandrake",
+        "butter",
+        "sake"
+      ],
+      "blurb": {
+        "en": "A chicken and beef patty under a mushroom sauce.",
+        "fr": "Un steak haché poulet et bœuf sous une sauce aux champignons."
+      }
+    },
+    {
+      "name": "Crispy Mushroom and Egg Sandwich",
+      "scene": "manga",
+      "ingredients": [
+        "bread",
+        "mushroom",
+        "egg",
+        "mandrake",
+        "butter",
+        "salt",
+        "pepper"
+      ],
+      "blurb": {
+        "en": "A toasted sandwich of crisp mushroom and egg.",
+        "fr": "Un sandwich grillé aux champignons croustillants et à l’œuf."
+      }
+    },
+    {
+      "name": "Hot Succubus Milk",
+      "scene": "manga",
+      "ingredients": ["milk"],
+      "blurb": {
+        "en": "A big pot of hot milk, with a mysterious powder.",
+        "fr": "Une grande casserole de lait chaud, avec une poudre mystérieuse."
+      }
+    },
+    {
+      "name": "Succubus and Bicorn Brain Doria",
+      "scene": "manga",
+      "ingredients": [
+        "milk",
+        "onion",
+        "carrot",
+        "mushroom",
+        "rice",
+        "flour",
+        "cheese"
+      ],
+      "blurb": {
+        "en": "A creamy rice gratin with very unusual extras.",
+        "fr": "Un gratin de riz crémeux aux ingrédients très insolites."
+      }
+    },
+    {
+      "name": "Grilled Walking Mushroom",
+      "scene": "manga",
+      "ingredients": ["mushroom"],
+      "blurb": {
+        "en": "A whole walking mushroom, grilled.",
+        "fr": "Un champignon marcheur entier, grillé."
+      }
+    },
+    {
+      "name": "Barometz Soup",
+      "scene": "manga",
+      "ingredients": ["lamb"],
+      "blurb": {
+        "en": "A soup of lamb that grew on a plant.",
+        "fr": "Une soupe d’agneau poussé sur une plante."
+      }
+    },
+    {
+      "name": "Griffin's Egg Quiche",
+      "scene": "manga",
+      "ingredients": ["egg"],
+      "blurb": {
+        "en": "A quiche made with griffin eggs.",
+        "fr": "Une quiche aux œufs de griffon."
+      }
+    },
+    {
+      "name": "Phoenix Confit",
+      "scene": "manga",
+      "ingredients": ["duck", "oil", "carrot", "onion", "potato", "mushroom"],
+      "blurb": {
+        "en": "Phoenix legs cooked slowly in fat, with roast vegetables.",
+        "fr": "Des cuisses de phénix confites, avec des légumes rôtis."
+      }
+    },
+    {
+      "name": "Head-Chopping Rabbit Curry",
+      "scene": "manga",
+      "ingredients": [
+        "rabbit",
+        "onion",
+        "potato",
+        "carrot",
+        "garlic",
+        "mushroom",
+        "spices",
+        "oil",
+        "rice"
+      ],
+      "blurb": {
+        "en": "A huge rabbit curry for a whole camp.",
+        "fr": "Un immense curry de lapin pour tout un camp."
+      }
+    },
+    {
+      "name": "Green Dragon's Acqua Pazza",
+      "scene": "manga",
+      "ingredients": ["beef", "clam", "salt"],
+      "blurb": {
+        "en": "Dragon meat and clams poached in salted water.",
+        "fr": "Viande de dragon et palourdes pochées à l’eau salée."
+      }
+    },
+    {
+      "name": "Golden Country Dragon",
+      "scene": "manga",
+      "ingredients": ["beef", "syrup", "flour"],
+      "blurb": {
+        "en": "A dragon roast glazed with sap and baked in a crust.",
+        "fr": "Un rôti de dragon laqué à la sève et cuit en croûte."
+      }
+    },
+    {
+      "name": "Mysterious Bavarois",
+      "scene": "manga",
+      "ingredients": ["egg", "milk", "syrup", "sugar", "gelatine"],
+      "blurb": {
+        "en": "A wobbly milk and egg pudding sweetened with nectar.",
+        "fr": "Un pudding tremblotant au lait et à l’œuf, sucré au nectar."
+      }
+    },
+    {
+      "name": "Marcille's Home Town Local Cuisine",
+      "scene": "manga",
+      "ingredients": [
+        "noodles",
+        "stock",
+        "pork",
+        "cabbage",
+        "bean sprouts",
+        "garlic",
+        "leek",
+        "egg"
+      ],
+      "blurb": {
+        "en": "A ramen from Marcille’s home town.",
+        "fr": "Un ramen du pays natal de Marcille."
+      }
+    },
+    {
+      "name": "Faligon Blood Sausage",
+      "scene": "manga",
+      "ingredients": ["pork", "lard", "bell pepper", "garlic", "spices"],
+      "blurb": {
+        "en": "A blood sausage with peppers and garlic.",
+        "fr": "Un boudin noir aux poivrons et à l’ail."
+      }
+    },
+    {
+      "name": "Faligon Meat Pie",
+      "scene": "manga",
+      "ingredients": [
+        "chicken",
+        "onion",
+        "carrot",
+        "mushroom",
+        "eggplant",
+        "spices"
+      ],
+      "blurb": {
+        "en": "A pie of chicken and vegetables.",
+        "fr": "Une tourte de poulet et de légumes."
+      }
+    },
+    {
+      "name": "Faligon Stew",
+      "scene": "manga",
+      "ingredients": [
+        "beef",
+        "pumpkin",
+        "tomato",
+        "celery",
+        "garlic",
+        "cabbage",
+        "onion",
+        "carrot",
+        "herbs"
+      ],
+      "blurb": {
+        "en": "A beef and vegetable stew.",
+        "fr": "Un ragoût de bœuf et de légumes."
+      }
+    },
+    {
+      "name": "Grilled Cockatrice",
+      "scene": "manga",
+      "ingredients": ["chicken", "leek"],
+      "blurb": {
+        "en": "Grilled skin and breast with leeks.",
+        "fr": "Peau et blanc grillés, avec des poireaux."
+      }
+    }
+  ]
+}

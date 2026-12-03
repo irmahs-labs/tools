@@ -1,0 +1,752 @@
+{
+  "id": "koizumi-ramen",
+  "kind": "anime",
+  "name": "Ms. Koizumi Loves Ramen Noodles",
+  "notes": "From Irma’s Obsidian note “Anime recipes”, only the dishes it gives ingredients for. Ingredients are simplified to what you’d buy: a variety or a cut is the plain ingredient (sea bream is fish), a sauce is its main ingredients, and amounts and techniques are left out. Every bowl has noodles; its broth is the meat or fish it’s made from, and shoyu, shio and miso are soy sauce, salt and miso.",
+  "scenes": {
+    "bowls": {
+      "en": "Ramen bowls",
+      "fr": "Bols de ramen"
+    }
+  },
+  "dishes": [
+    {
+      "name": "Abura Soba",
+      "scene": "bowls",
+      "ingredients": ["noodles", "scallion", "seaweed", "garlic"],
+      "blurb": {
+        "en": "Brothless ramen tossed in an oily sauce.",
+        "fr": "Des nouilles sans bouillon, mélangées à une sauce huileuse."
+      }
+    },
+    {
+      "name": "Akamaru",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "miso",
+        "mushroom",
+        "scallion",
+        "cabbage"
+      ],
+      "blurb": {
+        "en": "A rich pork bone ramen with miso.",
+        "fr": "Un ramen riche au bouillon d’os de porc et au miso."
+      }
+    },
+    {
+      "name": "Buta Yarō",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "soy sauce",
+        "pork",
+        "bean sprouts",
+        "cabbage",
+        "seaweed",
+        "egg"
+      ],
+      "blurb": {
+        "en": "A heavy soy ramen piled with pork and sprouts.",
+        "fr": "Un ramen soja copieux, couvert de porc et de pousses."
+      }
+    },
+    {
+      "name": "Butter Ramen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "soy sauce",
+        "butter",
+        "peas",
+        "pork",
+        "scallion",
+        "bamboo shoot",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "A light soy ramen with a slice of butter melting on top.",
+        "fr": "Un ramen soja léger, une tranche de beurre fondant dessus."
+      }
+    },
+    {
+      "name": "Char Siu Men",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "soy sauce",
+        "peas",
+        "pork",
+        "scallion",
+        "bamboo shoot",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "A light soy ramen loaded with roast pork.",
+        "fr": "Un ramen soja léger, chargé de porc rôti."
+      }
+    },
+    {
+      "name": "Cocoa Ramen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "chocolate",
+        "soy sauce",
+        "pork",
+        "egg",
+        "bamboo shoot",
+        "seaweed",
+        "onion"
+      ],
+      "blurb": {
+        "en": "A soy ramen with a chocolate broth.",
+        "fr": "Un ramen soja au bouillon de chocolat."
+      }
+    },
+    {
+      "name": "Croquette Ramen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "soy sauce",
+        "potato",
+        "onion",
+        "pork",
+        "spinach",
+        "bamboo shoot",
+        "egg"
+      ],
+      "blurb": {
+        "en": "A light soy ramen topped with a potato croquette.",
+        "fr": "Un ramen soja léger, garni d’une croquette de pomme de terre."
+      }
+    },
+    {
+      "name": "Double Pork",
+      "scene": "bowls",
+      "ingredients": ["noodles", "pork", "soy sauce", "garlic", "bean sprouts"],
+      "blurb": {
+        "en": "A huge, rich bowl with double pork and a mountain of sprouts.",
+        "fr": "Un bol énorme et riche, double porc et montagne de pousses."
+      }
+    },
+    {
+      "name": "Harukiya Chūka Soba",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "fish",
+        "chicken",
+        "pork",
+        "soy sauce",
+        "bamboo shoot",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "A clear soy ramen on a fish, chicken and pork broth.",
+        "fr": "Un ramen soja clair, sur un bouillon poisson, poulet et porc."
+      }
+    },
+    {
+      "name": "Hiyashi Tomato Jelly Noodles",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "tomato",
+        "eggplant",
+        "bell pepper",
+        "zucchini"
+      ],
+      "blurb": {
+        "en": "Cold noodles in tomato jelly with summer vegetables.",
+        "fr": "Des nouilles froides en gelée de tomate, avec des légumes d’été."
+      }
+    },
+    {
+      "name": "Hokkyoku",
+      "scene": "bowls",
+      "ingredients": ["noodles", "chili", "cheese", "meat"],
+      "blurb": {
+        "en": "A fiercely spicy chili ramen.",
+        "fr": "Un ramen au piment, férocement relevé."
+      }
+    },
+    {
+      "name": "Honmaru-X",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "soy sauce",
+        "egg",
+        "seaweed",
+        "onion"
+      ],
+      "blurb": {
+        "en": "A rich pork bone and soy ramen.",
+        "fr": "Un ramen riche, os de porc et soja."
+      }
+    },
+    {
+      "name": "Iekei",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "chicken",
+        "soy sauce",
+        "spinach",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "Yokohama-style pork and soy ramen with spinach and nori.",
+        "fr": "Un ramen porc et soja façon Yokohama, avec épinards et nori."
+      }
+    },
+    {
+      "name": "Inoue Chūka Soba",
+      "scene": "bowls",
+      "ingredients": ["noodles", "soy sauce", "pork", "onion", "bamboo shoot"],
+      "blurb": {
+        "en": "A simple, light soy ramen.",
+        "fr": "Un ramen soja simple et léger."
+      }
+    },
+    {
+      "name": "Japanese Clam Chowder",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "clam",
+        "soy milk",
+        "miso",
+        "salt",
+        "carrot",
+        "onion",
+        "cheese"
+      ],
+      "blurb": {
+        "en": "Ramen in a clam and soy milk chowder.",
+        "fr": "Un ramen dans une chaudrée de palourdes au lait de soja."
+      }
+    },
+    {
+      "name": "Jumbo Ramen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "soy sauce",
+        "pork",
+        "bamboo shoot",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "An oversized bowl of soy ramen.",
+        "fr": "Un bol géant de ramen soja."
+      }
+    },
+    {
+      "name": "Karaka-men",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "mushroom",
+        "scallion",
+        "cabbage",
+        "onion"
+      ],
+      "blurb": {
+        "en": "A rich pork bone ramen with ground pork and greens.",
+        "fr": "Un ramen riche au bouillon d’os de porc, avec du porc haché et des légumes."
+      }
+    },
+    {
+      "name": "Karashibi",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "spices",
+        "miso",
+        "pork",
+        "corn",
+        "chives",
+        "onion",
+        "bean sprouts"
+      ],
+      "blurb": {
+        "en": "A spicy, numbing miso ramen.",
+        "fr": "Un ramen miso épicé et engourdissant."
+      }
+    },
+    {
+      "name": "Karashibi Mazesoba",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "coriander",
+        "corn",
+        "chives",
+        "onion",
+        "bean sprouts"
+      ],
+      "blurb": {
+        "en": "The brothless take on the spicy, numbing bowl.",
+        "fr": "La version sans bouillon du bol épicé et engourdissant."
+      }
+    },
+    {
+      "name": "Kotteri",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "chicken",
+        "vegetables",
+        "pork",
+        "onion",
+        "bamboo shoot"
+      ],
+      "blurb": {
+        "en": "A chicken and vegetable broth so thick it’s almost a sauce.",
+        "fr": "Un bouillon poulet-légumes si épais qu’il devient presque une sauce."
+      }
+    },
+    {
+      "name": "Kumamoto Ramen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "chicken",
+        "garlic",
+        "oil",
+        "onion",
+        "egg",
+        "bean sprouts"
+      ],
+      "blurb": {
+        "en": "Pork and chicken ramen with black garlic oil.",
+        "fr": "Un ramen porc et poulet à l’huile d’ail noir."
+      }
+    },
+    {
+      "name": "Marutoyo Chūka Soba",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "soy sauce",
+        "egg",
+        "onion",
+        "seaweed",
+        "fish cake"
+      ],
+      "blurb": {
+        "en": "Wakayama-style pork and soy ramen with narutomaki.",
+        "fr": "Un ramen porc et soja façon Wakayama, avec du naruto."
+      }
+    },
+    {
+      "name": "Midori Ramen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "algae",
+        "salt",
+        "pork",
+        "vegetables",
+        "herbs"
+      ],
+      "blurb": {
+        "en": "A green ramen with a microalgae broth.",
+        "fr": "Un ramen vert au bouillon de micro-algues."
+      }
+    },
+    {
+      "name": "Mizuiro",
+      "scene": "bowls",
+      "ingredients": ["noodles", "salt", "pork", "egg", "seaweed"],
+      "blurb": {
+        "en": "A pale, clear salt ramen.",
+        "fr": "Un ramen au sel, clair et pâle."
+      }
+    },
+    {
+      "name": "Mochi Noodles",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "soy sauce",
+        "tofu",
+        "bean sprouts",
+        "lard"
+      ],
+      "blurb": {
+        "en": "A rich pork and soy bowl with tofu and back fat.",
+        "fr": "Un bol riche porc et soja, avec tofu et gras de dos."
+      }
+    },
+    {
+      "name": "Natto Kimchi Rare Cheese",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "kimchi",
+        "natto",
+        "miso",
+        "cheese",
+        "bean sprouts",
+        "corn"
+      ],
+      "blurb": {
+        "en": "A light miso ramen with kimchi, natto and cream cheese.",
+        "fr": "Un ramen miso léger au kimchi, au natto et au fromage frais."
+      }
+    },
+    {
+      "name": "Niboshi",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "fish",
+        "pork",
+        "onion",
+        "egg",
+        "bamboo shoot"
+      ],
+      "blurb": {
+        "en": "Ramen on a dried sardine broth.",
+        "fr": "Un ramen sur un bouillon de sardines séchées."
+      }
+    },
+    {
+      "name": "Niku Soba",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "meat",
+        "soy sauce",
+        "pork",
+        "onion",
+        "bamboo shoot",
+        "egg",
+        "spices"
+      ],
+      "blurb": {
+        "en": "A light soy ramen on a meat broth.",
+        "fr": "Un ramen soja léger, sur un bouillon de viande."
+      }
+    },
+    {
+      "name": "Oishī Ramen",
+      "scene": "bowls",
+      "ingredients": ["noodles", "vegetables", "soy sauce", "pork", "cabbage"],
+      "blurb": {
+        "en": "A light soy ramen on a vegetable broth.",
+        "fr": "Un ramen soja léger, sur un bouillon de légumes."
+      }
+    },
+    {
+      "name": "Oyster Ramen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "salt",
+        "oyster",
+        "bamboo shoot",
+        "chives",
+        "mushroom"
+      ],
+      "blurb": {
+        "en": "A light salt ramen with oysters.",
+        "fr": "Un ramen léger au sel, avec des huîtres."
+      }
+    },
+    {
+      "name": "Ramen Parō",
+      "scene": "bowls",
+      "ingredients": ["noodles", "pork", "soy sauce", "onion", "bean sprouts"],
+      "blurb": {
+        "en": "A rich pork bone and soy ramen with sprouts.",
+        "fr": "Un ramen riche os de porc et soja, avec des pousses."
+      }
+    },
+    {
+      "name": "Pineapple & Shrimp Salt",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pineapple",
+        "shrimp",
+        "salt",
+        "pork",
+        "seaweed",
+        "egg"
+      ],
+      "blurb": {
+        "en": "A salt ramen on pineapple juice and shrimp broth.",
+        "fr": "Un ramen au sel, sur un bouillon de jus d’ananas et de crevettes."
+      }
+    },
+    {
+      "name": "R-20 Tequila",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "tequila",
+        "salt",
+        "pork",
+        "lime",
+        "coriander"
+      ],
+      "blurb": {
+        "en": "A salt ramen spiked with tequila and lime.",
+        "fr": "Un ramen au sel relevé de tequila et de citron vert."
+      }
+    },
+    {
+      "name": "Ramen Assari",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "fish",
+        "soy sauce",
+        "scallion",
+        "bean sprouts",
+        "beef"
+      ],
+      "blurb": {
+        "en": "A light fish and soy ramen with roast beef.",
+        "fr": "Un ramen léger poisson et soja, avec du rosbif."
+      }
+    },
+    {
+      "name": "Ramen Salad",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "lettuce",
+        "tomato",
+        "greens",
+        "fish",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "Cold noodles served as a salad.",
+        "fr": "Des nouilles froides servies en salade."
+      }
+    },
+    {
+      "name": "Saimin",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "shrimp",
+        "scallion",
+        "ham",
+        "egg",
+        "pork",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "Hawaii’s noodle soup, with Spam and egg.",
+        "fr": "La soupe de nouilles hawaïenne, avec Spam et œuf."
+      }
+    },
+    {
+      "name": "Seabura",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "lard",
+        "soy sauce",
+        "bean sprouts",
+        "bamboo shoot"
+      ],
+      "blurb": {
+        "en": "A soy ramen showered with pork back fat.",
+        "fr": "Un ramen soja couvert de gras de dos de porc."
+      }
+    },
+    {
+      "name": "Shina Soba",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "chicken",
+        "soy sauce",
+        "pork",
+        "yuzu",
+        "bamboo shoot",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "An old-style chicken and soy ramen with a hint of citrus.",
+        "fr": "Un ramen à l’ancienne, poulet et soja, avec une touche d’agrume."
+      }
+    },
+    {
+      "name": "Shio Soba",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "salt",
+        "pork",
+        "greens",
+        "bean sprouts",
+        "bamboo shoot",
+        "seaweed"
+      ],
+      "blurb": {
+        "en": "A clear salt ramen with fresh greens.",
+        "fr": "Un ramen au sel clair, avec des feuilles fraîches."
+      }
+    },
+    {
+      "name": "Sushirō Ramen",
+      "scene": "bowls",
+      "ingredients": ["noodles", "soy sauce", "fish", "onion"],
+      "blurb": {
+        "en": "A rich soy ramen topped with fried tuna.",
+        "fr": "Un ramen soja riche, garni de thon frit."
+      }
+    },
+    {
+      "name": "Taimen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "chicken",
+        "soy sauce",
+        "bean sprouts"
+      ],
+      "blurb": {
+        "en": "A rich pork, chicken and soy ramen.",
+        "fr": "Un ramen riche porc, poulet et soja."
+      }
+    },
+    {
+      "name": "Taiwan Ramen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "soy sauce",
+        "pork",
+        "chives",
+        "scallion",
+        "bean sprouts",
+        "chili"
+      ],
+      "blurb": {
+        "en": "Nagoya’s spicy ramen with chili-fried ground pork.",
+        "fr": "Le ramen épicé de Nagoya, au porc haché sauté au piment."
+      }
+    },
+    {
+      "name": "Tamago Ramen",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "fish",
+        "egg",
+        "bamboo shoot",
+        "scallion"
+      ],
+      "blurb": {
+        "en": "A light ramen crowned with a soft-boiled egg.",
+        "fr": "Un ramen léger couronné d’un œuf mollet."
+      }
+    },
+    {
+      "name": "Tofu Noodles",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "soy sauce",
+        "tofu",
+        "bean sprouts",
+        "lard"
+      ],
+      "blurb": {
+        "en": "A rich pork and soy bowl with tofu.",
+        "fr": "Un bol riche porc et soja, avec du tofu."
+      }
+    },
+    {
+      "name": "Tomato Ramen",
+      "scene": "bowls",
+      "ingredients": ["noodles", "tomato", "cheese", "basil"],
+      "blurb": {
+        "en": "A light tomato ramen with cheese and basil.",
+        "fr": "Un ramen léger à la tomate, au fromage et au basilic."
+      }
+    },
+    {
+      "name": "Tori Paitan",
+      "scene": "bowls",
+      "ingredients": ["noodles", "chicken", "onion", "parsley"],
+      "blurb": {
+        "en": "A creamy, rich chicken ramen.",
+        "fr": "Un ramen au poulet, riche et crémeux."
+      }
+    },
+    {
+      "name": "Tsuttai",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "soy sauce",
+        "chicken",
+        "cucumber",
+        "onion",
+        "sesame",
+        "seaweed",
+        "fish cake"
+      ],
+      "blurb": {
+        "en": "A cold soy ramen with chicken and cucumber.",
+        "fr": "Un ramen soja froid, au poulet et au concombre."
+      }
+    },
+    {
+      "name": "Yonaki Soba",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "soy sauce",
+        "pork",
+        "bamboo shoot",
+        "spinach",
+        "scallion"
+      ],
+      "blurb": {
+        "en": "A late-night soy ramen, like a street stall’s.",
+        "fr": "Un ramen soja de fin de soirée, comme aux stands de rue."
+      }
+    },
+    {
+      "name": "Zweite",
+      "scene": "bowls",
+      "ingredients": [
+        "noodles",
+        "pork",
+        "soy sauce",
+        "cabbage",
+        "bacon",
+        "spices"
+      ],
+      "blurb": {
+        "en": "A German-Japanese ramen with sauerkraut and bacon.",
+        "fr": "Un ramen germano-japonais à la choucroute et au lard."
+      }
+    }
+  ]
+}
