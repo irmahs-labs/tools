@@ -5,8 +5,7 @@ import { beforeEach, describe, expect, it } from "vitest";
 
 import { App } from "../../../app";
 import { setUpDom } from "../../../components/dom-test-setup";
-import { FOOD_WARS } from "../lib/data/food-wars";
-import { POKEMON_SLEEP } from "../lib/data/pokemon-sleep";
+import { DISHES } from "../lib/data";
 import { FOOD_HOME } from "../paths";
 
 setUpDom();
@@ -15,7 +14,9 @@ beforeEach(() => {
   window.history.replaceState(null, "", FOOD_HOME);
 });
 
-const total = FOOD_WARS.length + POKEMON_SLEEP.length;
+const ANIME = DISHES.filter((d) => d.source !== "pokemon-sleep");
+const POKEMON_SLEEP = DISHES.filter((d) => d.source === "pokemon-sleep");
+const total = DISHES.length;
 
 /** Draws once and checks the dish came from Pokémon Sleep. */
 const drawAGame = async () => {
@@ -54,7 +55,7 @@ describe("Anime & Game Food", () => {
 
     await userEvent.click(screen.getByRole("button", { name: "anime only" }));
     expect(
-      screen.getByText(`${FOOD_WARS.length} dishes to pick from`)
+      screen.getByText(`${ANIME.length} dishes to pick from`)
     ).toBeTruthy();
   });
 
@@ -69,7 +70,8 @@ describe("Anime & Game Food", () => {
 
   it("can't draw when nothing is picked", async () => {
     render(<App />);
-    await userEvent.click(screen.getByRole("checkbox", { name: "Food Wars!" }));
+
+    await userEvent.click(screen.getByRole("button", { name: "games only" }));
     await userEvent.click(
       screen.getByRole("checkbox", { name: "Pokémon Sleep" })
     );

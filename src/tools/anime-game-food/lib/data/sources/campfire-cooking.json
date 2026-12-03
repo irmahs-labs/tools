@@ -1,0 +1,32 @@
+{
+  "id": "campfire-cooking",
+  "kind": "anime",
+  "name": "Campfire Cooking in Another World",
+  "notes": "From Irma’s Obsidian note “Anime recipes”, only the dishes it gives ingredients for. Ingredients are simplified to what you’d buy: a variety or a cut is the plain ingredient (sea bream is fish), a sauce is its main ingredients, and amounts and techniques are left out.",
+  "scenes": {
+    "s1": {
+      "en": "Season 1",
+      "fr": "Saison 1"
+    }
+  },
+  "dishes": [
+    {
+      "name": "Soft-boiled Runny Chicken Oyakodon",
+      "scene": "s1",
+      "ingredients": [
+        "chicken",
+        "egg",
+        "onion",
+        "rice",
+        "soy sauce",
+        "dashi",
+        "sugar",
+        "mirin"
+      ],
+      "blurb": {
+        "en": "Chicken and runny egg over rice.",
+        "fr": "Du poulet et de l’œuf coulant sur du riz."
+      }
+    }
+  ]
+}

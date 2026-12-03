@@ -4,18 +4,23 @@ import { Footer } from "../../../components/footer";
 import { ToolHeader } from "../../../components/tool-header";
 import { Window } from "../../../components/window";
 import { useCopy, useLanguage } from "../../../lib/language";
-import { ingredientName } from "../lib/data/ingredients";
+import {
+  byCategory,
+  categoryColour,
+  categoryName,
+  DISHES,
+  ingredientName,
+  SOURCES,
+} from "../lib/data";
 import {
   blurbOf,
   cookOf,
   pickDish,
   sceneOf,
-  SOURCES,
   sourceOf,
   sourcesOfKind,
 } from "../lib/dish";
 import type { Dish, SourceId, SourceKind } from "../lib/dish";
-import { DISHES } from "../lib/dishes";
 
 const COPY = {
   en: {
@@ -23,6 +28,7 @@ const COPY = {
     all: "everything",
     animeOnly: "anime only",
     by: (cook: string) => `Cooked by ${cook}`,
+    categories: "ingredient categories",
     count: (n: number) => `${n} ${n === 1 ? "dish" : "dishes"} to pick from`,
     fan: "A fan-made list of the dishes, written from Irma’s notes. The shows and games belong to their owners, and nothing here is affiliated with them.",
     from: "from",
@@ -44,6 +50,7 @@ const COPY = {
     all: "tout",
     animeOnly: "animés seulement",
     by: (cook: string) => `Cuisiné par ${cook}`,
+    categories: "catégories d’ingrédients",
     count: (n: number) => `${n} ${n === 1 ? "plat" : "plats"} au choix`,
     fan: "Une liste de fan, écrite à partir des notes d’Irma. Les séries et les jeux appartiennent à leurs ayants droit, et rien ici n’y est affilié.",
     from: "d’où",
@@ -72,6 +79,7 @@ const DishCard = ({ dish }: { dish: Dish }) => {
   const language = useLanguage();
   const source = sourceOf(dish);
   const cook = cookOf(dish, language);
+  const groups = byCategory(dish.ingredients);
 
   return (
     <article className="dish" aria-live="polite">
@@ -90,8 +98,28 @@ const DishCard = ({ dish }: { dish: Dish }) => {
       </p>
       <h3 className="dish-heading">{t.ingredients}</h3>
       <ul className="dish-ingredients">
-        {dish.ingredients.map((ingredient) => (
-          <li key={ingredient}>{ingredientName(ingredient, language)}</li>
+        {groups.flatMap(({ category, ingredients }) =>
+          ingredients.map((ingredient) => (
+            <li
+              key={ingredient}
+              style={{ background: categoryColour(category) }}
+              title={categoryName(category, language)}
+            >
+              {ingredientName(ingredient, language)}
+            </li>
+          ))
+        )}
+      </ul>
+      <ul className="dish-categories" aria-label={t.categories}>
+        {groups.map(({ category }) => (
+          <li key={category}>
+            <span
+              className="dish-swatch"
+              aria-hidden="true"
+              style={{ background: categoryColour(category) }}
+            />
+            {categoryName(category, language)}
+          </li>
         ))}
       </ul>
     </article>

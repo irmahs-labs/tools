@@ -1,0 +1,883 @@
+{
+  "id": "pokemon-sleep",
+  "kind": "game",
+  "name": "Pokémon Sleep",
+  "notes": "From serebii.net/pokemonsleep/dishes.shtml (checked 2026-11-23), without the Mixed dishes, which have no recipe. Ingredients are written as the game names them; ingredientNames gives the real food behind each one, and amounts are left out.",
+  "ingredientNames": {
+    "Bean Sausage": "sausage",
+    "Fancy Apple": "apple",
+    "Fancy Egg": "egg",
+    "Fiery Herb": "chili",
+    "Glossy Avocado": "avocado",
+    "Greengrass Corn": "corn",
+    "Greengrass Soybeans": "soybeans",
+    "Honey": "honey",
+    "Large Leek": "leek",
+    "Moomoo Milk": "milk",
+    "Plump Pumpkin": "pumpkin",
+    "Pure Oil": "oil",
+    "Rousing Coffee": "coffee",
+    "Slowpoke Tail": "protein",
+    "Snackable Nuts": "nuts",
+    "Snoozy Tomato": "tomato",
+    "Soft Potato": "potato",
+    "Soothing Cacao": "cocoa",
+    "Tasty Mushroom": "mushroom",
+    "Warming Ginger": "ginger"
+  },
+  "scenes": {
+    "ps-curry": {
+      "en": "Curry & stew",
+      "fr": "Curry et ragoût"
+    },
+    "ps-dessert": {
+      "en": "Dessert & drink",
+      "fr": "Dessert et boisson"
+    },
+    "ps-salad": {
+      "en": "Salad",
+      "fr": "Salade"
+    }
+  },
+  "dishes": [
+    {
+      "name": "Fancy Apple Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Fancy Apple"],
+      "blurb": {
+        "en": "A sweet, mild curry made with apples.",
+        "fr": "Un curry doux et sucré aux pommes."
+      }
+    },
+    {
+      "name": "Grilled Tail Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Slowpoke Tail", "Fiery Herb"],
+      "blurb": {
+        "en": "A fiery curry with grilled Slowpoke tail.",
+        "fr": "Un curry brûlant à la queue de Ramoloss grillée."
+      }
+    },
+    {
+      "name": "Solar Power Tomato Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Snoozy Tomato", "Fiery Herb"],
+      "blurb": {
+        "en": "A bright, spicy tomato curry.",
+        "fr": "Un curry à la tomate, vif et épicé."
+      }
+    },
+    {
+      "name": "Dream Eater Butter Curry",
+      "scene": "ps-curry",
+      "ingredients": [
+        "Soft Potato",
+        "Snoozy Tomato",
+        "Soothing Cacao",
+        "Moomoo Milk"
+      ],
+      "blurb": {
+        "en": "A rich butter curry with potato, tomato and cacao.",
+        "fr": "Un riche curry au beurre, avec pomme de terre, tomate et cacao."
+      }
+    },
+    {
+      "name": "Spicy Leek Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Large Leek", "Warming Ginger", "Fiery Herb"],
+      "blurb": {
+        "en": "A hot curry of leek and ginger.",
+        "fr": "Un curry relevé au poireau et au gingembre."
+      }
+    },
+    {
+      "name": "Spore Mushroom Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Tasty Mushroom", "Soft Potato"],
+      "blurb": {
+        "en": "A hearty mushroom and potato curry.",
+        "fr": "Un curry copieux aux champignons et aux pommes de terre."
+      }
+    },
+    {
+      "name": "Egg Bomb Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Honey", "Fancy Apple", "Fancy Egg", "Soft Potato"],
+      "blurb": {
+        "en": "A sweet honey and apple curry with eggs.",
+        "fr": "Un curry sucré au miel et aux pommes, avec des œufs."
+      }
+    },
+    {
+      "name": "Hearty Cheeseburger Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Moomoo Milk", "Bean Sausage"],
+      "blurb": {
+        "en": "Curry with a sausage patty and melted cheese.",
+        "fr": "Un curry avec un steak de saucisse et du fromage fondu."
+      }
+    },
+    {
+      "name": "Soft Potato Chowder",
+      "scene": "ps-curry",
+      "ingredients": ["Moomoo Milk", "Soft Potato", "Tasty Mushroom"],
+      "blurb": {
+        "en": "A creamy potato and mushroom chowder.",
+        "fr": "Une chaudrée crémeuse aux pommes de terre et aux champignons."
+      }
+    },
+    {
+      "name": "Simple Chowder",
+      "scene": "ps-curry",
+      "ingredients": ["Moomoo Milk"],
+      "blurb": {
+        "en": "A plain, comforting milk chowder.",
+        "fr": "Une chaudrée au lait, simple et réconfortante."
+      }
+    },
+    {
+      "name": "Beanburger Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Bean Sausage"],
+      "blurb": {
+        "en": "Curry topped with a sausage patty.",
+        "fr": "Un curry garni d’un steak de saucisse."
+      }
+    },
+    {
+      "name": "Mild Honey Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Honey"],
+      "blurb": {
+        "en": "A gentle curry sweetened with honey.",
+        "fr": "Un curry doux, adouci au miel."
+      }
+    },
+    {
+      "name": "Ninja Curry",
+      "scene": "ps-curry",
+      "ingredients": [
+        "Greengrass Soybeans",
+        "Bean Sausage",
+        "Large Leek",
+        "Tasty Mushroom"
+      ],
+      "blurb": {
+        "en": "A curry of soybeans, sausage, leek and mushroom.",
+        "fr": "Un curry de soja, de saucisse, de poireau et de champignons."
+      }
+    },
+    {
+      "name": "Drought Katsu Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Bean Sausage", "Pure Oil"],
+      "blurb": {
+        "en": "Curry with a crisp fried cutlet.",
+        "fr": "Un curry avec une escalope frite croustillante."
+      }
+    },
+    {
+      "name": "Melty Omelette Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Fancy Egg", "Snoozy Tomato"],
+      "blurb": {
+        "en": "Curry under a soft, melting omelette.",
+        "fr": "Un curry sous une omelette fondante."
+      }
+    },
+    {
+      "name": "Bulk Up Bean Curry",
+      "scene": "ps-curry",
+      "ingredients": [
+        "Greengrass Soybeans",
+        "Bean Sausage",
+        "Fiery Herb",
+        "Fancy Egg"
+      ],
+      "blurb": {
+        "en": "A protein-packed curry of beans, sausage and egg.",
+        "fr": "Un curry riche en protéines : soja, saucisse et œuf."
+      }
+    },
+    {
+      "name": "Limber Corn Stew",
+      "scene": "ps-curry",
+      "ingredients": ["Greengrass Corn", "Moomoo Milk", "Soft Potato"],
+      "blurb": {
+        "en": "A creamy stew of corn, milk and potato.",
+        "fr": "Un ragoût crémeux de maïs, de lait et de pommes de terre."
+      }
+    },
+    {
+      "name": "Inferno Corn Keema Curry",
+      "scene": "ps-curry",
+      "ingredients": [
+        "Fiery Herb",
+        "Bean Sausage",
+        "Greengrass Corn",
+        "Warming Ginger"
+      ],
+      "blurb": {
+        "en": "A very hot minced keema curry with corn.",
+        "fr": "Un keema au curry très piquant, avec du maïs."
+      }
+    },
+    {
+      "name": "Dizzy Punch Spicy Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Rousing Coffee", "Fiery Herb", "Honey"],
+      "blurb": {
+        "en": "A spicy curry with coffee and honey.",
+        "fr": "Un curry épicé au café et au miel."
+      }
+    },
+    {
+      "name": "Hidden Power Perk-Up Stew",
+      "scene": "ps-curry",
+      "ingredients": [
+        "Greengrass Soybeans",
+        "Snoozy Tomato",
+        "Tasty Mushroom",
+        "Rousing Coffee"
+      ],
+      "blurb": {
+        "en": "A stew of soybeans, tomato, mushroom and coffee.",
+        "fr": "Un ragoût de soja, de tomate, de champignons et de café."
+      }
+    },
+    {
+      "name": "Cut Sukiyaki Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Large Leek", "Bean Sausage", "Honey", "Fancy Egg"],
+      "blurb": {
+        "en": "A sukiyaki-style curry with leek, sausage and egg.",
+        "fr": "Un curry façon sukiyaki, avec poireau, saucisse et œuf."
+      }
+    },
+    {
+      "name": "Role Play Pumpkaboo Stew",
+      "scene": "ps-curry",
+      "ingredients": [
+        "Plump Pumpkin",
+        "Bean Sausage",
+        "Soft Potato",
+        "Tasty Mushroom"
+      ],
+      "blurb": {
+        "en": "A pumpkin stew with sausage, potato and mushroom.",
+        "fr": "Un ragoût de citrouille, avec saucisse, pommes de terre et champignons."
+      }
+    },
+    {
+      "name": "Overgrow Avocado Gratin",
+      "scene": "ps-curry",
+      "ingredients": [
+        "Glossy Avocado",
+        "Soft Potato",
+        "Moomoo Milk",
+        "Pure Oil"
+      ],
+      "blurb": {
+        "en": "A creamy baked gratin of avocado and potato.",
+        "fr": "Un gratin crémeux d’avocat et de pommes de terre."
+      }
+    },
+    {
+      "name": "Greengrass Curry Bun",
+      "scene": "ps-curry",
+      "ingredients": [
+        "Warming Ginger",
+        "Fiery Herb",
+        "Greengrass Soybeans",
+        "Pure Oil"
+      ],
+      "blurb": {
+        "en": "A fried bun filled with spicy curry.",
+        "fr": "Un pain frit fourré de curry épicé."
+      }
+    },
+    {
+      "name": "Bounce Curry Udon",
+      "scene": "ps-curry",
+      "ingredients": ["Warming Ginger", "Tasty Mushroom", "Bean Sausage"],
+      "blurb": {
+        "en": "Chewy udon in a ginger and mushroom curry.",
+        "fr": "Des udon moelleux dans un curry au gingembre et aux champignons."
+      }
+    },
+    {
+      "name": "Seed Bomb Naan and Curry",
+      "scene": "ps-curry",
+      "ingredients": ["Snackable Nuts", "Plump Pumpkin", "Greengrass Corn"],
+      "blurb": {
+        "en": "Naan with a pumpkin, corn and nut curry.",
+        "fr": "Du naan avec un curry de citrouille, de maïs et de fruits à coque."
+      }
+    },
+    {
+      "name": "Slowpoke Tail Pepper Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Slowpoke Tail", "Fiery Herb", "Pure Oil"],
+      "blurb": {
+        "en": "A peppery salad with Slowpoke tail.",
+        "fr": "Une salade poivrée à la queue de Ramoloss."
+      }
+    },
+    {
+      "name": "Spore Mushroom Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Tasty Mushroom", "Snoozy Tomato", "Pure Oil"],
+      "blurb": {
+        "en": "A salad of mushroom and tomato in oil.",
+        "fr": "Une salade de champignons et de tomates à l’huile."
+      }
+    },
+    {
+      "name": "Snow Cloak Caesar Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Moomoo Milk", "Bean Sausage"],
+      "blurb": {
+        "en": "A creamy Caesar salad with sausage.",
+        "fr": "Une salade César crémeuse à la saucisse."
+      }
+    },
+    {
+      "name": "Gluttony Potato Salad",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Soft Potato",
+        "Fancy Egg",
+        "Bean Sausage",
+        "Fancy Apple"
+      ],
+      "blurb": {
+        "en": "A big potato salad with egg, sausage and apple.",
+        "fr": "Une grosse salade de pommes de terre, avec œuf, saucisse et pomme."
+      }
+    },
+    {
+      "name": "Water Veil Tofu Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Greengrass Soybeans", "Snoozy Tomato"],
+      "blurb": {
+        "en": "A cool tofu and tomato salad.",
+        "fr": "Une salade fraîche de tofu et de tomates."
+      }
+    },
+    {
+      "name": "Superpower Extreme Salad",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Bean Sausage",
+        "Warming Ginger",
+        "Fancy Egg",
+        "Soft Potato"
+      ],
+      "blurb": {
+        "en": "A filling salad of sausage, egg, potato and ginger.",
+        "fr": "Une salade copieuse : saucisse, œuf, pomme de terre et gingembre."
+      }
+    },
+    {
+      "name": "Bean Ham Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Bean Sausage"],
+      "blurb": {
+        "en": "A simple salad with slices of sausage.",
+        "fr": "Une salade simple aux rondelles de saucisse."
+      }
+    },
+    {
+      "name": "Snoozy Tomato Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Snoozy Tomato"],
+      "blurb": {
+        "en": "A simple tomato salad.",
+        "fr": "Une simple salade de tomates."
+      }
+    },
+    {
+      "name": "Moomoo Caprese Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Moomoo Milk", "Snoozy Tomato", "Pure Oil"],
+      "blurb": {
+        "en": "Tomato and fresh cheese with oil, caprese style.",
+        "fr": "Tomates et fromage frais à l’huile, façon caprese."
+      }
+    },
+    {
+      "name": "Contrary Chocolate Meat Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Soothing Cacao", "Bean Sausage"],
+      "blurb": {
+        "en": "A surprising salad of meat with chocolate.",
+        "fr": "Une salade surprenante de viande au chocolat."
+      }
+    },
+    {
+      "name": "Overheat Ginger Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Fiery Herb", "Warming Ginger", "Snoozy Tomato"],
+      "blurb": {
+        "en": "A hot salad of chili, ginger and tomato.",
+        "fr": "Une salade piquante au piment, au gingembre et à la tomate."
+      }
+    },
+    {
+      "name": "Fancy Apple Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Fancy Apple"],
+      "blurb": {
+        "en": "A simple apple salad.",
+        "fr": "Une simple salade de pommes."
+      }
+    },
+    {
+      "name": "Immunity Leek Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Large Leek", "Warming Ginger"],
+      "blurb": {
+        "en": "A leek salad with ginger.",
+        "fr": "Une salade de poireaux au gingembre."
+      }
+    },
+    {
+      "name": "Dazzling Apple Cheese Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Fancy Apple", "Moomoo Milk", "Pure Oil"],
+      "blurb": {
+        "en": "Apple and cheese salad with a drizzle of oil.",
+        "fr": "Une salade de pommes et de fromage, avec un filet d’huile."
+      }
+    },
+    {
+      "name": "Ninja Salad",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Large Leek",
+        "Greengrass Soybeans",
+        "Tasty Mushroom",
+        "Warming Ginger"
+      ],
+      "blurb": {
+        "en": "A salad of leek, soybeans, mushroom and ginger.",
+        "fr": "Une salade de poireau, de soja, de champignons et de gingembre."
+      }
+    },
+    {
+      "name": "Heat Wave Tofu Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Greengrass Soybeans", "Fiery Herb"],
+      "blurb": {
+        "en": "A spicy tofu salad.",
+        "fr": "Une salade de tofu épicée."
+      }
+    },
+    {
+      "name": "Greengrass Salad",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Pure Oil",
+        "Greengrass Corn",
+        "Snoozy Tomato",
+        "Soft Potato"
+      ],
+      "blurb": {
+        "en": "A garden salad of corn, tomato and potato.",
+        "fr": "Une salade du jardin : maïs, tomate et pomme de terre."
+      }
+    },
+    {
+      "name": "Calm Mind Fruit Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Fancy Apple", "Honey", "Greengrass Corn"],
+      "blurb": {
+        "en": "A sweet salad of apple, honey and corn.",
+        "fr": "Une salade sucrée de pomme, de miel et de maïs."
+      }
+    },
+    {
+      "name": "Fury Attack Corn Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Greengrass Corn", "Pure Oil"],
+      "blurb": {
+        "en": "A corn salad dressed with oil.",
+        "fr": "Une salade de maïs à l’huile."
+      }
+    },
+    {
+      "name": "Cross Chop Salad",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Fancy Egg",
+        "Bean Sausage",
+        "Greengrass Corn",
+        "Snoozy Tomato"
+      ],
+      "blurb": {
+        "en": "A chopped salad of egg, sausage, corn and tomato.",
+        "fr": "Une salade hachée : œuf, saucisse, maïs et tomate."
+      }
+    },
+    {
+      "name": "Defiant Coffee-Dressed Salad",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Rousing Coffee",
+        "Bean Sausage",
+        "Pure Oil",
+        "Soft Potato"
+      ],
+      "blurb": {
+        "en": "A potato and sausage salad with a coffee dressing.",
+        "fr": "Une salade de pommes de terre et de saucisse, vinaigrette au café."
+      }
+    },
+    {
+      "name": "Petal Blizzard Layered Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Fancy Egg", "Pure Oil", "Soft Potato", "Bean Sausage"],
+      "blurb": {
+        "en": "A layered salad of egg, potato and sausage.",
+        "fr": "Une salade en couches : œuf, pomme de terre et saucisse."
+      }
+    },
+    {
+      "name": "Apple Acid Yogurt-Dressed Salad",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Fancy Egg",
+        "Fancy Apple",
+        "Snoozy Tomato",
+        "Moomoo Milk"
+      ],
+      "blurb": {
+        "en": "Egg, apple and tomato with a yogurt dressing.",
+        "fr": "Œuf, pomme et tomate avec une sauce au yaourt."
+      }
+    },
+    {
+      "name": "Luscious Avocado Salad",
+      "scene": "ps-salad",
+      "ingredients": ["Glossy Avocado", "Greengrass Soybeans", "Pure Oil"],
+      "blurb": {
+        "en": "A creamy avocado and soybean salad.",
+        "fr": "Une salade crémeuse d’avocat et de soja."
+      }
+    },
+    {
+      "name": "Bulldoze Guacamole and Chips",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Glossy Avocado",
+        "Greengrass Corn",
+        "Fiery Herb",
+        "Greengrass Soybeans"
+      ],
+      "blurb": {
+        "en": "Spicy guacamole with corn chips.",
+        "fr": "Du guacamole épicé avec des chips de maïs."
+      }
+    },
+    {
+      "name": "Scald Chunky Salad",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Plump Pumpkin",
+        "Soft Potato",
+        "Greengrass Corn",
+        "Tasty Mushroom"
+      ],
+      "blurb": {
+        "en": "A warm, chunky salad of pumpkin, potato, corn and mushroom.",
+        "fr": "Une salade tiède en gros morceaux : citrouille, pomme de terre, maïs et champignons."
+      }
+    },
+    {
+      "name": "Grass Knot Salad Wrap",
+      "scene": "ps-salad",
+      "ingredients": [
+        "Snackable Nuts",
+        "Glossy Avocado",
+        "Warming Ginger",
+        "Snoozy Tomato"
+      ],
+      "blurb": {
+        "en": "A wrap of avocado, tomato, nuts and ginger.",
+        "fr": "Un wrap à l’avocat, à la tomate, aux fruits à coque et au gingembre."
+      }
+    },
+    {
+      "name": "Fluffy Sweet Potatoes",
+      "scene": "ps-dessert",
+      "ingredients": ["Soft Potato", "Moomoo Milk"],
+      "blurb": {
+        "en": "Soft, sweet potato treats made with milk.",
+        "fr": "Des douceurs moelleuses à la pomme de terre et au lait."
+      }
+    },
+    {
+      "name": "Steadfast Ginger Cookies",
+      "scene": "ps-dessert",
+      "ingredients": ["Honey", "Warming Ginger", "Soothing Cacao", "Fancy Egg"],
+      "blurb": {
+        "en": "Honey and ginger cookies with a touch of cacao.",
+        "fr": "Des biscuits au miel et au gingembre, avec une pointe de cacao."
+      }
+    },
+    {
+      "name": "Fancy Apple Juice",
+      "scene": "ps-dessert",
+      "ingredients": ["Fancy Apple"],
+      "blurb": {
+        "en": "Fresh apple juice.",
+        "fr": "Du jus de pomme frais."
+      }
+    },
+    {
+      "name": "Craft Soda Pop",
+      "scene": "ps-dessert",
+      "ingredients": ["Honey"],
+      "blurb": {
+        "en": "A homemade honey soda.",
+        "fr": "Un soda maison au miel."
+      }
+    },
+    {
+      "name": "Ember Ginger Tea",
+      "scene": "ps-dessert",
+      "ingredients": ["Warming Ginger", "Fancy Apple"],
+      "blurb": {
+        "en": "A warming tea of ginger and apple.",
+        "fr": "Un thé réchauffant au gingembre et à la pomme."
+      }
+    },
+    {
+      "name": "Jigglypuff's Fruity Flan",
+      "scene": "ps-dessert",
+      "ingredients": ["Honey", "Fancy Egg", "Moomoo Milk", "Fancy Apple"],
+      "blurb": {
+        "en": "A wobbly custard flan with apple and honey.",
+        "fr": "Un flan tremblotant à la pomme et au miel."
+      }
+    },
+    {
+      "name": "Lovely Kiss Smoothie",
+      "scene": "ps-dessert",
+      "ingredients": ["Fancy Apple", "Moomoo Milk", "Honey", "Soothing Cacao"],
+      "blurb": {
+        "en": "A sweet smoothie of apple, milk, honey and cacao.",
+        "fr": "Un smoothie sucré : pomme, lait, miel et cacao."
+      }
+    },
+    {
+      "name": "Lucky Chant Apple Pie",
+      "scene": "ps-dessert",
+      "ingredients": ["Fancy Apple", "Moomoo Milk"],
+      "blurb": {
+        "en": "A classic apple pie.",
+        "fr": "Une tarte aux pommes classique."
+      }
+    },
+    {
+      "name": "Neroli's Restorative Tea",
+      "scene": "ps-dessert",
+      "ingredients": ["Warming Ginger", "Fancy Apple", "Tasty Mushroom"],
+      "blurb": {
+        "en": "A soothing tea of ginger, apple and mushroom.",
+        "fr": "Un thé apaisant au gingembre, à la pomme et aux champignons."
+      }
+    },
+    {
+      "name": "Sweet Scent Chocolate Cake",
+      "scene": "ps-dessert",
+      "ingredients": ["Honey", "Soothing Cacao", "Moomoo Milk"],
+      "blurb": {
+        "en": "A chocolate cake sweetened with honey.",
+        "fr": "Un gâteau au chocolat adouci au miel."
+      }
+    },
+    {
+      "name": "Warm Moomoo Milk",
+      "scene": "ps-dessert",
+      "ingredients": ["Moomoo Milk"],
+      "blurb": {
+        "en": "A cup of warm milk.",
+        "fr": "Une tasse de lait chaud."
+      }
+    },
+    {
+      "name": "Cloud Nine Soy Cake",
+      "scene": "ps-dessert",
+      "ingredients": ["Fancy Egg", "Greengrass Soybeans"],
+      "blurb": {
+        "en": "A light, fluffy soy cake.",
+        "fr": "Un gâteau au soja léger et moelleux."
+      }
+    },
+    {
+      "name": "Hustle Protein Smoothie",
+      "scene": "ps-dessert",
+      "ingredients": ["Greengrass Soybeans", "Soothing Cacao"],
+      "blurb": {
+        "en": "A soy and cacao protein shake.",
+        "fr": "Un shake protéiné au soja et au cacao."
+      }
+    },
+    {
+      "name": "Stalwart Vegetable Juice",
+      "scene": "ps-dessert",
+      "ingredients": ["Snoozy Tomato", "Fancy Apple"],
+      "blurb": {
+        "en": "A tomato and apple juice.",
+        "fr": "Un jus de tomate et de pomme."
+      }
+    },
+    {
+      "name": "Big Malasada",
+      "scene": "ps-dessert",
+      "ingredients": ["Pure Oil", "Moomoo Milk", "Honey"],
+      "blurb": {
+        "en": "A big fried doughnut with honey.",
+        "fr": "Un gros beignet frit au miel."
+      }
+    },
+    {
+      "name": "Huge Power Soy Donuts",
+      "scene": "ps-dessert",
+      "ingredients": ["Pure Oil", "Greengrass Soybeans", "Soothing Cacao"],
+      "blurb": {
+        "en": "Fried soy doughnuts with chocolate.",
+        "fr": "Des beignets de soja frits au chocolat."
+      }
+    },
+    {
+      "name": "Explosion Popcorn",
+      "scene": "ps-dessert",
+      "ingredients": ["Greengrass Corn", "Pure Oil", "Moomoo Milk"],
+      "blurb": {
+        "en": "Buttery popcorn.",
+        "fr": "Du pop-corn au beurre."
+      }
+    },
+    {
+      "name": "Teatime Corn Scones",
+      "scene": "ps-dessert",
+      "ingredients": [
+        "Fancy Apple",
+        "Warming Ginger",
+        "Greengrass Corn",
+        "Moomoo Milk"
+      ],
+      "blurb": {
+        "en": "Corn scones with apple and ginger.",
+        "fr": "Des scones au maïs, à la pomme et au gingembre."
+      }
+    },
+    {
+      "name": "Petal Dance Chocolate Tart",
+      "scene": "ps-dessert",
+      "ingredients": ["Fancy Apple", "Soothing Cacao"],
+      "blurb": {
+        "en": "A chocolate and apple tart.",
+        "fr": "Une tarte au chocolat et à la pomme."
+      }
+    },
+    {
+      "name": "Flower Gift Macarons",
+      "scene": "ps-dessert",
+      "ingredients": ["Soothing Cacao", "Fancy Egg", "Honey", "Moomoo Milk"],
+      "blurb": {
+        "en": "Chocolate macarons with honey.",
+        "fr": "Des macarons au chocolat et au miel."
+      }
+    },
+    {
+      "name": "Early Bird Coffee Jelly",
+      "scene": "ps-dessert",
+      "ingredients": ["Rousing Coffee", "Moomoo Milk", "Honey"],
+      "blurb": {
+        "en": "Coffee jelly with milk and honey.",
+        "fr": "Une gelée de café au lait et au miel."
+      }
+    },
+    {
+      "name": "Zing Zap Spiced Cola",
+      "scene": "ps-dessert",
+      "ingredients": [
+        "Fancy Apple",
+        "Warming Ginger",
+        "Large Leek",
+        "Rousing Coffee"
+      ],
+      "blurb": {
+        "en": "A homemade cola spiced with ginger.",
+        "fr": "Un cola maison épicé au gingembre."
+      }
+    },
+    {
+      "name": "Mold Breaker Corn Tiramisu",
+      "scene": "ps-dessert",
+      "ingredients": ["Rousing Coffee", "Greengrass Corn", "Moomoo Milk"],
+      "blurb": {
+        "en": "A tiramisu with coffee and sweet corn.",
+        "fr": "Un tiramisu au café et au maïs doux."
+      }
+    },
+    {
+      "name": "Clodsire Eclair",
+      "scene": "ps-dessert",
+      "ingredients": [
+        "Soothing Cacao",
+        "Moomoo Milk",
+        "Rousing Coffee",
+        "Honey"
+      ],
+      "blurb": {
+        "en": "A chocolate and coffee éclair.",
+        "fr": "Un éclair au chocolat et au café."
+      }
+    },
+    {
+      "name": "Scary Face Pancakes",
+      "scene": "ps-dessert",
+      "ingredients": ["Plump Pumpkin", "Fancy Egg", "Honey", "Snoozy Tomato"],
+      "blurb": {
+        "en": "Pumpkin pancakes with a spooky face.",
+        "fr": "Des pancakes à la citrouille avec une tête qui fait peur."
+      }
+    },
+    {
+      "name": "Leaf Tornado Smoothie",
+      "scene": "ps-dessert",
+      "ingredients": ["Glossy Avocado", "Snoozy Tomato", "Moomoo Milk"],
+      "blurb": {
+        "en": "A green smoothie of avocado, tomato and milk.",
+        "fr": "Un smoothie vert : avocat, tomate et lait."
+      }
+    },
+    {
+      "name": "Honey Gather Chocolate Waffles",
+      "scene": "ps-dessert",
+      "ingredients": ["Honey", "Greengrass Corn", "Pure Oil", "Soothing Cacao"],
+      "blurb": {
+        "en": "Chocolate waffles drizzled with honey.",
+        "fr": "Des gaufres au chocolat nappées de miel."
+      }
+    },
+    {
+      "name": "Slowpoke Tail Roll Cake",
+      "scene": "ps-dessert",
+      "ingredients": [
+        "Snackable Nuts",
+        "Slowpoke Tail",
+        "Greengrass Soybeans",
+        "Fancy Egg"
+      ],
+      "blurb": {
+        "en": "A rolled sponge cake with nuts and Slowpoke tail.",
+        "fr": "Un gâteau roulé aux fruits à coque et à la queue de Ramoloss."
+      }
+    }
+  ]
+}

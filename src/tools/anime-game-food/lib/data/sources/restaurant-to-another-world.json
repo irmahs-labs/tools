@@ -1,0 +1,91 @@
+{
+  "id": "restaurant-to-another-world",
+  "kind": "anime",
+  "name": "Restaurant to Another World",
+  "notes": "From Irma’s Obsidian note “Anime recipes”, only the dishes it gives ingredients for. Ingredients are simplified to what you’d buy: a variety or a cut is the plain ingredient (sea bream is fish), a sauce is its main ingredients, and amounts and techniques are left out.",
+  "scenes": {
+    "nekoya": {
+      "en": "Western Restaurant Nekoya’s menu",
+      "fr": "La carte du restaurant Nekoya"
+    }
+  },
+  "dishes": [
+    {
+      "name": "Fried Seafood",
+      "scene": "nekoya",
+      "ingredients": [
+        "squid",
+        "fish",
+        "scallop",
+        "lettuce",
+        "mayonnaise",
+        "soy sauce"
+      ],
+      "blurb": {
+        "en": "Fried squid rings, cod and scallops on greens.",
+        "fr": "Anneaux de calmar, cabillaud et noix de Saint-Jacques frits, sur de la salade."
+      }
+    },
+    {
+      "name": "Chocolate Parfait",
+      "scene": "nekoya",
+      "ingredients": [
+        "cream",
+        "cocoa",
+        "wafer",
+        "banana",
+        "strawberry",
+        "raspberry",
+        "chocolate",
+        "ice cream",
+        "vanilla"
+      ],
+      "blurb": {
+        "en": "Cream, fruit, chocolate and vanilla ice cream layered in a tall glass.",
+        "fr": "Crème, fruits, chocolat et glace vanille en couches dans une grande coupe."
+      }
+    },
+    {
+      "name": "Mocha Chocolate Parfait",
+      "scene": "nekoya",
+      "ingredients": [
+        "flour",
+        "cream",
+        "chocolate",
+        "coffee",
+        "ice cream",
+        "sponge cake",
+        "milk"
+      ],
+      "blurb": {
+        "en": "A coffee and chocolate parfait with coffee jelly.",
+        "fr": "Un parfait café-chocolat avec de la gelée de café."
+      }
+    },
+    {
+      "name": "Fruit Jelly",
+      "scene": "nekoya",
+      "ingredients": [
+        "gelatine",
+        "orange",
+        "mango",
+        "grape",
+        "peach",
+        "pineapple"
+      ],
+      "blurb": {
+        "en": "A sweet and sour jelly full of fruit.",
+        "fr": "Une gelée aigre-douce pleine de fruits."
+      }
+    },
+    {
+      "name": "Uji Kintoki Shaved Ice",
+      "scene": "nekoya",
+      "ingredients": ["green tea", "syrup", "bean paste", "mochi", "milk"],
+      "blurb": {
+        "en": "Shaved ice with green tea syrup, red beans and mochi.",
+        "fr": "De la glace pilée au sirop de thé vert, avec haricots rouges et mochi."
+      }
+    }
+  ]
+}

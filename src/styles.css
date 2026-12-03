@@ -2447,12 +2447,35 @@ fieldset.segmented {
   flex-wrap: wrap;
   gap: 6px;
 }
+/* Each chip takes its category's colour (data/ingredients.json), always
+   light, so its text is the fixed dark green in both themes. */
 .dish-ingredients li {
   padding: 3px 10px;
   border: 1.5px solid var(--outline);
   border-radius: 999px;
   background: var(--panel);
+  color: #2f3b34;
   font-size: 14px;
+}
+.dish-categories {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 13px;
+}
+.dish-categories li {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.dish-swatch {
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid var(--outline);
+  border-radius: 999px;
 }
 .food-sources {
   flex: 1 1 260px;

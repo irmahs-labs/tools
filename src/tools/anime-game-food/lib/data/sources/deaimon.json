@@ -1,0 +1,77 @@
+{
+  "id": "deaimon",
+  "kind": "anime",
+  "name": "Deaimon: Recipe for Happiness",
+  "notes": "From Irma’s Obsidian note “Anime recipes”, only the dishes it gives ingredients for. Ingredients are simplified to what you’d buy: a variety or a cut is the plain ingredient (sea bream is fish), a sauce is its main ingredients, and amounts and techniques are left out.",
+  "scenes": {
+    "sweets": {
+      "en": "Sweets of Knowledge",
+      "fr": "Les douceurs du savoir"
+    }
+  },
+  "dishes": [
+    {
+      "name": "Mugwort Yam Bun",
+      "scene": "sweets",
+      "ingredients": ["rice flour", "yam", "mugwort", "bean paste"],
+      "blurb": {
+        "en": "A steamed yam bun with mugwort and red bean paste.",
+        "fr": "Un petit pain d’igname à l’armoise et à la pâte de haricots rouges."
+      }
+    },
+    {
+      "name": "Wasanbon Higashi",
+      "scene": "sweets",
+      "ingredients": ["sugar", "syrup"],
+      "blurb": {
+        "en": "Dry sweets pressed from fine wasanbon sugar.",
+        "fr": "Des douceurs sèches pressées dans du sucre wasanbon."
+      }
+    },
+    {
+      "name": "Wakaayu",
+      "scene": "sweets",
+      "ingredients": ["flour", "egg", "sugar"],
+      "blurb": {
+        "en": "A half-moon cake shaped like a young sweetfish.",
+        "fr": "Un gâteau en demi-lune en forme de jeune ayu."
+      }
+    },
+    {
+      "name": "Ankoro Mochi",
+      "scene": "sweets",
+      "ingredients": ["mochi", "bean paste"],
+      "blurb": {
+        "en": "Mochi wrapped in red bean paste.",
+        "fr": "Du mochi enrobé de pâte de haricots rouges."
+      }
+    },
+    {
+      "name": "Warabi Mochi",
+      "scene": "sweets",
+      "ingredients": ["starch", "brown sugar", "soy flour"],
+      "blurb": {
+        "en": "A wobbly bracken starch sweet with brown sugar and kinako.",
+        "fr": "Une douceur tremblotante d’amidon de fougère, au sucre roux et au kinako."
+      }
+    },
+    {
+      "name": "Tsukimi Dango",
+      "scene": "sweets",
+      "ingredients": ["rice flour", "bean paste"],
+      "blurb": {
+        "en": "Moon-viewing dumplings shaped like taro, under red bean clouds.",
+        "fr": "Des boulettes de la lune en forme de taro, sous des nuages de haricots rouges."
+      }
+    },
+    {
+      "name": "Yuzu Yōkan",
+      "scene": "sweets",
+      "ingredients": ["yuzu", "agar", "sugar", "bean paste"],
+      "blurb": {
+        "en": "A firm yuzu jelly made with white bean paste.",
+        "fr": "Une gelée ferme au yuzu et à la pâte de haricots blancs."
+      }
+    }
+  ]
+}
