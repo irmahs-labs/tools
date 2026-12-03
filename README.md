@@ -3,6 +3,7 @@
 Little tools for making things, at https://tools.irmahs.dev. The hub at `/` lists them; each tool lives at `/<slug>`.
 
 - **Anime & Game Food** (`/anime-game-food`): one click gives a random dish from an anime or a game, with its ingredients, from everything, anime only, games only, or the shows and games you tick. Food Wars!, Sweetness & Lightning, Delicious in Dungeon, Campfire Cooking in Another World, Restaurant to Another World, Ms. Koizumi Loves Ramen Noodles and Deaimon dishes come from Irma's notes and Pokémon Sleep's recipes from Serebii; ingredients are simplified to what you'd buy (sea bream is fish, "Fancy Apple" is apple, Slowpoke tail is protein), and each dish has a one-liner of its own. A fan-made list, with no images from the shows or games.
+- **Dev Flashcards** (`/dev-flashcards`): multiple-choice cards on Java (25 or 21), Spring Boot 4, C# (14 or 12), .NET 10, React 19 and Angular 22, in decks you tick or pick in pairs (Java + Spring Boot, C# + .NET, React + Angular). The picked answer turns green or red, the right one is shown, then why, with a link to the official docs page the card was checked against. Spaced repetition in five boxes: a missed card comes back the same day, a known one up to two weeks later. Progress stays in this browser. The cards are in English; the page is in English and French.
 - **Character Maker** (`/character-maker`, each character at `/character-maker/<id>` and its sheet at `/character-maker/<id>/sheet`): a level 1 character for fifth edition, step by step (class, origin, scores, skills, spells, gear, details), with every number on the sheet worked out, and a one-page sheet to print or save as PDF. The subclass is picked at the start, as a house rule. Characters are kept in this browser only, five at most: each exports as PDF (the sheet) or JSON (a character file, which imports back and which Mini Games' one-shot will read). It uses the System Reference Documents 5.2.1 (2024 rules) and 5.1 (2014 rules) only, as rule packs each character picks and can mix (in English, and in their official French translations), under CC-BY-4.0, with the attributions the SRDs ask for; it is "5E compatible" and never names the game it's compatible with. Players can add their own species, backgrounds, spells and subclasses (from a book they own, or homebrew) as packs of their own, kept in their browser and shared as files with their table.
 - **Album Cover Maker** (`/album-cover-maker`, the maker at `/album-cover-maker/make`): drop in a photo, add a title, pick a font and colour combo, and export a 3000 × 3000 cover PNG plus a 1080 × 1440 music player mock-up. No sign-up or login, and photos never leave the browser. It used to be its own app at album-cover-maker.irmahs.dev (irmahs-labs/album-cover-maker, where its history is); that address is gone now. Design: the "Cover maker: edit screen" artboard of the Cute Matcha design canvas.
 
@@ -34,6 +35,15 @@ Anime & Game Food, in `src/tools/anime-game-food/`:
 - `components/food.tsx`: the page
 
 To add a show or game: an entry in `SOURCES`, a file of its dishes in `lib/data/` added to `DISHES` in `lib/dishes.ts`, its scenes in `SCENES`, a one-liner for each dish in `BLURBS`, and a French name for any new ingredient (the tests list what's missing).
+
+Dev Flashcards, in `src/tools/dev-flashcards/`:
+
+- `lib/data/`: one JSON file per deck (`java.json`, `spring-boot.json`, `csharp.json`, `dotnet.json`, `react.json`, `angular.json`), left out of SonarCloud's duplication check: its name, its group, the versions a visitor can pick (languages only), and its cards. A card has an `id` starting like its deck's (`java-`, `sb-`, `cs-`, `net-`, `react-`, `ng-`), a topic, the question, the right `answer` and three `wrong` ones, `why`, its official docs `source`, `since` (the language version it needs) and `twin` (the card asking the same thing in another deck)
+- `lib/schema.ts`: the zod schemas the decks must fit; `lib/decks.ts` reads them
+- `lib/study.ts`: which cards a pick gives, the five boxes, a session's cards and the shuffled answers; `lib/storage.ts`: the browser's copy (key `tools:dev-flashcards:v1`)
+- `components/flashcards.tsx`: the page
+
+To add a card: write it in its deck's file, checked against its official docs page, with that page as its `source`; the tests check the rest. To add a deck: its file, its id in `DECK_IDS` and its group, and it in `DECKS` (`lib/decks.ts`).
 
 Character Maker, in `src/tools/character-maker/`:
 

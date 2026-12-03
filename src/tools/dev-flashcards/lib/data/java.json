@@ -1,0 +1,424 @@
+{
+  "id": "java",
+  "name": "Java",
+  "group": "java",
+  "cards": [
+    {
+      "id": "java-string-equals",
+      "topic": "Strings",
+      "question": "In Java, what's the difference between `==` and `.equals()` on two strings?",
+      "answer": "`==` checks if both are the same object; `.equals()` compares the text",
+      "wrong": [
+        "`==` compares the text; `.equals()` checks if both are the same object",
+        "They do the same thing for strings",
+        "`==` only works on numbers, so it won't compile"
+      ],
+      "why": "`==` compares references, so it's only true for the very same object. `String.equals()` compares the characters.",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html#equals(java.lang.Object)",
+      "twin": "cs-string-equals"
+    },
+    {
+      "id": "java-compact-main",
+      "topic": "Basics",
+      "question": "In Java 25, what's the shortest valid way to write a program's entry point?",
+      "answer": "`void main()`, with no class around it, no `static` and no `args`",
+      "wrong": [
+        "It must still be `public static void main(String[] args)` inside a class",
+        "`int main()`, which returns an exit code",
+        "`fun main()`, as in Kotlin"
+      ],
+      "why": "Compact source files and instance main methods became final in Java 25. A source file can hold just `void main() { ... }`.",
+      "source": "https://openjdk.org/jeps/512",
+      "since": 25
+    },
+    {
+      "id": "java-string-immutable",
+      "topic": "Strings",
+      "question": "What happens to `s` after `s.toUpperCase()` on a Java `String`?",
+      "answer": "Nothing: it returns a new string and `s` stays the same",
+      "wrong": [
+        "`s` itself becomes upper case",
+        "It throws an exception, because strings are read-only",
+        "`s` becomes `null` and the new string is returned"
+      ],
+      "why": "Strings are immutable: every method that seems to change one returns a new `String`. Keep the result: `s = s.toUpperCase()`.",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html"
+    },
+    {
+      "id": "java-stringbuilder",
+      "topic": "Strings",
+      "question": "Why use a `StringBuilder` to build a string in a loop?",
+      "answer": "It changes one buffer instead of making a new string every time",
+      "wrong": [
+        "It's the only way to join strings in a loop",
+        "It makes the string thread-safe",
+        "It stores the text in a smaller encoding"
+      ],
+      "why": "Each `+` on a `String` makes a new object. A `StringBuilder` appends into the same buffer, then `toString()` once at the end.",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/StringBuilder.html"
+    },
+    {
+      "id": "java-primitives-wrappers",
+      "topic": "Types",
+      "question": "What's the difference between `int` and `Integer`?",
+      "answer": "`int` is a plain value; `Integer` is an object that wraps one and can be `null`",
+      "wrong": [
+        "They're the same type with two names",
+        "`Integer` holds bigger numbers than `int`",
+        "`int` can be `null`; `Integer` can't"
+      ],
+      "why": "`int` is a primitive. `Integer` is its wrapper class, needed in collections like `List<Integer>`. Java converts between them for you (boxing and unboxing).",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html",
+      "twin": "cs-boxing"
+    },
+    {
+      "id": "java-integer-equality",
+      "topic": "Types",
+      "question": "Why can `Integer a = 1000, b = 1000;` give `a == b` as `false`?",
+      "answer": "`==` compares two `Integer` objects by reference, not by value",
+      "wrong": [
+        "1000 is too big for an `Integer`",
+        "`==` never works on numbers in Java",
+        "Boxing rounds the values differently"
+      ],
+      "why": "Boxing only promises to reuse objects for small values (−128 to 127). Above that you may get two objects, so compare with `.equals()`.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-5.html#jls-5.1.7"
+    },
+    {
+      "id": "java-pass-by-value",
+      "topic": "Methods",
+      "question": "How does Java pass arguments to a method?",
+      "answer": "Always by value: for an object, the value passed is the reference",
+      "wrong": [
+        "Primitives by value, objects by reference",
+        "Always by reference",
+        "By value, but objects are deep-copied first"
+      ],
+      "why": "A method can change the object a reference points to, but reassigning the parameter never changes the caller's variable.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html#jls-8.4.1",
+      "twin": "cs-pass-by-value"
+    },
+    {
+      "id": "java-final-variable",
+      "topic": "Keywords",
+      "question": "What does `final` mean on a variable?",
+      "answer": "It can only be assigned once",
+      "wrong": [
+        "Its object can never be changed",
+        "It's shared by every instance of the class",
+        "It's a compile-time constant everywhere"
+      ],
+      "why": "A `final` variable can't point somewhere else, but the object it points to can still change, like adding to a `final List`.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html#jls-4.12.4",
+      "twin": "cs-readonly-const"
+    },
+    {
+      "id": "java-final-class",
+      "topic": "Keywords",
+      "question": "What does `final` on a class mean?",
+      "answer": "No other class can extend it",
+      "wrong": [
+        "Its fields can't change",
+        "It can't be instantiated",
+        "All of its methods are `static`"
+      ],
+      "why": "`String` is a `final` class, for example. A `final` method, likewise, can't be overridden.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html#jls-8.1.1.2",
+      "twin": "cs-sealed"
+    },
+    {
+      "id": "java-abstract-interface",
+      "topic": "OOP",
+      "question": "Which is true of interfaces but not of abstract classes in Java?",
+      "answer": "A class can implement several interfaces but extend only one class",
+      "wrong": [
+        "Interfaces can't have methods with a body",
+        "Interfaces can have constructors",
+        "Interfaces can hold instance fields"
+      ],
+      "why": "Java has single inheritance of classes. An abstract class can keep state and constructors; an interface is a contract a class can add alongside others.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html#jls-8.1.5",
+      "twin": "cs-abstract-interface"
+    },
+    {
+      "id": "java-default-methods",
+      "topic": "OOP",
+      "question": "What is a `default` method in an interface?",
+      "answer": "A method with a body that implementing classes get unless they override it",
+      "wrong": [
+        "A method every class must implement",
+        "The method called when no other one matches",
+        "A `static` method of the interface"
+      ],
+      "why": "Default methods let an interface gain a new method without breaking the classes that already implement it.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-9.html#jls-9.4",
+      "twin": "cs-default-interface"
+    },
+    {
+      "id": "java-checked-exceptions",
+      "topic": "Exceptions",
+      "question": "What is a checked exception?",
+      "answer": "One the compiler makes you catch or declare with `throws`",
+      "wrong": [
+        "One that's caught automatically at runtime",
+        "Any exception that extends `RuntimeException`",
+        "One that can't be caught"
+      ],
+      "why": "Checked exceptions, like `IOException`, are part of a method's signature. Unchecked ones (`RuntimeException` and `Error`) aren't.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-11.html#jls-11.1.1",
+      "twin": "cs-no-checked-exceptions"
+    },
+    {
+      "id": "java-unchecked",
+      "topic": "Exceptions",
+      "question": "Which of these exceptions is unchecked?",
+      "answer": "`NullPointerException`",
+      "wrong": [
+        "`IOException`",
+        "`InterruptedException`",
+        "`ClassNotFoundException`"
+      ],
+      "why": "`NullPointerException` extends `RuntimeException`, so no method has to declare it. The other three are checked.",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/RuntimeException.html"
+    },
+    {
+      "id": "java-finally",
+      "topic": "Exceptions",
+      "question": "When does a `finally` block run?",
+      "answer": "After the `try` and any `catch`, whether or not an exception was thrown",
+      "wrong": [
+        "Only when an exception was thrown",
+        "Only when no exception was thrown",
+        "When the object is garbage collected"
+      ],
+      "why": "`finally` runs even if the `try` block returns early. It's for clean-up that must always happen.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html#jls-14.20.2"
+    },
+    {
+      "id": "java-try-with-resources",
+      "topic": "Exceptions",
+      "question": "What does try-with-resources do?",
+      "answer": "Closes each `AutoCloseable` resource for you when the block ends",
+      "wrong": [
+        "Retries the block if it throws",
+        "Catches every exception the block throws",
+        "Opens files without needing a path"
+      ],
+      "why": "`try (var in = new FileInputStream(f)) { ... }` calls `close()` at the end, even if an exception is thrown.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html#jls-14.20.3",
+      "twin": "cs-using"
+    },
+    {
+      "id": "java-hashcode-equals",
+      "topic": "Objects",
+      "question": "If you override `equals()`, what else must you override?",
+      "answer": "`hashCode()`, so equal objects have equal hash codes",
+      "wrong": [
+        "`toString()`, so equal objects print the same",
+        "`compareTo()`, so they sort the same",
+        "Nothing else"
+      ],
+      "why": "`HashMap` and `HashSet` look objects up by hash code first. Equal objects with different hash codes get lost in them.",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html#hashCode()",
+      "twin": "cs-equals-hashcode"
+    },
+    {
+      "id": "java-static",
+      "topic": "Keywords",
+      "question": "What does `static` mean on a field?",
+      "answer": "There's one copy, shared by the class, not one per object",
+      "wrong": [
+        "It can't change after it's set",
+        "It's only visible inside the class",
+        "It's stored on disk"
+      ],
+      "why": "A `static` field belongs to the class. Every instance reads and writes the same one.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html#jls-8.3.1.1",
+      "twin": "cs-static"
+    },
+    {
+      "id": "java-package-private",
+      "topic": "Access",
+      "question": "In Java, what access does a member with no modifier have?",
+      "answer": "Package-private: visible to classes in the same package",
+      "wrong": ["`private`", "`public`", "Visible to subclasses only"],
+      "why": "With no `public`, `protected` or `private`, a member is visible inside its own package only.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-6.html#jls-6.6.1",
+      "twin": "cs-default-access"
+    },
+    {
+      "id": "java-protected",
+      "topic": "Access",
+      "question": "Who can see a `protected` member in Java?",
+      "answer": "Classes in the same package, and subclasses anywhere",
+      "wrong": ["Only subclasses", "Only the class itself", "Every class"],
+      "why": "Unlike C#'s `protected`, Java's also opens the member to the whole package.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-6.html#jls-6.6.2"
+    },
+    {
+      "id": "java-type-erasure",
+      "topic": "Generics",
+      "question": "What does type erasure mean for Java generics?",
+      "answer": "The type arguments are removed when compiling, so `List<String>` is just `List` at runtime",
+      "wrong": [
+        "Generic types are checked only at runtime",
+        "Each `List<T>` becomes its own class",
+        "Generics can only hold primitive types"
+      ],
+      "why": "That's why you can't write `new T()` or check `obj instanceof List<String>`, and why `List<int>` isn't allowed.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html#jls-4.6",
+      "twin": "cs-generics-runtime"
+    },
+    {
+      "id": "java-records",
+      "topic": "Types",
+      "question": "What does a Java `record` give you automatically?",
+      "answer": "A constructor, accessors, `equals()`, `hashCode()` and `toString()`",
+      "wrong": [
+        "Setters for every field",
+        "A no-argument constructor and mutable fields",
+        "Automatic saving to a database"
+      ],
+      "why": "A record is a class for plain data. Its fields are `final`, and equality compares them.",
+      "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html#jls-8.10",
+      "since": 16,
+      "twin": "cs-records"
+    },
+    {
+      "id": "java-sealed",
+      "topic": "Types",
+      "question": "What does a `sealed` class do in Java?",
+      "answer": "Lists which classes may extend it, with `permits`",
+      "wrong": [
+        "Stops anyone from extending it",
+        "Makes all of its fields `final`",
+        "Hides it from other packages"
+      ],
+      "why": "Sealed classes let the compiler know every subtype, so a `switch` over them can be checked for missing cases.",
+      "source": "https://openjdk.org/jeps/409",
+      "since": 17
+    },
+    {
+      "id": "java-switch-patterns",
+      "topic": "Types",
+      "question": "What does pattern matching for `switch` let you write?",
+      "answer": "`case Circle c ->`, matching the type and naming the variable at once",
+      "wrong": [
+        "`switch` on strings for the first time",
+        "Ranges like `case 1..10`",
+        "Regular expressions in each `case`"
+      ],
+      "why": "It saves an `instanceof` check and a cast for each type, and can add conditions with `when`.",
+      "source": "https://openjdk.org/jeps/441",
+      "since": 21,
+      "twin": "cs-pattern-matching"
+    },
+    {
+      "id": "java-var",
+      "topic": "Types",
+      "question": "What does `var` do in `var list = new ArrayList<String>();`?",
+      "answer": "The compiler works out the type; the variable is still statically typed",
+      "wrong": [
+        "Makes `list` dynamically typed",
+        "Lets `list` hold any type later",
+        "Makes `list` a constant"
+      ],
+      "why": "`var` is only for local variables with an initializer. `list` is an `ArrayList<String>`, as if you'd written it out.",
+      "source": "https://openjdk.org/jeps/286",
+      "since": 10,
+      "twin": "cs-var"
+    },
+    {
+      "id": "java-virtual-threads",
+      "topic": "Concurrency",
+      "question": "What are virtual threads?",
+      "answer": "Lightweight threads run by the JVM, cheap enough to have millions",
+      "wrong": [
+        "Threads that run on the GPU",
+        "Threads that only exist in tests",
+        "A new name for thread pools"
+      ],
+      "why": "When a virtual thread waits on I/O it gives up its OS thread, so one thread per task becomes affordable again.",
+      "source": "https://openjdk.org/jeps/444",
+      "since": 21
+    },
+    {
+      "id": "java-optional",
+      "topic": "Library",
+      "question": "What is `Optional` for?",
+      "answer": "Making it explicit that a method may have no result, instead of returning `null`",
+      "wrong": [
+        "Marking a parameter you can leave out",
+        "Making a field optional in JSON",
+        "Catching `NullPointerException` for you"
+      ],
+      "why": "`Optional` is meant mainly as a return type. Read it with `orElse()`, `map()` or `ifPresent()`.",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Optional.html"
+    },
+    {
+      "id": "java-array-arraylist",
+      "topic": "Collections",
+      "question": "What's the main difference between an array and an `ArrayList`?",
+      "answer": "An array has a fixed length; an `ArrayList` grows as you add",
+      "wrong": [
+        "An `ArrayList` can hold primitives directly",
+        "Arrays can't be sorted",
+        "An `ArrayList` is slower to read by index"
+      ],
+      "why": "An `ArrayList` keeps an array inside and makes a bigger one when it's full.",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayList.html"
+    },
+    {
+      "id": "java-hashmap-order",
+      "topic": "Collections",
+      "question": "Does a `HashMap` keep its entries in the order you put them in?",
+      "answer": "No: use a `LinkedHashMap` for insertion order",
+      "wrong": ["Yes, always", "Yes, sorted by key", "Only for string keys"],
+      "why": "`HashMap` makes no promise about order, and it can change as the map grows. `TreeMap` sorts by key.",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashMap.html"
+    },
+    {
+      "id": "java-streams-lazy",
+      "topic": "Streams",
+      "question": "When does a stream's `filter()` actually run?",
+      "answer": "Only when a terminal operation like `toList()` or `count()` runs",
+      "wrong": [
+        "As soon as `filter()` is called",
+        "On a background thread, straight away",
+        "Each time the source list changes"
+      ],
+      "why": "Intermediate operations are lazy. Nothing happens until a terminal operation asks for results.",
+      "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/stream/package-summary.html",
+      "twin": "cs-linq-deferred"
+    },
+    {
+      "id": "java-module-import",
+      "topic": "Basics",
+      "question": "What does `import module java.base;` do in Java 25?",
+      "answer": "Imports every package that the module exports",
+      "wrong": [
+        "Downloads the module from the internet",
+        "Makes your code part of `java.base`",
+        "Only imports the module's `main` class"
+      ],
+      "why": "Module import declarations became final in Java 25. One line replaces many package imports.",
+      "source": "https://openjdk.org/jeps/511",
+      "since": 25
+    },
+    {
+      "id": "java-flexible-constructors",
+      "topic": "OOP",
+      "question": "What can a Java 25 constructor do before calling `super(...)`?",
+      "answer": "Run statements that don't use `this`, like checking its arguments",
+      "wrong": [
+        "Nothing: `super(...)` must come first",
+        "Call any instance method",
+        "Return early without calling `super(...)`"
+      ],
+      "why": "Flexible constructor bodies became final in Java 25. You can validate or prepare arguments before handing them to the parent.",
+      "source": "https://openjdk.org/jeps/513",
+      "since": 25
+    }
+  ],
+  "versions": [25, 21]
+}

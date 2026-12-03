@@ -1,0 +1,325 @@
+{
+  "id": "dotnet",
+  "name": ".NET 10",
+  "group": "csharp",
+  "cards": [
+    {
+      "id": "net-scoped",
+      "topic": "Dependency injection",
+      "question": "In ASP.NET Core, what does registering a service as Scoped mean?",
+      "answer": "One instance per request",
+      "wrong": [
+        "One instance for the whole app",
+        "A new instance every time it's asked for",
+        "One instance per thread"
+      ],
+      "why": "Singleton is one for the app, Transient is new every time, and Scoped is one per scope, which in a web app means one per request.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/dependency-injection#service-lifetimes"
+    },
+    {
+      "id": "net-captive-dependency",
+      "topic": "Dependency injection",
+      "question": "Why shouldn't a Singleton service depend on a Scoped one?",
+      "answer": "The scoped service would be kept for the app's whole life, outliving its request",
+      "wrong": [
+        "Singletons can't have dependencies",
+        "It makes every request share a new instance",
+        "It's fine: the container fixes it"
+      ],
+      "why": "In development, ASP.NET Core's scope validation throws when this happens.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/dependency-injection#service-lifetimes"
+    },
+    {
+      "id": "net-middleware-order",
+      "topic": "Middleware",
+      "question": "Does the order you add middleware in `Program.cs` matter?",
+      "answer": "Yes: requests pass through in the order added, responses in reverse",
+      "wrong": [
+        "No, ASP.NET Core sorts it for you",
+        "Only in development",
+        "Only for authentication middleware"
+      ],
+      "why": "Each middleware can pass the request on or stop it, which is why authentication must come before authorisation.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/middleware/#middleware-order"
+    },
+    {
+      "id": "net-clr",
+      "topic": "Runtime",
+      "question": "What is the CLR?",
+      "answer": "The runtime that runs .NET code: compiling it, managing memory, checking types",
+      "wrong": [
+        "The C# compiler",
+        "A library of collections",
+        "The command-line tool"
+      ],
+      "why": "The Common Language Runtime is the .NET equivalent of the JVM.",
+      "source": "https://learn.microsoft.com/dotnet/standard/clr"
+    },
+    {
+      "id": "net-il",
+      "topic": "Runtime",
+      "question": "What does the C# compiler turn your code into?",
+      "answer": "Intermediate Language (IL), compiled to machine code at runtime",
+      "wrong": [
+        "Machine code for one processor",
+        "JavaScript",
+        "Java bytecode"
+      ],
+      "why": "The JIT compiler turns IL into native code as methods are first called. Native AOT can do it ahead of time instead.",
+      "source": "https://learn.microsoft.com/dotnet/standard/managed-execution-process"
+    },
+    {
+      "id": "net-gc-generations",
+      "topic": "Memory",
+      "question": "Why does the .NET garbage collector sort objects into generations?",
+      "answer": "Most objects die young, so checking new ones often is cheap and frees the most",
+      "wrong": [
+        "To sort objects by size",
+        "To give each thread its own memory",
+        "So old objects are deleted first"
+      ],
+      "why": "Generation 0 holds new objects and is collected often; objects that survive move to 1, then 2.",
+      "source": "https://learn.microsoft.com/dotnet/standard/garbage-collection/fundamentals"
+    },
+    {
+      "id": "net-dispose",
+      "topic": "Memory",
+      "question": "Does the garbage collector call `Dispose()` for you?",
+      "answer": "No: you call it, usually with `using`",
+      "wrong": [
+        "Yes, as soon as the object isn't used",
+        "Yes, at the end of every request",
+        "Only for `static` objects"
+      ],
+      "why": "The GC frees memory. `Dispose` releases other resources, like file handles or connections, as soon as you're done.",
+      "source": "https://learn.microsoft.com/dotnet/standard/garbage-collection/implementing-dispose"
+    },
+    {
+      "id": "net-minimal-apis",
+      "topic": "Web",
+      "question": "What is a minimal API?",
+      "answer": "Endpoints mapped straight in `Program.cs`, like `app.MapGet(\"/\", ...)`, without controllers",
+      "wrong": [
+        "An API with only one endpoint",
+        "A smaller version of .NET for phones",
+        "An API with no JSON"
+      ],
+      "why": "Minimal APIs and controllers can live in the same app. Minimal APIs suit small services.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/minimal-apis"
+    },
+    {
+      "id": "net-api-controller",
+      "topic": "Web",
+      "question": "What does `[ApiController]` add to a controller?",
+      "answer": "Automatic 400 responses for invalid models, and smarter binding of parameters",
+      "wrong": [
+        "Authentication on every action",
+        "Caching of every response",
+        "Swagger documentation"
+      ],
+      "why": "It also requires attribute routing, like `[Route(\"api/[controller]\")]`.",
+      "source": "https://learn.microsoft.com/aspnet/core/web-api/"
+    },
+    {
+      "id": "net-binding-sources",
+      "topic": "Web",
+      "question": "What's the difference between `[FromRoute]` and `[FromQuery]`?",
+      "answer": "One reads a part of the path like `/users/{id}`; the other a query parameter like `?page=2`",
+      "wrong": [
+        "One is for `GET`, the other for `POST`",
+        "One reads headers; the other reads cookies",
+        "There's none: they're aliases"
+      ],
+      "why": "`/users/42?page=2` gives `id = 42` from the route and `page = 2` from the query.",
+      "source": "https://learn.microsoft.com/aspnet/core/mvc/models/model-binding",
+      "twin": "sb-pathvariable"
+    },
+    {
+      "id": "net-appsettings-environment",
+      "topic": "Configuration",
+      "question": "In the Development environment, which file overrides `appsettings.json`?",
+      "answer": "`appsettings.Development.json`",
+      "wrong": [
+        "`appsettings.dev.json`",
+        "`launchSettings.json`",
+        "None: there's only one settings file"
+      ],
+      "why": "Settings files load in order, so the environment's own file wins, and environment variables win over both.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/configuration/"
+    },
+    {
+      "id": "net-environment",
+      "topic": "Configuration",
+      "question": "How does an ASP.NET Core app know which environment it's running in?",
+      "answer": "From the `ASPNETCORE_ENVIRONMENT` variable, `Production` if it's not set",
+      "wrong": [
+        "From the computer's name",
+        "From the build configuration, Debug or Release",
+        "It's always `Development` until you publish"
+      ],
+      "why": "`app.Environment.IsDevelopment()` reads it, for example to show detailed error pages only in development.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/environments"
+    },
+    {
+      "id": "net-options-pattern",
+      "topic": "Configuration",
+      "question": "What is the options pattern?",
+      "answer": "Binding a section of settings to a class, injected as `IOptions<T>`",
+      "wrong": [
+        "A way to make method parameters optional",
+        "A menu of settings shown to users",
+        "A pattern for retrying failed requests"
+      ],
+      "why": "`builder.Services.Configure<MailOptions>(config.GetSection(\"Mail\"))` gives typed settings instead of strings.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/configuration/options"
+    },
+    {
+      "id": "net-logger",
+      "topic": "Logging",
+      "question": "How does a class usually get a logger in ASP.NET Core?",
+      "answer": "By asking for `ILogger<T>` in its constructor",
+      "wrong": [
+        "By creating `new Logger()`",
+        "With `Console.WriteLine`",
+        "From a static `Log` class"
+      ],
+      "why": "The `T` is used as the log category, so you can see which class wrote each line.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/logging/"
+    },
+    {
+      "id": "net-hosted-service",
+      "topic": "Hosting",
+      "question": "What is a `BackgroundService` for?",
+      "answer": "Long-running work in the background, started and stopped with the app",
+      "wrong": [
+        "Handling HTTP requests",
+        "Running tests",
+        "Compiling code at runtime"
+      ],
+      "why": "Override `ExecuteAsync` and register it with `AddHostedService<T>()`.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/host/hosted-services"
+    },
+    {
+      "id": "net-kestrel",
+      "topic": "Hosting",
+      "question": "What is Kestrel?",
+      "answer": "The web server built into ASP.NET Core",
+      "wrong": ["A database", "A testing tool", "A front-end framework"],
+      "why": "Kestrel runs on Windows, Linux and macOS. It can face the internet itself or sit behind a reverse proxy.",
+      "source": "https://learn.microsoft.com/aspnet/core/fundamentals/servers/kestrel"
+    },
+    {
+      "id": "net-dbcontext",
+      "topic": "Entity Framework Core",
+      "question": "What is a `DbContext` in EF Core?",
+      "answer": "A session with the database: you query through it, and it tracks and saves changes",
+      "wrong": [
+        "The database's connection string",
+        "One table in the database",
+        "A migration file"
+      ],
+      "why": "Each `DbSet<T>` on it is a table. In a web app it's registered as Scoped, one per request.",
+      "source": "https://learn.microsoft.com/ef/core/dbcontext-configuration/"
+    },
+    {
+      "id": "net-migrations",
+      "topic": "Entity Framework Core",
+      "question": "What are EF Core migrations?",
+      "answer": "Changes to the database schema kept as code, applied in order",
+      "wrong": [
+        "Copies of the data to another database",
+        "Upgrades from one .NET version to another",
+        "Backups taken before each deploy"
+      ],
+      "why": "`dotnet ef migrations add AddEmail` writes one; applying it updates the database to match your model.",
+      "source": "https://learn.microsoft.com/ef/core/managing-schemas/migrations/"
+    },
+    {
+      "id": "net-savechanges",
+      "topic": "Entity Framework Core",
+      "question": "When does EF Core write your changes to the database?",
+      "answer": "When you call `SaveChanges()` or `SaveChangesAsync()`",
+      "wrong": [
+        "As soon as you change a property",
+        "At the end of every request automatically",
+        "When the `DbContext` is garbage collected"
+      ],
+      "why": "Until then, changes are only tracked. `SaveChanges` sends them all, in one transaction.",
+      "source": "https://learn.microsoft.com/ef/core/saving/basic"
+    },
+    {
+      "id": "net-asnotracking",
+      "topic": "Entity Framework Core",
+      "question": "What does `AsNoTracking()` do on a query?",
+      "answer": "Returns entities EF Core doesn't track, which is faster for read-only data",
+      "wrong": [
+        "Stops the query from being logged",
+        "Runs the query without a transaction",
+        "Hides deleted rows"
+      ],
+      "why": "Changes to untracked entities aren't saved by `SaveChanges`.",
+      "source": "https://learn.microsoft.com/ef/core/querying/tracking"
+    },
+    {
+      "id": "net-include",
+      "topic": "Entity Framework Core",
+      "question": "What does `Include(b => b.Posts)` do?",
+      "answer": "Loads the related posts in the same query (eager loading)",
+      "wrong": [
+        "Adds new posts to the blog",
+        "Filters blogs that have posts",
+        "Loads posts later, when first used"
+      ],
+      "why": "Without it, `blog.Posts` is empty unless you load it another way.",
+      "source": "https://learn.microsoft.com/ef/core/querying/related-data/eager"
+    },
+    {
+      "id": "net-sdk-runtime",
+      "topic": "Tooling",
+      "question": "What's the difference between the .NET SDK and the .NET runtime?",
+      "answer": "The SDK builds apps; the runtime only runs them",
+      "wrong": [
+        "The runtime builds apps; the SDK only runs them",
+        "The SDK is for Windows; the runtime for Linux",
+        "They're the same download"
+      ],
+      "why": "The SDK includes the runtime, the compilers and the `dotnet` commands. A server that only runs apps needs just the runtime.",
+      "source": "https://learn.microsoft.com/dotnet/core/sdk"
+    },
+    {
+      "id": "net-nuget",
+      "topic": "Tooling",
+      "question": "What is NuGet?",
+      "answer": "The package manager for .NET",
+      "wrong": ["The .NET test runner", "A web server", "The C# compiler"],
+      "why": "`dotnet add package Serilog` adds a package from nuget.org to your project.",
+      "source": "https://learn.microsoft.com/nuget/what-is-nuget"
+    },
+    {
+      "id": "net-file-based-apps",
+      "topic": "Tooling",
+      "question": "What does `dotnet run app.cs` do in .NET 10?",
+      "answer": "Runs a single C# file without a project file",
+      "wrong": [
+        "Nothing: you always need a `.csproj`",
+        "Compiles the file to JavaScript",
+        "Opens the file in an editor"
+      ],
+      "why": "File-based apps are new in .NET 10. When it grows, convert it to a project with `dotnet project convert`.",
+      "source": "https://learn.microsoft.com/dotnet/core/sdk/file-based-apps"
+    },
+    {
+      "id": "net-lts",
+      "topic": "Releases",
+      "question": "What does LTS mean for a .NET release like .NET 10?",
+      "answer": "Long-term support: three years of updates",
+      "wrong": [
+        "It only runs on Linux",
+        "It's a preview",
+        "It's supported for six months"
+      ],
+      "why": "Even-numbered releases, like .NET 8 and .NET 10, are LTS. Odd-numbered ones have a shorter support period.",
+      "source": "https://dotnet.microsoft.com/platform/support/policy/dotnet-core"
+    }
+  ]
+}

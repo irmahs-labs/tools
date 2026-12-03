@@ -1,0 +1,324 @@
+{
+  "id": "angular",
+  "name": "Angular 22",
+  "group": "front-end",
+  "cards": [
+    {
+      "id": "ng-signal-read",
+      "topic": "Signals",
+      "question": "Given `count = signal(0)`, how do you read its value?",
+      "answer": "`count()`",
+      "wrong": [
+        "`count.value`",
+        "`count.get()`",
+        "`this.count`, like a normal field"
+      ],
+      "why": "A signal is a getter function: calling it returns the value and lets Angular track who read it.",
+      "source": "https://angular.dev/guide/signals"
+    },
+    {
+      "id": "ng-set-update",
+      "topic": "Signals",
+      "question": "What's the difference between a signal's `set()` and `update()`?",
+      "answer": "`set()` gives a new value; `update()` works it out from the current one",
+      "wrong": [
+        "`update()` is asynchronous",
+        "`set()` only works once",
+        "There's none"
+      ],
+      "why": "`count.set(0)` resets; `count.update(n => n + 1)` adds one.",
+      "source": "https://angular.dev/guide/signals"
+    },
+    {
+      "id": "ng-computed",
+      "topic": "Signals",
+      "question": "What is a `computed` signal?",
+      "answer": "A read-only signal worked out from other signals, updated when they change",
+      "wrong": [
+        "A signal you can `set()` from anywhere",
+        "A signal that only works in templates",
+        "A signal that runs an HTTP request"
+      ],
+      "why": "`computed` works its value out lazily and caches it until a signal it reads changes.",
+      "source": "https://angular.dev/guide/signals"
+    },
+    {
+      "id": "ng-effect",
+      "topic": "Signals",
+      "question": "What is `effect()` for?",
+      "answer": "Side effects when signals change, like logging or saving to localStorage",
+      "wrong": [
+        "Setting other signals' values",
+        "Making a signal read-only",
+        "Animations only"
+      ],
+      "why": "It runs again whenever a signal it read changes. To work a value out from signals, use `computed` instead.",
+      "source": "https://angular.dev/guide/signals"
+    },
+    {
+      "id": "ng-linked-signal",
+      "topic": "Signals",
+      "question": "What is `linkedSignal`?",
+      "answer": "A writable signal that resets from a calculation when its source changes",
+      "wrong": [
+        "A signal shared between two apps",
+        "A read-only copy of another signal",
+        "A signal bound to a URL"
+      ],
+      "why": "A selected item that goes back to the first option when the list of options changes is the classic use.",
+      "source": "https://angular.dev/guide/signals/linked-signal"
+    },
+    {
+      "id": "ng-input",
+      "topic": "Components",
+      "question": "In a component, what does `name = input<string>()` declare?",
+      "answer": "An input the parent can bind, read as a signal: `name()`",
+      "wrong": [
+        "A text field in the template",
+        "A value read from the URL",
+        "A constant"
+      ],
+      "why": "The parent writes `<app-user [name]=\"userName\" />`. Use `input.required<string>()` when it must be given.",
+      "source": "https://angular.dev/guide/components/inputs"
+    },
+    {
+      "id": "ng-output",
+      "topic": "Components",
+      "question": "How does a child component tell its parent something happened?",
+      "answer": "With an `output()`, which it calls `.emit()` on",
+      "wrong": [
+        "By changing its input",
+        "By calling the parent's methods directly",
+        "With a global variable"
+      ],
+      "why": "`saved = output<string>()` in the child; the parent listens with `(saved)=\"onSaved($event)\"`.",
+      "source": "https://angular.dev/guide/components/outputs"
+    },
+    {
+      "id": "ng-model",
+      "topic": "Components",
+      "question": "What does `model()` declare in a component?",
+      "answer": "An input the component can also write back, for two-way binding",
+      "wrong": ["A form", "A data class", "A service"],
+      "why": "The parent binds it with `[(value)]=\"mySignal\"`, and changes flow both ways.",
+      "source": "https://angular.dev/guide/components/inputs"
+    },
+    {
+      "id": "ng-standalone",
+      "topic": "Components",
+      "question": "Do new Angular components need an `NgModule`?",
+      "answer": "No: components are standalone by default, importing what they use",
+      "wrong": [
+        "Yes, every component must be declared in one",
+        "Only the root component does",
+        "Only components with inputs do"
+      ],
+      "why": "A component lists what its template uses in its own `imports`.",
+      "source": "https://angular.dev/guide/components#using-components"
+    },
+    {
+      "id": "ng-if-block",
+      "topic": "Templates",
+      "question": "What's Angular's built-in template syntax for showing something only when a condition is true?",
+      "answer": "`@if (condition) { ... }`",
+      "wrong": [
+        "`v-if=\"condition\"`",
+        "`{condition && ...}`",
+        "`<if test=\"condition\">`"
+      ],
+      "why": "Built-in control flow also has `@else`, `@for` and `@switch`. Those other options are from Vue, React and XSLT.",
+      "source": "https://angular.dev/guide/templates/control-flow"
+    },
+    {
+      "id": "ng-for-track",
+      "topic": "Templates",
+      "question": "Why does `@for` need `track`?",
+      "answer": "So Angular can tell items apart and reuse their DOM when the list changes",
+      "wrong": [
+        "To sort the list",
+        "To count the items",
+        "It's only for lists of numbers"
+      ],
+      "why": "Track by a stable id, like `track item.id`.",
+      "source": "https://angular.dev/guide/templates/control-flow"
+    },
+    {
+      "id": "ng-defer",
+      "topic": "Templates",
+      "question": "What does a `@defer` block do?",
+      "answer": "Loads its part of the template, and the code it needs, later, like when it scrolls into view",
+      "wrong": [
+        "Delays the whole app's start",
+        "Runs code after a set time",
+        "Hides content from search engines"
+      ],
+      "why": "It keeps the first download smaller. `@placeholder` and `@loading` show while it waits.",
+      "source": "https://angular.dev/guide/templates/defer"
+    },
+    {
+      "id": "ng-property-binding",
+      "topic": "Templates",
+      "question": "What does `[disabled]=\"isBusy\"` do?",
+      "answer": "Sets the element's `disabled` property from the expression `isBusy`",
+      "wrong": [
+        "Sets `disabled` to the text \"isBusy\"",
+        "Listens for a `disabled` event",
+        "Two-way binds `isBusy`"
+      ],
+      "why": "Square brackets bind a property; round brackets, like `(click)`, listen to an event.",
+      "source": "https://angular.dev/guide/templates/binding"
+    },
+    {
+      "id": "ng-event-binding",
+      "topic": "Templates",
+      "question": "What does `(click)=\"save()\"` do?",
+      "answer": "Calls `save()` each time the element is clicked",
+      "wrong": [
+        "Calls `save()` once, when the page loads",
+        "Binds the element's `click` property",
+        "Saves the click to a signal"
+      ],
+      "why": "`$event` gives the browser's event if you need it: `(keyup)=\"onKey($event)\"`.",
+      "source": "https://angular.dev/guide/templates/event-listeners"
+    },
+    {
+      "id": "ng-pipes",
+      "topic": "Templates",
+      "question": "What does `{{ birthday | date }}` use?",
+      "answer": "A pipe, which formats a value for display",
+      "wrong": [
+        "A filter that changes the variable",
+        "A signal",
+        "A directive"
+      ],
+      "why": "Pipes don't change the value itself. You can write your own with `@Pipe`.",
+      "source": "https://angular.dev/guide/templates/pipes"
+    },
+    {
+      "id": "ng-content-projection",
+      "topic": "Components",
+      "question": "What does `<ng-content>` do in a component's template?",
+      "answer": "Shows the content the parent put between the component's tags",
+      "wrong": [
+        "Loads content from the server",
+        "Renders the page's main content",
+        "Creates an empty placeholder for an image"
+      ],
+      "why": "It's how a card or dialog component wraps whatever you give it.",
+      "source": "https://angular.dev/guide/components/content-projection"
+    },
+    {
+      "id": "ng-inject",
+      "topic": "Dependency injection",
+      "question": "What does `inject(UserService)` do?",
+      "answer": "Gets the `UserService` from Angular's injector",
+      "wrong": [
+        "Creates a new `UserService` every time",
+        "Imports the file `UserService`",
+        "Registers `UserService`"
+      ],
+      "why": "Call it in a field initializer or constructor, where an injection context exists.",
+      "source": "https://angular.dev/guide/di"
+    },
+    {
+      "id": "ng-provided-in-root",
+      "topic": "Dependency injection",
+      "question": "What does `@Injectable({ providedIn: 'root' })` mean?",
+      "answer": "One instance for the whole app, left out of the build if nothing uses it",
+      "wrong": [
+        "A new instance for every component",
+        "Only the root component can use it",
+        "It runs before the app starts"
+      ],
+      "why": "It's the usual way to make a service. Provide it in a component instead for one instance per component.",
+      "source": "https://angular.dev/guide/di/creating-and-using-services"
+    },
+    {
+      "id": "ng-zoneless",
+      "topic": "Change detection",
+      "question": "Without zone.js, how does Angular know when to update the view?",
+      "answer": "Signal changes, template events and `markForCheck()` schedule it",
+      "wrong": [
+        "It checks every component every second",
+        "It never updates after the first render",
+        "The browser tells it"
+      ],
+      "why": "Zoneless is the default for new apps since Angular 21, which is why signals matter so much.",
+      "source": "https://angular.dev/guide/zoneless"
+    },
+    {
+      "id": "ng-onpush",
+      "topic": "Change detection",
+      "question": "What does `ChangeDetectionStrategy.OnPush` do?",
+      "answer": "Checks a component only when its inputs change, an event fires in it, or a signal it reads changes",
+      "wrong": [
+        "Turns off change detection for good",
+        "Checks the component on every browser event",
+        "Pushes changes to the server"
+      ],
+      "why": "It lets Angular skip whole parts of the page that can't have changed.",
+      "source": "https://angular.dev/best-practices/skipping-subtrees"
+    },
+    {
+      "id": "ng-oninit",
+      "topic": "Components",
+      "question": "Why put setup in `ngOnInit` rather than the constructor?",
+      "answer": "Inputs are set by the time `ngOnInit` runs",
+      "wrong": [
+        "The constructor can't call methods",
+        "`ngOnInit` runs before the constructor",
+        "Services aren't available in the constructor"
+      ],
+      "why": "With signal inputs you can often use `computed` instead of setup code.",
+      "source": "https://angular.dev/guide/components/lifecycle"
+    },
+    {
+      "id": "ng-lazy-routes",
+      "topic": "Routing",
+      "question": "What does `loadComponent: () => import('./admin')` do in a route?",
+      "answer": "Downloads that component's code only when the route is visited",
+      "wrong": [
+        "Loads the component when the app starts",
+        "Loads it on the server",
+        "Makes the route private"
+      ],
+      "why": "Lazy loading keeps the first download small.",
+      "source": "https://angular.dev/guide/routing/define-routes"
+    },
+    {
+      "id": "ng-http-subscribe",
+      "topic": "HTTP",
+      "question": "When does `http.get(url)` send its request?",
+      "answer": "When something subscribes to the observable it returns",
+      "wrong": [
+        "As soon as `get` is called",
+        "When the component is destroyed",
+        "On the next change detection"
+      ],
+      "why": "No subscription means no request. Each new subscription sends it again.",
+      "source": "https://angular.dev/guide/http/making-requests"
+    },
+    {
+      "id": "ng-resource",
+      "topic": "Signals",
+      "question": "What does `httpResource` give you?",
+      "answer": "A request's result as signals: its value, whether it's loading, and any error",
+      "wrong": ["A cached copy of a file", "A WebSocket", "A form"],
+      "why": "It runs again when a signal it reads changes, like the id in the URL.",
+      "source": "https://angular.dev/guide/http/http-resource"
+    },
+    {
+      "id": "ng-forms",
+      "topic": "Forms",
+      "question": "What's the difference between reactive forms and template-driven forms?",
+      "answer": "Reactive forms define the form model in the class; template-driven ones build it from the template",
+      "wrong": [
+        "Reactive forms only work with signals",
+        "Template-driven forms can't be validated",
+        "Reactive forms need a server"
+      ],
+      "why": "Reactive forms are more explicit and easier to test; template-driven forms suit simple cases.",
+      "source": "https://angular.dev/guide/forms"
+    }
+  ]
+}

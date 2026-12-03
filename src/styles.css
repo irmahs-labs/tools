@@ -2508,3 +2508,254 @@ fieldset.segmented {
   flex: 1 1 100%;
   margin: 0;
 }
+
+/* Dev Flashcards: the card window, then the decks. Right and wrong answers
+   take fixed light green and red like Anime & Game Food's chips, so their
+   dark green text reads in both themes. */
+.flash-hero {
+  flex: 2 1 480px;
+}
+.flash-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+  min-width: 0;
+}
+.flash-copy code,
+.flash-decks code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+}
+.flash-counts {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+.flash-card,
+.flash-done {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid var(--outline);
+  border-radius: var(--radius-xs);
+  background: var(--raised);
+  color: var(--text);
+}
+.flash-progress {
+  width: 100%;
+  height: 10px;
+  border: 1.5px solid var(--outline);
+  border-radius: 999px;
+  background: var(--panel);
+  overflow: hidden;
+  appearance: none;
+}
+.flash-progress::-webkit-progress-bar {
+  background: var(--panel);
+}
+.flash-progress::-webkit-progress-value {
+  background: var(--strong);
+}
+.flash-progress::-moz-progress-bar {
+  background: var(--strong);
+}
+.flash-meta {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.flash-meta .badge {
+  font-size: 13px;
+  padding: 2px 10px;
+  box-shadow: none;
+}
+.flash-meta .flash-since {
+  background: var(--pop);
+  color: var(--on-pop);
+}
+.flash-count {
+  margin-left: auto;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.flash-question {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(19px, 3vw, 23px);
+  font-weight: 600;
+  line-height: 1.3;
+}
+.flash-options {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.flash-option {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 2px solid var(--outline);
+  border-radius: var(--radius-field);
+  background: var(--panel);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.4;
+  text-align: left;
+}
+.flash-option:not([aria-disabled="true"]):hover {
+  background: var(--raised-hover);
+}
+.flash-option[aria-disabled="true"] {
+  cursor: default;
+}
+.flash-option[aria-pressed="true"] {
+  animation: flash-press 0.25s ease-out;
+}
+.flash-key {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--outline);
+  border-radius: 999px;
+  background: var(--raised);
+  font-size: 13px;
+  font-weight: 700;
+}
+.flash-text {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.flash-tag {
+  flex: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+.flash-option.right,
+.flash-option.wrong {
+  border-width: 3px;
+  color: #2f3b34;
+}
+.flash-option.right {
+  background: #a8d89e;
+}
+.flash-option.wrong {
+  background: #f4a3a3;
+}
+.flash-option.right .flash-key,
+.flash-option.wrong .flash-key {
+  background: #2f3b34;
+  border-color: #2f3b34;
+  color: #fff3cf;
+}
+.flash-option.dim {
+  opacity: 0.55;
+}
+@keyframes flash-press {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 var(--focus);
+  }
+  40% {
+    transform: scale(0.97);
+    box-shadow: 0 0 0 4px var(--focus);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 var(--focus);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flash-option[aria-pressed="true"] {
+    animation: none;
+  }
+}
+.flash-why {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1.5px dashed var(--outline);
+  border-radius: var(--radius-xs);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.flash-why p {
+  margin: 0;
+}
+.flash-twin {
+  color: var(--text-muted);
+}
+.flash-why a {
+  color: var(--text);
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+.flash-next {
+  align-self: flex-end;
+}
+.flash-done > :is(h2, h3, p) {
+  margin: 0;
+}
+.flash-done .pill {
+  align-self: flex-start;
+}
+.flash-missed {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15px;
+}
+.flash-missed strong {
+  display: block;
+}
+.flash-decks {
+  flex: 1 1 260px;
+}
+.flash-shortcuts-name {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.flash-deck {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.flash-deck .switch-row {
+  flex: 1 1 auto;
+}
+.flash-deck input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--strong);
+}
+.flash-version {
+  width: auto;
+  min-width: 72px;
+}
+@media (max-width: 600px) {
+  .flash-option {
+    flex-wrap: wrap;
+  }
+  .flash-tag {
+    flex-basis: 100%;
+    padding-left: 40px;
+  }
+}
