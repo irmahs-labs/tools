@@ -31,8 +31,8 @@ export const TOOLS: readonly Tool[] = [
   {
     Logo: FoodLogo,
     blurb: {
-      en: "Ever wanted to cook what they eat in anime?",
-      fr: "Vous avez déjà eu envie de cuisiner ce qu’on mange dans les animés ?",
+      en: "An anime and game food randomizer, from well-known titles.",
+      fr: "Des plats d’animés et de jeux tirés au hasard, dans des titres connus.",
     },
     href: FOOD_HOME,
     legend: "anime-game-food.exe",
@@ -45,8 +45,8 @@ export const TOOLS: readonly Tool[] = [
   {
     Logo: FlashcardsLogo,
     blurb: {
-      en: "Think you know your framework?",
-      fr: "Vous pensez connaître votre framework ?",
+      en: "Multiple-choice cards on Java, Spring Boot, C#, .NET, React and Angular.",
+      fr: "Des cartes à choix multiples sur Java, Spring Boot, C#, .NET, React et Angular.",
     },
     href: FLASHCARDS_HOME,
     legend: "dev-flashcards.exe",
@@ -57,8 +57,8 @@ export const TOOLS: readonly Tool[] = [
   {
     Logo: CharacterLogo,
     blurb: {
-      en: "Your next character, without the maths.",
-      fr: "Votre prochain personnage, sans les calculs.",
+      en: "Create a level 1 fifth edition character.",
+      fr: "Créez un personnage de niveau 1 pour la cinquième édition.",
     },
     href: CHARACTER_HOME,
     legend: "character-maker.exe",
@@ -74,8 +74,8 @@ export const TOOLS: readonly Tool[] = [
   {
     Logo: AlbumCoverLogo,
     blurb: {
-      en: "Your album deserves a cover.",
-      fr: "Votre album mérite une pochette.",
+      en: "Drop in a photo and create your album cover.",
+      fr: "Glissez une photo et créez votre pochette d’album.",
     },
     href: ALBUM_HOME,
     legend: "album-cover-maker.exe",
