@@ -20,9 +20,14 @@ const COPY = {
     cta: "start making your cover",
     faq: [
       {
+        a: "No. There's no sign-up and no login. Open the maker and start.",
+        q: "Do I need an account?",
+      },
+      {
         a: "Nowhere. Everything happens in your browser, and nothing is uploaded to a server.",
         q: "Where does my photo go?",
       },
+      { a: "Yes. Make as many covers as you like.", q: "Is it free?" },
       {
         a: "The cover exports at 3000 × 3000 px, the size streaming stores ask for.",
         q: "Is the cover big enough for streaming?",
@@ -58,8 +63,16 @@ const COPY = {
     cta: "commencer votre pochette",
     faq: [
       {
+        a: "Non. Pas d’inscription ni de connexion. Ouvrez l’éditeur et lancez-vous.",
+        q: "Faut-il un compte ?",
+      },
+      {
         a: "Nulle part. Tout se passe dans votre navigateur, et rien n’est envoyé à un serveur.",
         q: "Où va ma photo ?",
+      },
+      {
+        a: "Oui. Faites autant de pochettes que vous voulez.",
+        q: "C’est gratuit ?",
       },
       {
         a: "La pochette s’exporte en 3000 × 3000 px, la taille demandée par les plateformes de streaming.",
