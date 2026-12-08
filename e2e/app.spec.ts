@@ -82,7 +82,7 @@ test("the Tools hub opens Album Cover Maker", async ({ page }) => {
   await expect(page).toHaveURL(/\/album-cover-maker$/u);
   await expect(
     page.getByRole("heading", {
-      name: "Make your album cover in your browser.",
+      name: "Make your album cover.",
     })
   ).toBeVisible();
 });
@@ -91,10 +91,9 @@ test("the landing page leads to the maker, with no login", async ({ page }) => {
   await page.goto("/album-cover-maker");
   await expect(
     page.getByRole("heading", {
-      name: "Make your album cover in your browser.",
+      name: "Make your album cover.",
     })
   ).toBeVisible();
-  await expect(page.getByText("no login needed")).toBeVisible();
   await expect(page.locator('input[type="password"]')).toHaveCount(0);
   await page.getByRole("link", { exact: true, name: "start making" }).click();
   await expect(page).toHaveURL(/\/album-cover-maker\/make$/u);

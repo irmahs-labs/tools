@@ -30,15 +30,14 @@ describe("landing page", () => {
     }
 
     expect(container.querySelector('input[type="password"]')).toBeNull();
-    expect(screen.getByText("no login needed")).toBeTruthy();
   });
 
-  it("answers the account question in the FAQ", () => {
+  it("says in the FAQ where the photo goes", () => {
     render(<App />);
     const faq = screen.getByRole("region", { name: "faq" });
-    expect(within(faq).getByText("Do I need an account?")).toBeTruthy();
+    expect(within(faq).getByText("Where does my photo go?")).toBeTruthy();
     expect(
-      within(faq).getByText(/No\. There's no sign-up and no login/u)
+      within(faq).getByText(/nothing is uploaded to a server/u)
     ).toBeTruthy();
   });
 
