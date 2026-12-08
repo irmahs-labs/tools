@@ -1,5 +1,6 @@
 /**
- * The Tools icon: a cream wrench and a hammer crossed on a lime tile, the
+ * The Tools icon: a cream wrench, its jaw a wide, deep U so it never reads
+ * as a fork, and a hammer crossed on a lime tile, the
  * hammer's handle in the lighter green and its head dark, in fixed Light
  * Matcha colours that don't change with the theme, as a favicon's can't.
  * Its `text` rim is dark on Light Matcha and cream on Dark Matcha, so the
@@ -26,7 +27,7 @@ export const ToolsLogo = ({ size = 40 }: { size?: number }) => (
       strokeLinejoin="round"
     >
       <rect x="18.25" y="14" width="3.5" height="19" rx="1.75" />
-      <path d="M18 8 V4.84 A6 6 0 1 0 22 4.84 V8 Z" />
+      <path d="M16.5 4.4 A7 7 0 1 0 23.5 4.4 V9.5 A3.5 3.5 0 0 1 16.5 9.5 Z" />
     </g>
     <g
       transform="rotate(45 20 20)"
