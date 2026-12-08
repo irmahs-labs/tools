@@ -31,8 +31,8 @@ export const TOOLS: readonly Tool[] = [
   {
     Logo: FoodLogo,
     blurb: {
-      en: "Click once for a dish from an anime or a game, with its ingredients. Pick which shows and games it draws from.",
-      fr: "Un clic pour un plat tiré d’un animé ou d’un jeu, avec ses ingrédients. Choisissez les séries et les jeux.",
+      en: "Ever wanted to cook what they eat in anime?",
+      fr: "Vous avez déjà eu envie de cuisiner ce qu’on mange dans les animés ?",
     },
     href: FOOD_HOME,
     legend: "anime-game-food.exe",
@@ -45,8 +45,8 @@ export const TOOLS: readonly Tool[] = [
   {
     Logo: FlashcardsLogo,
     blurb: {
-      en: "Multiple-choice cards on Java, Spring Boot, C#, .NET, React and Angular, checked against the official docs. Missed cards come back sooner.",
-      fr: "Des cartes à choix multiples sur Java, Spring Boot, C#, .NET, React et Angular, vérifiées dans la doc officielle. Les cartes ratées reviennent plus tôt.",
+      en: "Think you know your framework?",
+      fr: "Vous pensez connaître votre framework ?",
     },
     href: FLASHCARDS_HOME,
     legend: "dev-flashcards.exe",
@@ -57,8 +57,8 @@ export const TOOLS: readonly Tool[] = [
   {
     Logo: CharacterLogo,
     blurb: {
-      en: "Make a level 1 fifth edition character step by step, with every number worked out, and print its sheet.",
-      fr: "Créez pas à pas un personnage de niveau 1 pour la cinquième édition, chaque nombre calculé, et imprimez sa fiche.",
+      en: "Your next character, without the maths.",
+      fr: "Votre prochain personnage, sans les calculs.",
     },
     href: CHARACTER_HOME,
     legend: "character-maker.exe",
@@ -74,8 +74,8 @@ export const TOOLS: readonly Tool[] = [
   {
     Logo: AlbumCoverLogo,
     blurb: {
-      en: "Drop in a photo, add a title, export a 3000 × 3000 cover and a player mock-up.",
-      fr: "Glissez une photo, ajoutez un titre, exportez une pochette de 3000 × 3000 et une maquette de lecteur.",
+      en: "Your album deserves a cover.",
+      fr: "Votre album mérite une pochette.",
     },
     href: ALBUM_HOME,
     legend: "album-cover-maker.exe",
