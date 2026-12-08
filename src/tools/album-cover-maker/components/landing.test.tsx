@@ -30,7 +30,6 @@ describe("landing page", () => {
     }
 
     expect(container.querySelector('input[type="password"]')).toBeNull();
-    expect(screen.getByText("no login needed")).toBeTruthy();
   });
 
   it("answers the account question in the FAQ", () => {

@@ -17,7 +17,6 @@ const SAMPLE: CoverState = {
 
 const COPY = {
   en: {
-    badge: "no login needed",
     cta: "start making your cover",
     faq: [
       {
@@ -34,7 +33,7 @@ const COPY = {
         q: "Is the cover big enough for streaming?",
       },
     ],
-    free: "Free to use. Your photo never leaves your device.",
+    private: "Your photo never leaves your device.",
     get: [
       ["Cover PNG", "3000 × 3000, ready for release"],
       ["Player PNG", "1080 × 1440, for stories and posts"],
@@ -42,7 +41,7 @@ const COPY = {
       ["Combos", "font and colour pairs picked from your photo"],
     ],
     how: "how it works",
-    lead: "Drop in a photo, add your title and export a 3000 × 3000 PNG. No sign-up, no account, nothing to install.",
+    lead: "Drop in a photo, add your title and export a 3000 × 3000 PNG.",
     start: "start making",
     steps: [
       {
@@ -58,10 +57,9 @@ const COPY = {
         title: "Export",
       },
     ],
-    title: "Make your album cover in your browser.",
+    title: "Make your album cover.",
   },
   fr: {
-    badge: "sans connexion",
     cta: "commencer votre pochette",
     faq: [
       {
@@ -81,7 +79,7 @@ const COPY = {
         q: "La pochette est-elle assez grande pour le streaming ?",
       },
     ],
-    free: "Gratuit. Votre photo ne quitte jamais votre appareil.",
+    private: "Votre photo ne quitte jamais votre appareil.",
     get: [
       ["Pochette PNG", "3000 × 3000, prête pour la sortie"],
       ["Lecteur PNG", "1080 × 1440, pour les stories et les posts"],
@@ -92,7 +90,7 @@ const COPY = {
       ["Combos", "des paires de polices et de couleurs tirées de votre photo"],
     ],
     how: "comment ça marche",
-    lead: "Déposez une photo, ajoutez votre titre et exportez un PNG de 3000 × 3000. Sans inscription, sans compte, rien à installer.",
+    lead: "Déposez une photo, ajoutez votre titre et exportez un PNG de 3000 × 3000.",
     start: "commencer",
     steps: [
       {
@@ -108,7 +106,7 @@ const COPY = {
         title: "Exportez",
       },
     ],
-    title: "Créez la pochette de votre album dans votre navigateur.",
+    title: "Créez la pochette de votre album.",
   },
 };
 
@@ -123,7 +121,6 @@ export const Landing = () => {
       <main className="landing">
         <Window name="hello.txt" className="hero">
           <div className="hero-copy">
-            <span className="badge">{t.badge}</span>
             <h1>{t.title}</h1>
             <p className="hero-lead">{t.lead}</p>
             <div className="hero-actions">
@@ -138,7 +135,7 @@ export const Landing = () => {
                 {t.how}
               </a>
             </div>
-            <p className="muted small">{t.free}</p>
+            <p className="muted small">{t.private}</p>
           </div>
           <div className="hero-art" aria-hidden="true">
             <CoverCanvas

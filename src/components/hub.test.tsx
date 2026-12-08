@@ -47,7 +47,7 @@ describe("Tools hub", () => {
     expect(window.location.pathname).toBe("/album-cover-maker");
     expect(
       screen.getByRole("heading", {
-        name: "Make your album cover in your browser.",
+        name: "Make your album cover.",
       })
     ).toBeTruthy();
   });

@@ -15,9 +15,12 @@ import { SheetPage } from "./tools/character-maker/components/sheet-page";
 import { characterPageAt } from "./tools/character-maker/paths";
 import { Flashcards } from "./tools/dev-flashcards/components/flashcards";
 import { FLASHCARDS_HOME } from "./tools/dev-flashcards/paths";
+import { UiComponents } from "./tools/ui-components/components/ui-components";
+import { UI_HOME } from "./tools/ui-components/paths";
 
 type Page =
   | "flashcards"
+  | "ui-components"
   | "food"
   | "hub"
   | "album"
@@ -33,6 +36,10 @@ export const pageAt = (path: string): Page => {
 
   if (bare === FLASHCARDS_HOME) {
     return "flashcards";
+  }
+
+  if (bare === UI_HOME) {
+    return "ui-components";
   }
 
   if (bare === FOOD_HOME) {
@@ -96,6 +103,9 @@ export const App = () => {
       characters,
       hub: `Tools ${by} Irma HS`,
       maker: `${make} · ${album}`,
+      "ui-components": french
+        ? "Connaissez-vous vos composants d’interface ? par Irma HS"
+        : "Do You Know Your UI Components? by Irma HS",
     };
 
     document.title = titles[page];
@@ -103,6 +113,10 @@ export const App = () => {
 
   if (page === "flashcards") {
     return <Flashcards />;
+  }
+
+  if (page === "ui-components") {
+    return <UiComponents />;
   }
 
   if (page === "food") {

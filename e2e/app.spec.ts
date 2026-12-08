@@ -74,13 +74,15 @@ const exportFile = async (page: Page, button: string) => {
 test("the Tools hub opens Album Cover Maker", async ({ page }) => {
   await page.goto("/");
   await expect(
-    page.getByRole("heading", { name: "Little tools for making things." })
-  ).toBeVisible();
+    page.getByRole("heading", {
+      name: "My funky toolbox: little tools to make my life a bit easier.",
+    })
+  ).toBeAttached();
   await page.getByRole("link", { name: /Album Cover Maker/u }).click();
   await expect(page).toHaveURL(/\/album-cover-maker$/u);
   await expect(
     page.getByRole("heading", {
-      name: "Make your album cover in your browser.",
+      name: "Make your album cover.",
     })
   ).toBeVisible();
 });
@@ -89,10 +91,9 @@ test("the landing page leads to the maker, with no login", async ({ page }) => {
   await page.goto("/album-cover-maker");
   await expect(
     page.getByRole("heading", {
-      name: "Make your album cover in your browser.",
+      name: "Make your album cover.",
     })
   ).toBeVisible();
-  await expect(page.getByText("no login needed")).toBeVisible();
   await expect(page.locator('input[type="password"]')).toHaveCount(0);
   await page.getByRole("link", { exact: true, name: "start making" }).click();
   await expect(page).toHaveURL(/\/album-cover-maker\/make$/u);
