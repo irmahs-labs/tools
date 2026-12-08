@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import type { ReactNode } from "react";
 
+import { useEdgeMask } from "../lib/edge-mask";
 import { useCopy, useLanguage } from "../lib/language";
 import type { Language } from "../lib/language";
 import { linkTo, usePath, withoutTrailingSlashes } from "../router";
@@ -188,6 +189,7 @@ export const ToolHeader = ({
   className?: string;
 }) => {
   const t = useCopy(COPY);
+  const tabRow = useEdgeMask<HTMLElement>();
   const language = useLanguage();
   const tool = TOOLS.find((entry) => entry.slug === slug);
 
@@ -240,7 +242,11 @@ export const ToolHeader = ({
           <AccountButton />
         </div>
       </header>
-      <nav className="tool-tabs" aria-label={t.pages(name)}>
+      <nav
+        className="tool-tabs edge-mask"
+        aria-label={t.pages(name)}
+        ref={tabRow}
+      >
         {shown.map((tab) => (
           <a
             key={tab.href}
