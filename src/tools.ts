@@ -9,6 +9,8 @@ import { Logo as CharacterLogo } from "./tools/character-maker/components/logo";
 import { CHARACTER_HOME } from "./tools/character-maker/paths";
 import { Logo as FlashcardsLogo } from "./tools/dev-flashcards/components/logo";
 import { FLASHCARDS_HOME } from "./tools/dev-flashcards/paths";
+import { Logo as UiComponentsLogo } from "./tools/ui-components/components/logo";
+import { UI_HOME } from "./tools/ui-components/paths";
 
 /**
  * Every tool on the site. Adding one is an entry here and a folder under
@@ -53,6 +55,21 @@ export const TOOLS: readonly Tool[] = [
     name: { en: "Dev Flashcards", fr: "Dev Flashcards" },
     pages: [{ href: FLASHCARDS_HOME, name: { en: "Study", fr: "Réviser" } }],
     slug: "dev-flashcards",
+  },
+  {
+    Logo: UiComponentsLogo,
+    blurb: {
+      en: "Test your knowledge of UI components.",
+      fr: "Testez vos connaissances sur les composants d’interface.",
+    },
+    href: UI_HOME,
+    legend: "ui-components.exe",
+    name: {
+      en: "Do You Know Your UI Components?",
+      fr: "Connaissez-vous vos composants d’interface ?",
+    },
+    pages: [{ href: UI_HOME, name: { en: "Quiz", fr: "Quiz" } }],
+    slug: "ui-components",
   },
   {
     Logo: CharacterLogo,

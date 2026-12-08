@@ -1536,6 +1536,8 @@ input.switch:checked::after {
   font-weight: 600;
 }
 .tool-card__name svg {
+  /* a long name wraps; the arrow keeps its size */
+  flex: none;
   transition: transform 0.15s;
 }
 .tool-card:hover .tool-card__name svg {
@@ -2811,6 +2813,288 @@ fieldset.segmented {
 }
 @media (prefers-reduced-motion: reduce) {
   .icon-swap > * {
+    transition: none;
+  }
+}
+
+/* ── Do You Know Your UI Components? (it came from Mini Games) ── */
+.uic {
+  flex: 2 1 520px;
+}
+.uic-how {
+  flex: 1 1 260px;
+}
+.uic .window-body,
+.uic-how .window-body,
+.ui-quiz,
+.ui-count {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.uic-title {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(26px, 4vw, 34px);
+  font-weight: 600;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.uic-how .uic-title {
+  font-size: 22px;
+}
+.uic-kicker {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+.uic-hint {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  opacity: 0.85;
+}
+.uic-steps {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  line-height: 1.45;
+}
+.uic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.uic-head {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.uic-progress {
+  display: block;
+  height: 10px;
+  border: 1.5px solid var(--outline);
+  border-radius: 999px;
+  background: var(--panel);
+  overflow: hidden;
+}
+.uic-progress span {
+  display: block;
+  height: 100%;
+  background: var(--strong);
+  transition: width 0.2s;
+}
+.uic-letter {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid var(--outline);
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: 600 14px/1 var(--display);
+}
+/* The number of questions: the wheel turns it while the pointer is over the
+   box, a finger taps − and +. */
+.ui-count__box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 320px;
+  padding: 10px;
+  border: 2px solid var(--outline);
+  border-radius: var(--radius-field);
+  background: var(--raised);
+  color: var(--text);
+  overscroll-behavior: contain;
+}
+@media (hover: hover) {
+  .ui-count__box:hover {
+    background: var(--raised-hover);
+  }
+}
+.ui-count__value {
+  flex: 1;
+  text-align: center;
+  font: 600 44px/1 var(--display);
+  font-variant-numeric: tabular-nums;
+}
+.ui-count__step {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--outline);
+  border-radius: calc(var(--radius-field) - 4px);
+  background: var(--panel);
+  font: 600 26px/1 var(--display);
+  color: var(--text);
+  touch-action: manipulation;
+}
+.ui-count__step:disabled {
+  opacity: 0.45;
+}
+.ui-count__presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ui-count__preset {
+  min-height: 36px;
+  padding: 4px 14px;
+  border: 2px solid var(--outline);
+  border-radius: 999px;
+  background: var(--raised);
+  font: 700 14px/1 var(--font);
+  color: var(--text);
+}
+.ui-count__preset[aria-pressed="true"] {
+  background: var(--strong);
+  color: var(--on-strong);
+}
+.ui-quiz__question {
+  margin: 0;
+  font: 600 22px/1.2 var(--display);
+}
+.ui-quiz__question:focus {
+  outline: none;
+}
+.ui-quiz__options {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+}
+.ui-quiz__option {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  border: 2px solid var(--outline);
+  border-radius: var(--radius-field);
+  background: var(--panel);
+  color: var(--text);
+  text-align: center;
+  cursor: pointer;
+  /* The marks show the pick; the browser's tap flash would tint it. */
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform 0.12s,
+    box-shadow 0.12s,
+    background 0.12s;
+}
+@media (hover: hover) {
+  .ui-quiz__option:not(:disabled):hover {
+    background: var(--raised-hover);
+    transform: translate(-1px, -1px);
+    box-shadow: var(--shadow-soft);
+  }
+}
+/* Answered: the right one green, a wrong pick red, as in Dev Flashcards, and
+   the others faded. */
+.ui-quiz__option:disabled {
+  cursor: default;
+  opacity: 1;
+}
+.ui-quiz__option[data-mark="right"],
+.ui-quiz__option[data-mark="wrong"] {
+  border-width: 3px;
+  color: #2f3b34;
+}
+.ui-quiz__option[data-mark="right"] {
+  background: #a8d89e;
+}
+.ui-quiz__option[data-mark="wrong"] {
+  background: #f4a3a3;
+}
+.ui-quiz__option[data-mark="other"] {
+  opacity: 0.55;
+}
+.ui-mock {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--outline-soft);
+  border-radius: var(--radius-xs);
+  background: var(--raised);
+  font: 700 9px/1 var(--font);
+}
+.ui-quiz__name {
+  margin: 0;
+  font: 600 15px/1.25 var(--display);
+}
+.ui-quiz__feedback {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ui-quiz__feedback:empty {
+  display: none;
+}
+.ui-quiz__verdict {
+  margin: 0;
+  font: 600 18px/1.25 var(--display);
+}
+.ui-quiz__about {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.ui-quiz__score {
+  margin: 0;
+  font: 600 48px/1 var(--display);
+}
+.ui-quiz__subtitle {
+  margin: 4px 0 0;
+  font: 600 18px/1.25 var(--display);
+}
+.ui-quiz__missed {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ui-quiz__miss {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  align-items: start;
+  gap: 12px;
+  padding: 10px;
+  border: 2px solid var(--outline);
+  border-radius: var(--radius-field);
+  background: var(--panel);
+  color: var(--text);
+}
+@media (max-width: 600px) {
+  .ui-quiz__options {
+    grid-template-columns: 1fr;
+  }
+  .ui-quiz__option .ui-mock {
+    align-self: center;
+    max-width: 240px;
+  }
+  .ui-quiz__miss {
+    grid-template-columns: 90px 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-quiz__option,
+  .uic-progress span {
     transition: none;
   }
 }
