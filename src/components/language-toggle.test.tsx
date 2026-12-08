@@ -24,7 +24,7 @@ describe("the header's language pill", () => {
     await user.click(screen.getByRole("button", { name: "FR, Français" }));
     expect(
       screen.getByRole("heading", {
-        name: "De petits outils pour créer.",
+        name: "Ma boîte à outils funky",
       })
     ).toBeTruthy();
     expect(localStorage.getItem("lang")).toBe("fr");
@@ -33,7 +33,7 @@ describe("the header's language pill", () => {
     await user.click(screen.getByRole("button", { name: "EN, English" }));
     expect(
       screen.getByRole("heading", {
-        name: "Little tools for making things.",
+        name: "My funky toolbox",
       })
     ).toBeTruthy();
   });

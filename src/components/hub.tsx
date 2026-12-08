@@ -6,18 +6,15 @@ import { Footer } from "./footer";
 import { LanguageToggle } from "./language-toggle";
 import { ThemeToggle } from "./theme-toggle";
 import { ToolsLogo } from "./tools-logo";
-import { Window } from "./window";
 
 const COPY = {
   en: {
     by: "by Irma HS",
-    lead: "Free, in your browser, nothing to install. Pick one and get making.",
-    title: "Little tools for making things.",
+    title: "My funky toolbox",
   },
   fr: {
     by: "par Irma HS",
-    lead: "Gratuits, dans votre navigateur, rien à installer. Choisissez-en un et lancez-vous.",
-    title: "De petits outils pour créer.",
+    title: "Ma boîte à outils funky",
   },
 };
 
@@ -37,7 +34,7 @@ const Arrow = () => (
   </svg>
 );
 
-/** The front page: a hello window, then one card per tool. */
+/** The front page: one card per tool, under a heading only screen readers hear. */
 export const Hub = () => {
   const language = useLanguage();
   const t = COPY[language];
@@ -60,10 +57,7 @@ export const Hub = () => {
       </header>
 
       <main className="landing hub">
-        <Window name="hello.txt" className="hub-hello">
-          <h1>{t.title}</h1>
-          <p className="hero-lead">{t.lead}</p>
-        </Window>
+        <h1 className="visually-hidden">{t.title}</h1>
 
         <ul className="tool-cards">
           {TOOLS.map((tool) => (

@@ -74,8 +74,8 @@ const exportFile = async (page: Page, button: string) => {
 test("the Tools hub opens Album Cover Maker", async ({ page }) => {
   await page.goto("/");
   await expect(
-    page.getByRole("heading", { name: "Little tools for making things." })
-  ).toBeVisible();
+    page.getByRole("heading", { name: "My funky toolbox" })
+  ).toBeAttached();
   await page.getByRole("link", { name: /Album Cover Maker/u }).click();
   await expect(page).toHaveURL(/\/album-cover-maker$/u);
   await expect(
