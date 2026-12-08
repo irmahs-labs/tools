@@ -10,11 +10,12 @@ import { ToolsLogo } from "./tools-logo";
 const COPY = {
   en: {
     by: "by Irma HS",
-    title: "My funky toolbox",
+    title: "My funky toolbox: little tools to make my life a bit easier.",
   },
   fr: {
     by: "par Irma HS",
-    title: "Ma boîte à outils funky",
+    title:
+      "Ma boîte à outils funky : de petits outils pour me faciliter un peu la vie.",
   },
 };
 
