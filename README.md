@@ -59,7 +59,7 @@ Album Cover Maker, in `src/tools/album-cover-maker/`:
 - `lib/combos.ts`, `lib/color.ts`: combo suggestions from the photo's colours
 - `lib/fonts.ts`: `PAIRS`, every title + subtitle font pairing; the combos and font menus are built from it
 - `src/font-faces.css`: generated `@font-face` rules for those fonts (see below)
-- `.claude/hooks/session-start.sh`: installs dependencies when a Claude Code cloud session starts
+- `.claude/settings.json`: runs the Claude Code hooks shared by every app, from [irmahs-labs/workflows](https://github.com/irmahs-labs/workflows#claude-code-hooks)
 
 ## Tests
 

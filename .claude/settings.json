@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/session-start.sh"
+            "command": "d=\"$HOME/.cache/irmahs-labs-hooks\"; mkdir -p \"$d\"; t=$(mktemp \"$d/.start.XXXXXX\"); curl -fsSL --max-time 15 \"https://raw.githubusercontent.com/irmahs-labs/workflows/${IRMAHS_HOOKS_REF:-main}/hooks/session-start.sh\" -o \"$t\" && mv -f \"$t\" \"$d/session-start.sh\" || rm -f \"$t\"; bash \"$d/session-start.sh\""
           }
         ]
       }
@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/ultracite.sh",
+            "command": "h=\"$HOME/.cache/irmahs-labs-hooks/ultracite.sh\"; [ -f \"$h\" ] || { echo \"The shared Ultracite hook was never downloaded (irmahs-labs/workflows, hooks/), so this edit was not checked. Run npm run check and npm run typecheck yourself.\" >&2; exit 2; }; bash \"$h\"",
             "timeout": 120,
             "statusMessage": "Ultracite: oxlint, anti-slop, oxfmt, typecheck"
           }

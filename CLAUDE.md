@@ -46,7 +46,7 @@ npm run build
 npm run test:e2e  # Playwright, when a change touches what the browser shows
 ```
 
-The PostToolUse hook in `.claude/hooks/ultracite.sh` runs Ultracite and the typecheck on every file you edit.
+The PostToolUse hook runs Ultracite and the typecheck on every file you edit. Its script is shared by every app: it lives in irmahs-labs/workflows (`hooks/`), and `.claude/settings.json` downloads it when a session starts. Change it there, never add a copy here.
 
 ## What this is
 
