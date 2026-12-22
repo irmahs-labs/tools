@@ -75,7 +75,7 @@ test("the Tools hub opens Album Cover Maker", async ({ page }) => {
   await page.goto("/");
   await expect(
     page.getByRole("heading", {
-      name: "My funky toolbox: little tools to make my life a bit easier.",
+      name: "Small tools for everyday and creative things.",
     })
   ).toBeAttached();
   await page.getByRole("link", { name: /Album Cover Maker/u }).click();
