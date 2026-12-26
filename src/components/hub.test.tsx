@@ -39,6 +39,13 @@ describe("Tools hub", () => {
     expect(document.title).toBe("Tools by Irma HS");
   });
 
+  it("goes back to irmahs.dev in the same tab", () => {
+    render(<App />);
+    const back = screen.getByRole("link", { name: "Back to irmahs.dev" });
+    expect(back.getAttribute("href")).toBe("https://irmahs.dev");
+    expect(back.hasAttribute("target")).toBe(false);
+  });
+
   it("opens Album Cover Maker in place", async () => {
     render(<App />);
     await userEvent.click(

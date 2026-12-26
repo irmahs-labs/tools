@@ -170,6 +170,23 @@ input:disabled {
   border-bottom: 2px solid var(--outline);
   color: var(--text);
 }
+/* The way back to irmahs.dev: its gecko behind a back arrow */
+.home-link {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 44px;
+  padding: 0 8px 0 10px;
+  border: 2px solid var(--outline);
+  border-radius: 999px;
+  background: var(--raised);
+  color: var(--text);
+}
+.home-link:hover {
+  background: var(--panel);
+  color: var(--text);
+}
 .brand {
   display: flex;
   align-items: center;
@@ -2349,6 +2366,7 @@ fieldset.segmented {
     display: inline-flex;
   }
   /* The menu button and the tool's name share the first row */
+  .topbar:has(.home-link) > .brand,
   .topbar:has(.tool-menu-button) > .brand {
     flex: 1 1 0;
     min-width: 0;

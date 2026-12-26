@@ -3,6 +3,7 @@ import { linkTo } from "../router";
 import { TOOLS } from "../tools";
 import { AccountButton } from "./account-button";
 import { Footer } from "./footer";
+import { HomeLink } from "./home-link";
 import { LanguageToggle } from "./language-toggle";
 import { ThemeToggle } from "./theme-toggle";
 import { ToolsLogo } from "./tools-logo";
@@ -42,6 +43,7 @@ export const Hub = () => {
   return (
     <div className="page dotted">
       <header className="topbar">
+        <HomeLink />
         <a href="/" onClick={linkTo("/")} className="brand">
           <ToolsLogo />
           <span>
