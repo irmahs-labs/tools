@@ -3,7 +3,7 @@
  * dark disc, grid grooves and a lime label, in fixed Light Matcha colours
  * that don't change with the theme, as a favicon's can't. Its `text` rim
  * disappears in Light Matcha and turns cream in Dark Matcha, so the record's
- * edge shows on either header. public/favicon.svg is the same drawing.
+ * edge shows on either header.
  */
 export const Logo = ({ size = 40 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 40 40" aria-hidden="true">
